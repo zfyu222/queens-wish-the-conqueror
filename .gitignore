@@ -1,0 +1,37 @@
+# 游戏目录（目录联接/junction，指向外部游戏安装目录，不纳入版本控制）
+/Game/
+
+# 备份与中间产物
+*.bak
+*.bak0000
+*.tmp
+/Analysis/input/
+/ImageText/*
+!/ImageText/policy.json
+!/ImageText/provenance.json
+/TranslateFiles/state/
+/TranslateFiles/tasks/
+/TranslateFiles/sessions/
+/TranslateFiles/cache/
+/TranslateFiles/backups/
+/TranslateFiles/logs/
+/TranslateFiles/image-text/image_bridge.json
+/Repack/output/
+/Dispatch/Files/
+/Dispatch/*.zip
+/Dispatch/Artwork/steam-reference.jpg
+/TranslateFiles/image-text/TranslateFiles/state/
+/TranslateFiles/image-text/TranslateFiles/tasks/
+/TranslateFiles/image-text/TranslateFiles/cache/
+/TranslateFiles/image-text/TranslateFiles/logs/
+
+# Python
+__pycache__/
+*.pyc
+
+# 系统/编辑器
+Thumbs.db
+Desktop.ini
+.DS_Store
+.vscode/
+.idea/

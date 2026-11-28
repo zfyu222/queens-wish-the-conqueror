@@ -1,0 +1,18 @@
+{
+  "workflow": "custom",
+  "backend": "api",
+  "escalation_backend": "api",
+  "source_language": "English",
+  "target_language": "简体中文",
+  "style": "奇幻角色扮演游戏。按人物身份处理对白，叙述清楚，按钮和战斗提示简洁。区分王室称谓、堡垒、阵营和普通词义。术语译法以冻结表和实际语义为准。脚本动态变量、格式符和排版控制符须原样保留。遇到运行时拼接片段，依据原有起止空白和句法适配可见中文。",
+  "placeholder_family_overrides": {
+    "dollar_var": null
+  },
+  "exclusions": [
+    {
+      "info": "引擎对白引号、换行、文档标题、图标和动态称谓或地名",
+      "markers": "",
+      "regex": "[_|${]|\\[(?:N|P|B|F[0-6])\\]"
+    }
+  ]
+}

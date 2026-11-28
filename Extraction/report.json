@@ -1,0 +1,11 @@
+{
+  "records": 23823,
+  "by_kind": {
+    "script": 22049,
+    "scenario": 658,
+    "native": 1116
+  },
+  "files": 372,
+  "source_sha256": "f645b2718cc83368c7ccced3fb04b454e26931db003f9706b0274f721ae3681f",
+  "mapping_sha256": "466e559018f873a7da846ca30aeeb504635769bd5fa0161fc84192a6a0a483e2"
+}

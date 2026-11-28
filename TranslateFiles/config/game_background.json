@@ -1,0 +1,14 @@
+{
+  "text": "## 游戏信息\n- 原名为 Queen's Wish: The Conqueror，中文暂译《女王之愿：征服者》。\n- 由 Spiderweb Software 开发并发行，Steam 版于 2019 年 9 月 11 日发售，支持 Windows 和 macOS，商店语言表仅列英语。[Steam 商店](https://store.steampowered.com/app/1058130/)\n- 本机为 Steam Windows 版，App ID `1058130`，Build ID `20375255`。\n- 本地程序 `Queen's Wish.exe` 为原生 x64 PE，随游戏附带 SDL2、SDL2_image 和 SDL2_mixer。引擎名称与版本待确认。\n\n## 游戏简介\n\n这是一款单人奇幻角色扮演游戏。玩家扮演哈文帝国的王室成员，被女王派往帝国失去的殖民地。玩家可以服从女王、夺回领地，也可以走自己的路，通过外交或战斗影响各地势力。游戏包含开放式探索、回合制战斗与堡垒建设。[Steam 商店](https://store.steampowered.com/app/1058130/)\n\n## 汉化目标\n- 范围涵盖游戏本体的剧情、对话、任务、界面及图片中的可见文字。\n- 目标语言：简体中文\n- 图片文字翻译：启用",
+  "sha256": "f35d3f9820de4f9d1801ce0a25a08523dcf39ec80b19e60c2a8eec92e7c0ab88",
+  "source": {
+    "kind": "readme",
+    "path": "README.md",
+    "sha256": "b51727b88c47a0a41a9ee11135b39e5c46628892b34a41ed9989f09d344cdacb",
+    "sections": [
+      "游戏信息",
+      "游戏简介",
+      "汉化目标"
+    ]
+  }
+}

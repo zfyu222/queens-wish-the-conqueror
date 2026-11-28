@@ -1,0 +1,19 @@
+{
+  "title": "[子非鱼Ai汉化]《女王之愿：征服者》/《Queen's Wish: The Conqueror》",
+  "version": "1.0",
+  "release_date": "2026-11-29",
+  "launch_mode": "original_exe",
+  "repository": "zfyu222/queens-wish-the-conqueror",
+  "steam_url": "https://store.steampowered.com/app/1058130/",
+  "share_name": "queens-wish-the-conqueror",
+  "mirror_url": "https://pan.baidu.com/s/5aoO7kKBuJsJ11HNdBiQrag",
+  "game_version": "Steam Build 20375255",
+  "platform": "Windows 64 位",
+  "introduction": "这是一款单人奇幻角色扮演游戏。身为哈文帝国的王室成员，你被女王派往失去的殖民地。你可以带领队伍探索各地、参与回合制战斗、重建堡垒，也可以通过外交改变当地势力的命运。",
+  "install": "解压到 Queen's Wish.exe 所在文件夹，双击「安装汉化.cmd」，安装完成后从 Steam 启动。",
+  "upgrade": "解压新版到游戏目录，双击「安装汉化.cmd」。",
+  "uninstall": "退出游戏后，双击「卸载汉化.cmd」。",
+  "coverage": "游戏本体的界面、剧情、对话、任务、物品与技能说明，以及主菜单、世界地图、教程等图片文字。",
+  "enhancement": "体验优化补丁 1.0 可调探索移动速度（50%～300%）和汉化字号（100%～300%），可开启可交互物图标和镜头跟随。安装主汉化后，将体验优化补丁解压到同一目录，打开「体验设置.cmd」，调整选项后点「应用」，重新启动游戏生效。升级或卸载主汉化前，在同一面板点「恢复默认」。\n体验优化补丁下载：https://github.com/zfyu222/queens-wish-the-conqueror/releases/download/v1.0/Queens_Wish_Enhancement_1.0.zip",
+  "changes": "首次发布"
+}

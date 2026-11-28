@@ -1,0 +1,2215 @@
+{
+  "master": "Queen's Wish Files/Queen's Wish Graphics Core/G200.jpg",
+  "master_sha256": "ad155b10b3d07a319146ec1d126c6f6bd95f47804f74fe6868c0676d504002af",
+  "method": "SIFT registration and common-area pixel verification",
+  "variants": [
+    {
+      "path": "Queen's Wish Files/Queen's Wish Graphics Core/G13600.jpg",
+      "sha256": "d4949e91d4eae8c337b9281386ba2123d05449fcd5489ff78d83e307d416d5b6",
+      "size": [
+        2560,
+        1440
+      ],
+      "transform": [
+        [
+          3.9500938,
+          -0.00021169,
+          -444.95487698
+        ],
+        [
+          0.00021169,
+          3.9500938,
+          -631.10324331
+        ]
+      ],
+      "matched_points": 407,
+      "common_coverage": 1.0,
+      "mean_art_delta": 11.7768
+    },
+    {
+      "path": "Queen's Wish Files/Queen's Wish Graphics Core/G13601.jpg",
+      "sha256": "54999c93729ed2cad5be97a03a468fd9d80a7b379c2296ab35331b767f3e54d7",
+      "size": [
+        427,
+        360
+      ],
+      "transform": [
+        [
+          1.98373984,
+          0.00020306,
+          -651.40359811
+        ],
+        [
+          -0.00020306,
+          1.98373984,
+          -318.47705947
+        ]
+      ],
+      "matched_points": 89,
+      "common_coverage": 1.0,
+      "mean_art_delta": 8.7726
+    },
+    {
+      "path": "Queen's Wish Files/Queen's Wish Graphics Core/G13602.jpg",
+      "sha256": "c060732e20adb2dfe7b1f66abfb5204bdf1f314609fab481142de0bf922f8e35",
+      "size": [
+        427,
+        360
+      ],
+      "transform": [
+        [
+          1.98444235,
+          -0.00036326,
+          -1078.43550718
+        ],
+        [
+          0.00036326,
+          1.98444235,
+          -318.96026061
+        ]
+      ],
+      "matched_points": 62,
+      "common_coverage": 1.0,
+      "mean_art_delta": 11.9861
+    },
+    {
+      "path": "Queen's Wish Files/Queen's Wish Graphics Core/G13603.jpg",
+      "sha256": "1a2386a4c1a31fb3d069c963ea11267f27e8553a21cf68dfc5723b56701ea67c",
+      "size": [
+        427,
+        360
+      ],
+      "transform": [
+        [
+          1.98456149,
+          -0.00120588,
+          -224.24395507
+        ],
+        [
+          0.00120588,
+          1.98456149,
+          -679.06591016
+        ]
+      ],
+      "matched_points": 50,
+      "common_coverage": 1.0,
+      "mean_art_delta": 9.143
+    },
+    {
+      "path": "Queen's Wish Files/Queen's Wish Graphics Core/G13604.jpg",
+      "sha256": "bdaf60ff78c9e367ccb91778784f61d35090434c656750045f59e6f2b9791fdd",
+      "size": [
+        427,
+        360
+      ],
+      "transform": [
+        [
+          1.9847251,
+          3.728e-05,
+          -651.76271307
+        ],
+        [
+          -3.728e-05,
+          1.9847251,
+          -678.87473991
+        ]
+      ],
+      "matched_points": 101,
+      "common_coverage": 1.0,
+      "mean_art_delta": 9.5842
+    },
+    {
+      "path": "Queen's Wish Files/Queen's Wish Graphics Core/G13605.jpg",
+      "sha256": "98ac87c9cd28c7b43cbd0377076391738bdfdf452bfd2f14c2224063691a65c6",
+      "size": [
+        427,
+        360
+      ],
+      "transform": [
+        [
+          1.98411225,
+          6.618e-05,
+          -1078.33750153
+        ],
+        [
+          -6.618e-05,
+          1.98411225,
+          -678.55588883
+        ]
+      ],
+      "matched_points": 83,
+      "common_coverage": 1.0,
+      "mean_art_delta": 11.7378
+    },
+    {
+      "path": "Queen's Wish Files/Queen's Wish Graphics Core/G13610.jpg",
+      "sha256": "790bcf5f761c59bc9d203ca54edd9f4ef984778dc773b0dc6e95b1f13aee3a61",
+      "size": [
+        456,
+        512
+      ],
+      "transform": [
+        [
+          2.8203406,
+          -0.0005892,
+          -567.03401306
+        ],
+        [
+          0.0005892,
+          2.8203406,
+          -452.60235505
+        ]
+      ],
+      "matched_points": 31,
+      "common_coverage": 1.0,
+      "mean_art_delta": 10.7548
+    },
+    {
+      "path": "Queen's Wish Files/Queen's Wish Graphics Core/G13611.jpg",
+      "sha256": "8566626ada81ef6ba47ea029f1aa3323241e28d4fbe5c46678dc1253faacf38c",
+      "size": [
+        456,
+        512
+      ],
+      "transform": [
+        [
+          2.81717395,
+          -0.00011816,
+          -1021.78672253
+        ],
+        [
+          0.00011816,
+          2.81717395,
+          -451.73640706
+        ]
+      ],
+      "matched_points": 61,
+      "common_coverage": 1.0,
+      "mean_art_delta": 8.8195
+    },
+    {
+      "path": "Queen's Wish Files/Queen's Wish Graphics Core/G13612.jpg",
+      "sha256": "527e383c69519c8830f05c3dc6874c3e56a2b980a87aebf5041c5b4065c6688e",
+      "size": [
+        456,
+        512
+      ],
+      "transform": [
+        [
+          2.81882358,
+          -0.00046888,
+          -1478.18048429
+        ],
+        [
+          0.00046888,
+          2.81882358,
+          -452.31986631
+        ]
+      ],
+      "matched_points": 16,
+      "common_coverage": 1.0,
+      "mean_art_delta": 11.477
+    },
+    {
+      "path": "Queen's Wish Files/Queen's Wish Graphics Core/G13613.jpg",
+      "sha256": "703a2da99613936d7b6f819c63e015110778ad3cf4efdf3e7897328adf39f89d",
+      "size": [
+        456,
+        512
+      ],
+      "transform": [
+        [
+          2.82063149,
+          0.00094658,
+          -567.42435367
+        ],
+        [
+          -0.00094658,
+          2.82063149,
+          -964.47352538
+        ]
+      ],
+      "matched_points": 23,
+      "common_coverage": 1.0,
+      "mean_art_delta": 9.0906
+    },
+    {
+      "path": "Queen's Wish Files/Queen's Wish Graphics Core/G13614.jpg",
+      "sha256": "08e2204ebecca8c7ff203c1a704aba358b41ae34b965b8faa58be4f7abb44ceb",
+      "size": [
+        456,
+        512
+      ],
+      "transform": [
+        [
+          2.81987824,
+          -0.00112879,
+          -1022.43757036
+        ],
+        [
+          0.00112879,
+          2.81987824,
+          -964.9285725
+        ]
+      ],
+      "matched_points": 71,
+      "common_coverage": 1.0,
+      "mean_art_delta": 11.1577
+    },
+    {
+      "path": "Queen's Wish Files/Queen's Wish Graphics Core/G13615.jpg",
+      "sha256": "bfc6b2ef80f5fb04a0932f521946d126a467e5e3a646dc5aaea64d946cd40231",
+      "size": [
+        456,
+        512
+      ],
+      "transform": [
+        [
+          2.82104897,
+          -0.00099276,
+          -1479.29837886
+        ],
+        [
+          0.00099276,
+          2.82104897,
+          -965.47608738
+        ]
+      ],
+      "matched_points": 24,
+      "common_coverage": 1.0,
+      "mean_art_delta": 11.8757
+    },
+    {
+      "path": "Queen's Wish Files/Queen's Wish Graphics Core/G13620.jpg",
+      "sha256": "13b26df19025e82a3b3d8211d13508eee6d26113ff58b213f01191c2baaa846c",
+      "size": [
+        640,
+        540
+      ],
+      "transform": [
+        [
+          2.96694301,
+          -0.0003624,
+          -334.37004944
+        ],
+        [
+          0.0003624,
+          2.96694301,
+          -474.80766128
+        ]
+      ],
+      "matched_points": 32,
+      "common_coverage": 1.0,
+      "mean_art_delta": 11.0475
+    },
+    {
+      "path": "Queen's Wish Files/Queen's Wish Graphics Core/G13621.jpg",
+      "sha256": "114100d5a9bc99041daba9f0be54643db83b2133b2fec31c3d3e8541ea1365ac",
+      "size": [
+        640,
+        540
+      ],
+      "transform": [
+        [
+          2.96717804,
+          0.00073198,
+          -974.4037997
+        ],
+        [
+          -0.00073198,
+          2.96717804,
+          -474.50810832
+        ]
+      ],
+      "matched_points": 84,
+      "common_coverage": 1.0,
+      "mean_art_delta": 9.2887
+    },
+    {
+      "path": "Queen's Wish Files/Queen's Wish Graphics Core/G13622.jpg",
+      "sha256": "5509ced689bceb939d9546a9d414ff436506b0f609596674a44a5b23861adf9f",
+      "size": [
+        640,
+        540
+      ],
+      "transform": [
+        [
+          2.96776229,
+          3.82e-06,
+          -1614.37519005
+        ],
+        [
+          -3.82e-06,
+          2.96776229,
+          -474.92008331
+        ]
+      ],
+      "matched_points": 59,
+      "common_coverage": 1.0,
+      "mean_art_delta": 12.8323
+    },
+    {
+      "path": "Queen's Wish Files/Queen's Wish Graphics Core/G13623.jpg",
+      "sha256": "5e47ade4e22df8470e60e60e31bc71513649fd11f713a8689fe0658c9e765a7c",
+      "size": [
+        640,
+        540
+      ],
+      "transform": [
+        [
+          2.96780506,
+          -0.00058689,
+          -334.24363669
+        ],
+        [
+          0.00058689,
+          2.96780506,
+          -1015.05760237
+        ]
+      ],
+      "matched_points": 49,
+      "common_coverage": 1.0,
+      "mean_art_delta": 9.7046
+    },
+    {
+      "path": "Queen's Wish Files/Queen's Wish Graphics Core/G13624.jpg",
+      "sha256": "193229df2b0e6b1cb507af37979fc1615c2c2b82a345b0ebe70d3f23fcbf3c26",
+      "size": [
+        640,
+        540
+      ],
+      "transform": [
+        [
+          2.96774721,
+          -0.00084452,
+          -974.02341264
+        ],
+        [
+          0.00084452,
+          2.96774721,
+          -1015.28389981
+        ]
+      ],
+      "matched_points": 83,
+      "common_coverage": 1.0,
+      "mean_art_delta": 10.128
+    },
+    {
+      "path": "Queen's Wish Files/Queen's Wish Graphics Core/G13625.jpg",
+      "sha256": "f0e1c11eb7581e5067e9663864a9ff17564de2253622f08ec8a38fdbfaf1f25e",
+      "size": [
+        640,
+        540
+      ],
+      "transform": [
+        [
+          2.96801052,
+          -0.00015563,
+          -1614.525273
+        ],
+        [
+          0.00015563,
+          2.96801052,
+          -1015.04664475
+        ]
+      ],
+      "matched_points": 70,
+      "common_coverage": 1.0,
+      "mean_art_delta": 12.6769
+    },
+    {
+      "path": "Queen's Wish Files/Queen's Wish Graphics Core/G13630.jpg",
+      "sha256": "f21aae87a92ddc2c275fe327a0c28f5b3bc1791c918b6317d78406040144e1f1",
+      "size": [
+        854,
+        720
+      ],
+      "transform": [
+        [
+          3.95173814,
+          -0.00024597,
+          -444.18051725
+        ],
+        [
+          0.00024597,
+          3.95173814,
+          -631.37991469
+        ]
+      ],
+      "matched_points": 33,
+      "common_coverage": 1.0,
+      "mean_art_delta": 11.3594
+    },
+    {
+      "path": "Queen's Wish Files/Queen's Wish Graphics Core/G13631.jpg",
+      "sha256": "b0fa53bd0a0838b6820ea2913d7fb9e06e22ea55506d3e7960b3aab3a26f7295",
+      "size": [
+        854,
+        720
+      ],
+      "transform": [
+        [
+          3.94934135,
+          0.00063257,
+          -1297.71569757
+        ],
+        [
+          -0.00063257,
+          3.94934135,
+          -630.38647896
+        ]
+      ],
+      "matched_points": 98,
+      "common_coverage": 1.0,
+      "mean_art_delta": 9.5157
+    },
+    {
+      "path": "Queen's Wish Files/Queen's Wish Graphics Core/G13632.jpg",
+      "sha256": "560f77585beb1596ebcafa844d7dda396b089b88c2e196aeceecbc299ec3ed90",
+      "size": [
+        854,
+        720
+      ],
+      "transform": [
+        [
+          3.94955473,
+          0.00015983,
+          -2151.44717162
+        ],
+        [
+          -0.00015983,
+          3.94955473,
+          -630.48092181
+        ]
+      ],
+      "matched_points": 63,
+      "common_coverage": 1.0,
+      "mean_art_delta": 12.9432
+    },
+    {
+      "path": "Queen's Wish Files/Queen's Wish Graphics Core/G13633.jpg",
+      "sha256": "0bac4f53b50c3f355d0d884375be7e99634b9a3f84847584120ae9c296b9c9d7",
+      "size": [
+        854,
+        720
+      ],
+      "transform": [
+        [
+          3.94994176,
+          -1.788e-05,
+          -443.73197933
+        ],
+        [
+          1.788e-05,
+          3.94994176,
+          -1350.70703845
+        ]
+      ],
+      "matched_points": 50,
+      "common_coverage": 1.0,
+      "mean_art_delta": 9.7121
+    },
+    {
+      "path": "Queen's Wish Files/Queen's Wish Graphics Core/G13634.jpg",
+      "sha256": "bba67da615f5eb4f381b91fea16a7af4fe9b1867a4377b2bb2043d5117ed1293",
+      "size": [
+        854,
+        720
+      ],
+      "transform": [
+        [
+          3.94874085,
+          -3.454e-05,
+          -1297.19425427
+        ],
+        [
+          3.454e-05,
+          3.94874085,
+          -1350.25235922
+        ]
+      ],
+      "matched_points": 94,
+      "common_coverage": 1.0,
+      "mean_art_delta": 10.3366
+    },
+    {
+      "path": "Queen's Wish Files/Queen's Wish Graphics Core/G13635.jpg",
+      "sha256": "c72612a534eb3e9313ed9ab5d33b9253c98fd6cfaa9ad2381a1cd5ffe0e901f9",
+      "size": [
+        854,
+        720
+      ],
+      "transform": [
+        [
+          3.94933537,
+          0.00079311,
+          -2151.66422528
+        ],
+        [
+          -0.00079311,
+          3.94933537,
+          -1349.86705459
+        ]
+      ],
+      "matched_points": 83,
+      "common_coverage": 1.0,
+      "mean_art_delta": 12.8363
+    },
+    {
+      "path": "Queen's Wish Files/Queen's Wish Graphics Core/G13700.jpg",
+      "sha256": "760ae78c2c2ca26be4ddef6e9e0ab696936742738c1cc14cdad6cd3408346865",
+      "size": [
+        2560,
+        1440
+      ],
+      "transform": [
+        [
+          3.11845409,
+          1.325e-05,
+          -15.92705709
+        ],
+        [
+          -1.325e-05,
+          3.11845409,
+          -20.93513039
+        ]
+      ],
+      "matched_points": 636,
+      "common_coverage": 1.0,
+      "mean_art_delta": 11.9659
+    },
+    {
+      "path": "Queen's Wish Files/Queen's Wish Graphics Core/G13701.jpg",
+      "sha256": "697a87ae9b654a88e3deb712c551d7368e044fc380610bb5c53891841bf7491e",
+      "size": [
+        427,
+        360
+      ],
+      "transform": [
+        [
+          1.56670789,
+          -5.631e-05,
+          -436.08928707
+        ],
+        [
+          5.631e-05,
+          1.56670789,
+          -12.27016611
+        ]
+      ],
+      "matched_points": 80,
+      "common_coverage": 1.0,
+      "mean_art_delta": 8.147
+    },
+    {
+      "path": "Queen's Wish Files/Queen's Wish Graphics Core/G13702.jpg",
+      "sha256": "cb1ae9924a5091f477b6d8af034c829c3a6743428f3865835bd07dbb6c1d4eb9",
+      "size": [
+        427,
+        360
+      ],
+      "transform": [
+        [
+          1.5665538,
+          0.00029878,
+          -862.9509412
+        ],
+        [
+          -0.00029878,
+          1.5665538,
+          -12.05123951
+        ]
+      ],
+      "matched_points": 62,
+      "common_coverage": 1.0,
+      "mean_art_delta": 10.3237
+    },
+    {
+      "path": "Queen's Wish Files/Queen's Wish Graphics Core/G13703.jpg",
+      "sha256": "1dd1b6a292b65d5bb1ad5506ccb7cc2e18796c90a54e70ad066de185ec69fe7e",
+      "size": [
+        427,
+        360
+      ],
+      "transform": [
+        [
+          1.56673523,
+          0.00024914,
+          -9.2424632
+        ],
+        [
+          -0.00024914,
+          1.56673523,
+          -372.2645721
+        ]
+      ],
+      "matched_points": 137,
+      "common_coverage": 1.0,
+      "mean_art_delta": 10.7497
+    },
+    {
+      "path": "Queen's Wish Files/Queen's Wish Graphics Core/G13704.jpg",
+      "sha256": "b0e489bc7a4815bbf66f6f566fc3a767ea68505938893473260730352493ab54",
+      "size": [
+        427,
+        360
+      ],
+      "transform": [
+        [
+          1.56637995,
+          0.00046986,
+          -436.09296351
+        ],
+        [
+          -0.00046986,
+          1.56637995,
+          -371.96259098
+        ]
+      ],
+      "matched_points": 94,
+      "common_coverage": 1.0,
+      "mean_art_delta": 8.1575
+    },
+    {
+      "path": "Queen's Wish Files/Queen's Wish Graphics Core/G13705.jpg",
+      "sha256": "fbcaa433feafa6ad98428a16930ed50240c1481b3b224f176e0412a668a31a4d",
+      "size": [
+        427,
+        360
+      ],
+      "transform": [
+        [
+          1.56673999,
+          6.16e-05,
+          -863.07781116
+        ],
+        [
+          -6.16e-05,
+          1.56673999,
+          -372.26024157
+        ]
+      ],
+      "matched_points": 94,
+      "common_coverage": 1.0,
+      "mean_art_delta": 9.4299
+    },
+    {
+      "path": "Queen's Wish Files/Queen's Wish Graphics Core/G13710.jpg",
+      "sha256": "bf6b4b0b8a96f63d823cb2c42a791181581fb839c1598ed08d91a2e83e378345",
+      "size": [
+        456,
+        512
+      ],
+      "transform": [
+        [
+          2.22550458,
+          0.00029701,
+          -12.48188999
+        ],
+        [
+          -0.00029701,
+          2.22550458,
+          -16.75852001
+        ]
+      ],
+      "matched_points": 89,
+      "common_coverage": 1.0,
+      "mean_art_delta": 12.1188
+    },
+    {
+      "path": "Queen's Wish Files/Queen's Wish Graphics Core/G13711.jpg",
+      "sha256": "1d3d0565789050b6fcf81482e4bda23a8216654169e0d444863d9a4e2ab43b56",
+      "size": [
+        456,
+        512
+      ],
+      "transform": [
+        [
+          2.22563597,
+          0.0001447,
+          -468.44602364
+        ],
+        [
+          -0.0001447,
+          2.22563597,
+          -16.75692312
+        ]
+      ],
+      "matched_points": 90,
+      "common_coverage": 1.0,
+      "mean_art_delta": 12.4486
+    },
+    {
+      "path": "Queen's Wish Files/Queen's Wish Graphics Core/G13712.jpg",
+      "sha256": "7ed913eaef011c98151ef2ebfd8fa43643ecd4308086de3e47ba447d24a70e67",
+      "size": [
+        456,
+        512
+      ],
+      "transform": [
+        [
+          2.22588134,
+          0.00073588,
+          -924.54522705
+        ],
+        [
+          -0.00073588,
+          2.22588134,
+          -16.39745043
+        ]
+      ],
+      "matched_points": 19,
+      "common_coverage": 1.0,
+      "mean_art_delta": 8.5496
+    },
+    {
+      "path": "Queen's Wish Files/Queen's Wish Graphics Core/G13713.jpg",
+      "sha256": "596f52dcd83a182cf992f3b5802e82e591f12810584d26ac8dbc8091b4e7becf",
+      "size": [
+        456,
+        512
+      ],
+      "transform": [
+        [
+          2.22599351,
+          1.141e-05,
+          -12.54277937
+        ],
+        [
+          -1.141e-05,
+          2.22599351,
+          -528.8103074
+        ]
+      ],
+      "matched_points": 118,
+      "common_coverage": 1.0,
+      "mean_art_delta": 13.0881
+    },
+    {
+      "path": "Queen's Wish Files/Queen's Wish Graphics Core/G13714.jpg",
+      "sha256": "9ac752659ef207bf182c92553d20181222fb9df5e0bf385dc0b352aac9341d1d",
+      "size": [
+        456,
+        512
+      ],
+      "transform": [
+        [
+          2.22616836,
+          -0.00014053,
+          -468.62659895
+        ],
+        [
+          0.00014053,
+          2.22616836,
+          -528.86641975
+        ]
+      ],
+      "matched_points": 28,
+      "common_coverage": 1.0,
+      "mean_art_delta": 9.5361
+    },
+    {
+      "path": "Queen's Wish Files/Queen's Wish Graphics Core/G13715.jpg",
+      "sha256": "66b4c81c8fcb330f1001fe6e6082a1d959b08b55f9a760b5a089a5081cdf848d",
+      "size": [
+        456,
+        512
+      ],
+      "transform": [
+        [
+          2.22689635,
+          -0.00074976,
+          -924.77029711
+        ],
+        [
+          0.00074976,
+          2.22689635,
+          -529.5683147
+        ]
+      ],
+      "matched_points": 79,
+      "common_coverage": 1.0,
+      "mean_art_delta": 10.7674
+    },
+    {
+      "path": "Queen's Wish Files/Queen's Wish Graphics Core/G13720.jpg",
+      "sha256": "83208b7c2f59e077980e20267af485e467c4d6935f461a46d5732aa40edfad39",
+      "size": [
+        640,
+        540
+      ],
+      "transform": [
+        [
+          2.34331665,
+          0.00042437,
+          -12.16711625
+        ],
+        [
+          -0.00042437,
+          2.34331665,
+          -16.57256568
+        ]
+      ],
+      "matched_points": 143,
+      "common_coverage": 1.0,
+      "mean_art_delta": 12.109
+    },
+    {
+      "path": "Queen's Wish Files/Queen's Wish Graphics Core/G13721.jpg",
+      "sha256": "74aa50c426cecac3fb556b9d8e6145d023c3a450734e054c111c7fe14f171e5b",
+      "size": [
+        640,
+        540
+      ],
+      "transform": [
+        [
+          2.34324391,
+          -0.00039885,
+          -652.16697495
+        ],
+        [
+          0.00039885,
+          2.34324391,
+          -16.87013022
+        ]
+      ],
+      "matched_points": 90,
+      "common_coverage": 1.0,
+      "mean_art_delta": 9.3294
+    },
+    {
+      "path": "Queen's Wish Files/Queen's Wish Graphics Core/G13722.jpg",
+      "sha256": "815aad9b0606cc0e809aed63e824bbcf9830f78ed7be0da928836842052f76e2",
+      "size": [
+        640,
+        540
+      ],
+      "transform": [
+        [
+          2.34357617,
+          0.00047352,
+          -1292.51504076
+        ],
+        [
+          -0.00047352,
+          2.34357617,
+          -16.37470003
+        ]
+      ],
+      "matched_points": 71,
+      "common_coverage": 1.0,
+      "mean_art_delta": 11.5961
+    },
+    {
+      "path": "Queen's Wish Files/Queen's Wish Graphics Core/G13723.jpg",
+      "sha256": "8b246ce1e16923178f9498b8234b63a7703e4ad7116110f6356d15659a18cdaa",
+      "size": [
+        640,
+        540
+      ],
+      "transform": [
+        [
+          2.34300484,
+          0.00019077,
+          -12.2112057
+        ],
+        [
+          -0.00019077,
+          2.34300484,
+          -556.52934477
+        ]
+      ],
+      "matched_points": 129,
+      "common_coverage": 1.0,
+      "mean_art_delta": 12.2868
+    },
+    {
+      "path": "Queen's Wish Files/Queen's Wish Graphics Core/G13724.jpg",
+      "sha256": "32cd682d3793ef4ed4d741479c7d451a4b9c28f88cf533f7032da8a3f1bedb3c",
+      "size": [
+        640,
+        540
+      ],
+      "transform": [
+        [
+          2.34285699,
+          0.00013049,
+          -652.03934263
+        ],
+        [
+          -0.00013049,
+          2.34285699,
+          -556.4561199
+        ]
+      ],
+      "matched_points": 96,
+      "common_coverage": 1.0,
+      "mean_art_delta": 9.1392
+    },
+    {
+      "path": "Queen's Wish Files/Queen's Wish Graphics Core/G13725.jpg",
+      "sha256": "9e55954b82718be077c060a5f1ae76b87e33180a1bcd307f590dfdb8c46580c8",
+      "size": [
+        640,
+        540
+      ],
+      "transform": [
+        [
+          2.34298457,
+          0.00019795,
+          -1292.15526413
+        ],
+        [
+          -0.00019795,
+          2.34298457,
+          -556.42336349
+        ]
+      ],
+      "matched_points": 90,
+      "common_coverage": 1.0,
+      "mean_art_delta": 10.7118
+    },
+    {
+      "path": "Queen's Wish Files/Queen's Wish Graphics Core/G13730.jpg",
+      "sha256": "92d7f1299b813ae7a4a5959b00433d1988cd476035ea3bf8de45644d86cfbf1f",
+      "size": [
+        854,
+        720
+      ],
+      "transform": [
+        [
+          3.11851698,
+          4.53e-05,
+          -14.6867281
+        ],
+        [
+          -4.53e-05,
+          3.11851698,
+          -20.73714082
+        ]
+      ],
+      "matched_points": 172,
+      "common_coverage": 1.0,
+      "mean_art_delta": 12.5251
+    },
+    {
+      "path": "Queen's Wish Files/Queen's Wish Graphics Core/G13731.jpg",
+      "sha256": "f31bc8b69940a6a0cfaefcec3527c2d47e5b1dc40851abdb3e5054939110b0d9",
+      "size": [
+        854,
+        720
+      ],
+      "transform": [
+        [
+          3.1184554,
+          -0.00068235,
+          -868.67713695
+        ],
+        [
+          0.00068235,
+          3.1184554,
+          -21.03112492
+        ]
+      ],
+      "matched_points": 99,
+      "common_coverage": 1.0,
+      "mean_art_delta": 9.4516
+    },
+    {
+      "path": "Queen's Wish Files/Queen's Wish Graphics Core/G13732.jpg",
+      "sha256": "8b66f6d23acf75da1ab80cd579f502ec2e08480f65060ad963b69bdbbae39ba3",
+      "size": [
+        854,
+        720
+      ],
+      "transform": [
+        [
+          3.1188211,
+          0.00087556,
+          -1723.10679283
+        ],
+        [
+          -0.00087556,
+          3.1188211,
+          -20.1691827
+        ]
+      ],
+      "matched_points": 72,
+      "common_coverage": 1.0,
+      "mean_art_delta": 11.8706
+    },
+    {
+      "path": "Queen's Wish Files/Queen's Wish Graphics Core/G13733.jpg",
+      "sha256": "a71c4ad11446a6a98c2e73b22b1e3f5b2bf4d863cc7b1851624fa01272f6aac1",
+      "size": [
+        854,
+        720
+      ],
+      "transform": [
+        [
+          3.11835503,
+          0.00026732,
+          -14.80986815
+        ],
+        [
+          -0.00026732,
+          3.11835503,
+          -740.64825732
+        ]
+      ],
+      "matched_points": 146,
+      "common_coverage": 1.0,
+      "mean_art_delta": 12.5715
+    },
+    {
+      "path": "Queen's Wish Files/Queen's Wish Graphics Core/G13734.jpg",
+      "sha256": "0ed498e4be8b0c350cdb90a444afdeec5273fa3ec2ef32d12f295313e7872a53",
+      "size": [
+        854,
+        720
+      ],
+      "transform": [
+        [
+          3.11826435,
+          0.0002276,
+          -868.69762723
+        ],
+        [
+          -0.0002276,
+          3.11826435,
+          -740.59103442
+        ]
+      ],
+      "matched_points": 88,
+      "common_coverage": 1.0,
+      "mean_art_delta": 9.4786
+    },
+    {
+      "path": "Queen's Wish Files/Queen's Wish Graphics Core/G13735.jpg",
+      "sha256": "7d4c1bd3cb608cd63ded4f34dc46f89ca133ede8bf9f75fe5bfe8f9cb181a711",
+      "size": [
+        854,
+        720
+      ],
+      "transform": [
+        [
+          3.11861445,
+          0.00020056,
+          -1722.92545912
+        ],
+        [
+          -0.00020056,
+          3.11861445,
+          -740.61681966
+        ]
+      ],
+      "matched_points": 92,
+      "common_coverage": 1.0,
+      "mean_art_delta": 10.8902
+    },
+    {
+      "path": "Queen's Wish Files/Queen's Wish Graphics Core/G13800.jpg",
+      "sha256": "5c5dd05c93e16d1a3a3176f7bff21325faa9351e563ae9de3f44124262eefe22",
+      "size": [
+        2560,
+        1440
+      ],
+      "transform": [
+        [
+          3.11845505,
+          -4.454e-05,
+          -114.92199319
+        ],
+        [
+          4.454e-05,
+          3.11845505,
+          -1550.96027542
+        ]
+      ],
+      "matched_points": 673,
+      "common_coverage": 1.0,
+      "mean_art_delta": 12.8485
+    },
+    {
+      "path": "Queen's Wish Files/Queen's Wish Graphics Core/G13801.jpg",
+      "sha256": "fd7f690cfe2d7dc9339b7b043d58dfc016c9fdb8621435e587bc03e9a3b337ed",
+      "size": [
+        427,
+        360
+      ],
+      "transform": [
+        [
+          1.5673989,
+          -0.0005507,
+          -485.76179836
+        ],
+        [
+          0.0005507,
+          1.5673989,
+          -780.58987448
+        ]
+      ],
+      "matched_points": 85,
+      "common_coverage": 1.0,
+      "mean_art_delta": 10.488
+    },
+    {
+      "path": "Queen's Wish Files/Queen's Wish Graphics Core/G13802.jpg",
+      "sha256": "d23f2b8d2054a9e153b36bd9188eed9c8deab8cc7c6f5f44714aeb5530db2492",
+      "size": [
+        427,
+        360
+      ],
+      "transform": [
+        [
+          1.5670418,
+          0.00029128,
+          -913.15604946
+        ],
+        [
+          -0.00029128,
+          1.5670418,
+          -779.96769176
+        ]
+      ],
+      "matched_points": 81,
+      "common_coverage": 1.0,
+      "mean_art_delta": 8.4908
+    },
+    {
+      "path": "Queen's Wish Files/Queen's Wish Graphics Core/G13803.jpg",
+      "sha256": "7f540e337c8be9dd01a193bacc4042fccaa59dfd8605aca61d70ce43cec6dfb2",
+      "size": [
+        427,
+        360
+      ],
+      "transform": [
+        [
+          1.56650995,
+          0.00047509,
+          -59.27190602
+        ],
+        [
+          -0.00047509,
+          1.56650995,
+          -1139.79208363
+        ]
+      ],
+      "matched_points": 57,
+      "common_coverage": 1.0,
+      "mean_art_delta": 10.2959
+    },
+    {
+      "path": "Queen's Wish Files/Queen's Wish Graphics Core/G13804.jpg",
+      "sha256": "74c8ba649d845650bf67cda0d8ec99a6754502e5e9101d11af27c319d39bf352",
+      "size": [
+        427,
+        360
+      ],
+      "transform": [
+        [
+          1.56714466,
+          0.00011145,
+          -486.13190066
+        ],
+        [
+          -0.00011145,
+          1.56714466,
+          -1140.31282212
+        ]
+      ],
+      "matched_points": 174,
+      "common_coverage": 1.0,
+      "mean_art_delta": 14.2854
+    },
+    {
+      "path": "Queen's Wish Files/Queen's Wish Graphics Core/G13805.jpg",
+      "sha256": "61560f28334192dd0d69c5a6df01c0c4cd198c4605f2f65b1ce6682afaab11c6",
+      "size": [
+        427,
+        360
+      ],
+      "transform": [
+        [
+          1.56707113,
+          0.00037532,
+          -913.35568291
+        ],
+        [
+          -0.00037532,
+          1.56707113,
+          -1139.93480006
+        ]
+      ],
+      "matched_points": 159,
+      "common_coverage": 1.0,
+      "mean_art_delta": 7.9957
+    },
+    {
+      "path": "Queen's Wish Files/Queen's Wish Graphics Core/G13810.jpg",
+      "sha256": "2977b3a1e2477accba48583176b848b443b4aea30e0a4d7369d6e36a929818e3",
+      "size": [
+        456,
+        512
+      ],
+      "transform": [
+        [
+          2.22649433,
+          0.00046484,
+          -82.52192235
+        ],
+        [
+          -0.00046484,
+          2.22649433,
+          -1109.20832491
+        ]
+      ],
+      "matched_points": 72,
+      "common_coverage": 1.0,
+      "mean_art_delta": 12.0913
+    },
+    {
+      "path": "Queen's Wish Files/Queen's Wish Graphics Core/G13811.jpg",
+      "sha256": "a418298b6581487791cdb8811300a9a2c8c09e771eaae6d2aa69468f1ddaee4d",
+      "size": [
+        456,
+        512
+      ],
+      "transform": [
+        [
+          2.22556695,
+          -0.00047507,
+          -537.74135744
+        ],
+        [
+          0.00047507,
+          2.22556695,
+          -1108.94575082
+        ]
+      ],
+      "matched_points": 69,
+      "common_coverage": 1.0,
+      "mean_art_delta": 11.3557
+    },
+    {
+      "path": "Queen's Wish Files/Queen's Wish Graphics Core/G13812.jpg",
+      "sha256": "baa8bb70673da747538812553a4a1238f128eb9872649d3a34d5614cd9a852e5",
+      "size": [
+        456,
+        512
+      ],
+      "transform": [
+        [
+          2.22685444,
+          -0.0005408,
+          -994.22203951
+        ],
+        [
+          0.0005408,
+          2.22685444,
+          -1109.71017319
+        ]
+      ],
+      "matched_points": 32,
+      "common_coverage": 1.0,
+      "mean_art_delta": 10.1827
+    },
+    {
+      "path": "Queen's Wish Files/Queen's Wish Graphics Core/G13813.jpg",
+      "sha256": "3018cfd350e20e0f460c87a2ad32782300e77633d2789213ea645f3e0e055edf",
+      "size": [
+        456,
+        512
+      ],
+      "transform": [
+        [
+          2.22586583,
+          0.00079467,
+          -82.97458224
+        ],
+        [
+          -0.00079467,
+          2.22586583,
+          -1620.75617429
+        ]
+      ],
+      "matched_points": 40,
+      "common_coverage": 1.0,
+      "mean_art_delta": 10.424
+    },
+    {
+      "path": "Queen's Wish Files/Queen's Wish Graphics Core/G13814.jpg",
+      "sha256": "39f5f0c88d839cdb1a7a568ddada896047d64077932178f43e0555a4dde9409c",
+      "size": [
+        456,
+        512
+      ],
+      "transform": [
+        [
+          2.22567884,
+          -0.00069883,
+          -537.63374077
+        ],
+        [
+          0.00069883,
+          2.22567884,
+          -1620.91471436
+        ]
+      ],
+      "matched_points": 97,
+      "common_coverage": 1.0,
+      "mean_art_delta": 16.1506
+    },
+    {
+      "path": "Queen's Wish Files/Queen's Wish Graphics Core/G13815.jpg",
+      "sha256": "b1f289740c3b04e068e9841b38e93c030df463f4895131695a9bf7baae20ed41",
+      "size": [
+        456,
+        512
+      ],
+      "transform": [
+        [
+          2.22576104,
+          -0.00124791,
+          -993.04580003
+        ],
+        [
+          0.00124791,
+          2.22576104,
+          -1621.46496132
+        ]
+      ],
+      "matched_points": 107,
+      "common_coverage": 1.0,
+      "mean_art_delta": 13.6816
+    },
+    {
+      "path": "Queen's Wish Files/Queen's Wish Graphics Core/G13820.jpg",
+      "sha256": "b8f8b80265ab22085768b2cf647156f08322d0338df9b1862e131bbbf8e43048",
+      "size": [
+        640,
+        540
+      ],
+      "transform": [
+        [
+          2.34336125,
+          0.00059999,
+          -86.91153977
+        ],
+        [
+          -0.00059999,
+          2.34336125,
+          -1166.37180831
+        ]
+      ],
+      "matched_points": 95,
+      "common_coverage": 1.0,
+      "mean_art_delta": 11.8906
+    },
+    {
+      "path": "Queen's Wish Files/Queen's Wish Graphics Core/G13821.jpg",
+      "sha256": "c86d1862f48da91e10aabd4e2d1c41b29d3de59c3d145a2a06b34007ba57831f",
+      "size": [
+        640,
+        540
+      ],
+      "transform": [
+        [
+          2.34387289,
+          -0.0007281,
+          -726.3734685
+        ],
+        [
+          0.0007281,
+          2.34387289,
+          -1166.99730385
+        ]
+      ],
+      "matched_points": 87,
+      "common_coverage": 1.0,
+      "mean_art_delta": 11.9764
+    },
+    {
+      "path": "Queen's Wish Files/Queen's Wish Graphics Core/G13822.jpg",
+      "sha256": "175d9de45135678de294c4740dc1ee1f1fc92a6f3fa5b2d0e1101a43f3b0223d",
+      "size": [
+        640,
+        540
+      ],
+      "transform": [
+        [
+          2.34318307,
+          -0.00020186,
+          -1366.46052666
+        ],
+        [
+          0.00020186,
+          2.34318307,
+          -1166.44667791
+        ]
+      ],
+      "matched_points": 76,
+      "common_coverage": 1.0,
+      "mean_art_delta": 9.3209
+    },
+    {
+      "path": "Queen's Wish Files/Queen's Wish Graphics Core/G13823.jpg",
+      "sha256": "ad0eff726792846c449aad8957ba2be83fa5eef97d01350732f1bfabd3565054",
+      "size": [
+        640,
+        540
+      ],
+      "transform": [
+        [
+          2.3430619,
+          0.00083136,
+          -87.23408148
+        ],
+        [
+          -0.00083136,
+          2.3430619,
+          -1706.10224541
+        ]
+      ],
+      "matched_points": 54,
+      "common_coverage": 1.0,
+      "mean_art_delta": 11.4864
+    },
+    {
+      "path": "Queen's Wish Files/Queen's Wish Graphics Core/G13824.jpg",
+      "sha256": "7b6c671b7d886b91b63caae61d1aff1865b508e1e493979eb9d94e55d7b46230",
+      "size": [
+        640,
+        540
+      ],
+      "transform": [
+        [
+          2.34361077,
+          -0.00025537,
+          -726.55204691
+        ],
+        [
+          0.00025537,
+          2.34361077,
+          -1706.80571506
+        ]
+      ],
+      "matched_points": 196,
+      "common_coverage": 1.0,
+      "mean_art_delta": 16.7536
+    },
+    {
+      "path": "Queen's Wish Files/Queen's Wish Graphics Core/G13825.jpg",
+      "sha256": "82d6701a442c328c64c2b26a6bcc28ef074863d79653959f2e9a0b54b7f7e141",
+      "size": [
+        640,
+        540
+      ],
+      "transform": [
+        [
+          2.34257217,
+          0.00034948,
+          -1366.45931922
+        ],
+        [
+          -0.00034948,
+          2.34257217,
+          -1705.44019558
+        ]
+      ],
+      "matched_points": 157,
+      "common_coverage": 1.0,
+      "mean_art_delta": 8.7686
+    },
+    {
+      "path": "Queen's Wish Files/Queen's Wish Graphics Core/G13830.jpg",
+      "sha256": "39e14298285d10e54bbb17b1c133f9930b9506f57e3f80a00cc2a89e855a5656",
+      "size": [
+        854,
+        720
+      ],
+      "transform": [
+        [
+          3.11872376,
+          0.00079168,
+          -114.2615992
+        ],
+        [
+          -0.00079168,
+          3.11872376,
+          -1550.85675596
+        ]
+      ],
+      "matched_points": 98,
+      "common_coverage": 1.0,
+      "mean_art_delta": 12.1618
+    },
+    {
+      "path": "Queen's Wish Files/Queen's Wish Graphics Core/G13831.jpg",
+      "sha256": "938a7cec40f6ba09a9d5ae46f1d3486e45a16934d40d15cbc1e268cd18b44855",
+      "size": [
+        854,
+        720
+      ],
+      "transform": [
+        [
+          3.11919163,
+          -0.00111824,
+          -967.30100821
+        ],
+        [
+          0.00111824,
+          3.11919163,
+          -1551.66643474
+        ]
+      ],
+      "matched_points": 96,
+      "common_coverage": 1.0,
+      "mean_art_delta": 12.2995
+    },
+    {
+      "path": "Queen's Wish Files/Queen's Wish Graphics Core/G13832.jpg",
+      "sha256": "d5078eec6b30d6820f542465925881b000318efae55eef7dbf112c917b619ccf",
+      "size": [
+        854,
+        720
+      ],
+      "transform": [
+        [
+          3.11790078,
+          0.00050267,
+          -1821.60504636
+        ],
+        [
+          -0.00050267,
+          3.11790078,
+          -1550.0275987
+        ]
+      ],
+      "matched_points": 78,
+      "common_coverage": 1.0,
+      "mean_art_delta": 9.4291
+    },
+    {
+      "path": "Queen's Wish Files/Queen's Wish Graphics Core/G13833.jpg",
+      "sha256": "4178fd46923516a361c6a1810e5cb19b240d7925ac9633cf8dc7976dd0ebcfd9",
+      "size": [
+        854,
+        720
+      ],
+      "transform": [
+        [
+          3.11788521,
+          0.0005966,
+          -114.17706316
+        ],
+        [
+          -0.0005966,
+          3.11788521,
+          -2270.16383137
+        ]
+      ],
+      "matched_points": 62,
+      "common_coverage": 1.0,
+      "mean_art_delta": 11.6481
+    },
+    {
+      "path": "Queen's Wish Files/Queen's Wish Graphics Core/G13834.jpg",
+      "sha256": "1b5ec98bcd9489c7fa24f1dde11066fcd86d13cb1b506d98a63d799042ef64d2",
+      "size": [
+        854,
+        720
+      ],
+      "transform": [
+        [
+          3.11907522,
+          -9.958e-05,
+          -967.96090758
+        ],
+        [
+          9.958e-05,
+          3.11907522,
+          -2271.31078736
+        ]
+      ],
+      "matched_points": 199,
+      "common_coverage": 1.0,
+      "mean_art_delta": 17.0409
+    },
+    {
+      "path": "Queen's Wish Files/Queen's Wish Graphics Core/G13835.jpg",
+      "sha256": "d1b09be78a7962b6f6b6397f79eec725a9a1600103fcee51b634e3931a17f8e5",
+      "size": [
+        854,
+        720
+      ],
+      "transform": [
+        [
+          3.11785478,
+          0.00051829,
+          -1821.7157667
+        ],
+        [
+          -0.00051829,
+          3.11785478,
+          -2269.78666522
+        ]
+      ],
+      "matched_points": 171,
+      "common_coverage": 1.0,
+      "mean_art_delta": 8.8875
+    },
+    {
+      "path": "Queen's Wish Files/Queen's Wish Graphics Core/G13900.jpg",
+      "sha256": "559ad16a229e140f3ef262b57b60298d31dcdc9e4aa19b8e6f66ce1c7cd7fcb7",
+      "size": [
+        2560,
+        1440
+      ],
+      "transform": [
+        [
+          3.11851256,
+          -1.27e-05,
+          -430.94988307
+        ],
+        [
+          1.27e-05,
+          3.11851256,
+          -18.95524733
+        ]
+      ],
+      "matched_points": 561,
+      "common_coverage": 1.0,
+      "mean_art_delta": 11.037
+    },
+    {
+      "path": "Queen's Wish Files/Queen's Wish Graphics Core/G13901.jpg",
+      "sha256": "f4fbadcbcf3a02e41f2a93ddab94d5a95024ad4049063d57ae600f50208b8bcb",
+      "size": [
+        427,
+        360
+      ],
+      "transform": [
+        [
+          1.56694999,
+          0.0002973,
+          -644.73687817
+        ],
+        [
+          -0.0002973,
+          1.56694999,
+          -11.12246236
+        ]
+      ],
+      "matched_points": 34,
+      "common_coverage": 1.0,
+      "mean_art_delta": 7.8617
+    },
+    {
+      "path": "Queen's Wish Files/Queen's Wish Graphics Core/G13902.jpg",
+      "sha256": "39cb39c1813ba532613ceeab8a8543cba9c85e04d6197bfde7de7290e15d0df6",
+      "size": [
+        427,
+        360
+      ],
+      "transform": [
+        [
+          1.56668291,
+          -0.00015209,
+          -1071.46939912
+        ],
+        [
+          0.00015209,
+          1.56668291,
+          -11.35096057
+        ]
+      ],
+      "matched_points": 50,
+      "common_coverage": 1.0,
+      "mean_art_delta": 9.2091
+    },
+    {
+      "path": "Queen's Wish Files/Queen's Wish Graphics Core/G13903.jpg",
+      "sha256": "2868669bc37cc5533f242112eaa224fe90ca566489358355f962f159f0f16cba",
+      "size": [
+        427,
+        360
+      ],
+      "transform": [
+        [
+          1.56644827,
+          -0.00028794,
+          -217.55040116
+        ],
+        [
+          0.00028794,
+          1.56644827,
+          -371.24934289
+        ]
+      ],
+      "matched_points": 41,
+      "common_coverage": 1.0,
+      "mean_art_delta": 9.0985
+    },
+    {
+      "path": "Queen's Wish Files/Queen's Wish Graphics Core/G13904.jpg",
+      "sha256": "6202295b859a77b022c011525f258f3f3468b41bcbada76f5ecf913192a2c745",
+      "size": [
+        427,
+        360
+      ],
+      "transform": [
+        [
+          1.56666044,
+          0.00039268,
+          -644.72171664
+        ],
+        [
+          -0.00039268,
+          1.56666044,
+          -371.08289216
+        ]
+      ],
+      "matched_points": 96,
+      "common_coverage": 1.0,
+      "mean_art_delta": 9.4126
+    },
+    {
+      "path": "Queen's Wish Files/Queen's Wish Graphics Core/G13905.jpg",
+      "sha256": "e31f86701283b6949c89bbf4b7d69f3d779509ef2286ad0d5902282358387ef5",
+      "size": [
+        427,
+        360
+      ],
+      "transform": [
+        [
+          1.56690849,
+          -5.63e-06,
+          -1071.68437561
+        ],
+        [
+          5.63e-06,
+          1.56690849,
+          -371.34927104
+        ]
+      ],
+      "matched_points": 108,
+      "common_coverage": 1.0,
+      "mean_art_delta": 6.8488
+    },
+    {
+      "path": "Queen's Wish Files/Queen's Wish Graphics Core/G13910.jpg",
+      "sha256": "6cd50a64ecebc396d76b24be4cf70f2eaff1661d14fae18d09d2563119b76dd5",
+      "size": [
+        456,
+        512
+      ],
+      "transform": [
+        [
+          2.226195,
+          1.29e-05,
+          -762.87801088
+        ],
+        [
+          -1.29e-05,
+          2.226195,
+          -15.42917531
+        ]
+      ],
+      "matched_points": 62,
+      "common_coverage": 1.0,
+      "mean_art_delta": 8.4415
+    },
+    {
+      "path": "Queen's Wish Files/Queen's Wish Graphics Core/G13911.jpg",
+      "sha256": "5b5f343b72f6c1cac9dd719a3d4b3a28b9e3b88793854ea402cf27e2835051e2",
+      "size": [
+        456,
+        512
+      ],
+      "transform": [
+        [
+          2.22680835,
+          0.00056514,
+          -1219.4263085
+        ],
+        [
+          -0.00056514,
+          2.22680835,
+          -15.11480405
+        ]
+      ],
+      "matched_points": 53,
+      "common_coverage": 1.0,
+      "mean_art_delta": 12.6478
+    },
+    {
+      "path": "Queen's Wish Files/Queen's Wish Graphics Core/G13912.jpg",
+      "sha256": "aad0e02c7921512d349a5484307d80231140ef56d183628ad456a4e51ea3a2e3",
+      "size": [
+        456,
+        512
+      ],
+      "transform": [
+        [
+          2.22595073,
+          -0.0012881,
+          -1674.56833777
+        ],
+        [
+          0.0012881,
+          2.22595073,
+          -16.46674938
+        ]
+      ],
+      "matched_points": 12,
+      "common_coverage": 1.0,
+      "mean_art_delta": 9.2147
+    },
+    {
+      "path": "Queen's Wish Files/Queen's Wish Graphics Core/G13913.jpg",
+      "sha256": "eae839bd0ac610d61ebbfff4a546e6406b9527cb825b224a10b07d846750cf79",
+      "size": [
+        456,
+        512
+      ],
+      "transform": [
+        [
+          2.22527773,
+          -0.0005558,
+          -762.2388894
+        ],
+        [
+          0.0005558,
+          2.22527773,
+          -527.39862284
+        ]
+      ],
+      "matched_points": 87,
+      "common_coverage": 1.0,
+      "mean_art_delta": 10.0319
+    },
+    {
+      "path": "Queen's Wish Files/Queen's Wish Graphics Core/G13914.jpg",
+      "sha256": "bae50ddcfc8488b9633acd3d0dedf872b1604f314c0a8b69b32b56438ea261d1",
+      "size": [
+        456,
+        512
+      ],
+      "transform": [
+        [
+          2.22582304,
+          -2.891e-05,
+          -1218.70024596
+        ],
+        [
+          2.891e-05,
+          2.22582304,
+          -527.33328542
+        ]
+      ],
+      "matched_points": 77,
+      "common_coverage": 1.0,
+      "mean_art_delta": 11.8783
+    },
+    {
+      "path": "Queen's Wish Files/Queen's Wish Graphics Core/G13915.jpg",
+      "sha256": "ce089565b55591a8d4db4dd67aa4ee508f6f3aeedcfcc97c1c96d1ec2e07876a",
+      "size": [
+        456,
+        512
+      ],
+      "transform": [
+        [
+          2.22673424,
+          0.00090382,
+          -1675.69398466
+        ],
+        [
+          -0.00090382,
+          2.22673424,
+          -526.8171945
+        ]
+      ],
+      "matched_points": 51,
+      "common_coverage": 1.0,
+      "mean_art_delta": 5.9955
+    },
+    {
+      "path": "Queen's Wish Files/Queen's Wish Graphics Core/G13920.jpg",
+      "sha256": "f25bb5156aa04d441e875385be416a024f3baf2ebf400559890416eded5a9597",
+      "size": [
+        640,
+        540
+      ],
+      "transform": [
+        [
+          2.34306617,
+          -2.77e-06,
+          -323.92812915
+        ],
+        [
+          2.77e-06,
+          2.34306617,
+          -15.15319073
+        ]
+      ],
+      "matched_points": 172,
+      "common_coverage": 1.0,
+      "mean_art_delta": 12.7997
+    },
+    {
+      "path": "Queen's Wish Files/Queen's Wish Graphics Core/G13921.jpg",
+      "sha256": "c7efed3a84205d805e28ec970080e13f6e393cc47054d9432dda38d69e7425ab",
+      "size": [
+        640,
+        540
+      ],
+      "transform": [
+        [
+          2.34343979,
+          -5.826e-05,
+          -964.12484581
+        ],
+        [
+          5.826e-05,
+          2.34343979,
+          -15.20892365
+        ]
+      ],
+      "matched_points": 39,
+      "common_coverage": 1.0,
+      "mean_art_delta": 8.7902
+    },
+    {
+      "path": "Queen's Wish Files/Queen's Wish Graphics Core/G13922.jpg",
+      "sha256": "c24b7644f8959c8e6c160bf329a7d279f50e2e7da92a3b1ed95d15286af3eecd",
+      "size": [
+        640,
+        540
+      ],
+      "transform": [
+        [
+          2.34338205,
+          -7.429e-05,
+          -1604.07645404
+        ],
+        [
+          7.429e-05,
+          2.34338205,
+          -15.23319861
+        ]
+      ],
+      "matched_points": 47,
+      "common_coverage": 1.0,
+      "mean_art_delta": 10.27
+    },
+    {
+      "path": "Queen's Wish Files/Queen's Wish Graphics Core/G13923.jpg",
+      "sha256": "0cc6b651bd343e012945a00c62d453c40c619eced93cf3636ca8bfa5013ed1f3",
+      "size": [
+        640,
+        540
+      ],
+      "transform": [
+        [
+          2.34328005,
+          -9.575e-05,
+          -324.00472948
+        ],
+        [
+          9.575e-05,
+          2.34328005,
+          -555.17707109
+        ]
+      ],
+      "matched_points": 45,
+      "common_coverage": 1.0,
+      "mean_art_delta": 10.2728
+    },
+    {
+      "path": "Queen's Wish Files/Queen's Wish Graphics Core/G13924.jpg",
+      "sha256": "9e53b0442ed997bb5e370a10818c8028367fdf8f78e3a80b58e77b48af10a3fb",
+      "size": [
+        640,
+        540
+      ],
+      "transform": [
+        [
+          2.34316935,
+          -5.877e-05,
+          -963.94971544
+        ],
+        [
+          5.877e-05,
+          2.34316935,
+          -555.13819659
+        ]
+      ],
+      "matched_points": 89,
+      "common_coverage": 1.0,
+      "mean_art_delta": 10.3113
+    },
+    {
+      "path": "Queen's Wish Files/Queen's Wish Graphics Core/G13925.jpg",
+      "sha256": "cb1a45ce1a961f9cde9be318bad4d79546f9530f22db5bd0b8dc7ba76c02a182",
+      "size": [
+        640,
+        540
+      ],
+      "transform": [
+        [
+          2.34339805,
+          8.456e-05,
+          -1604.2164981
+        ],
+        [
+          -8.456e-05,
+          2.34339805,
+          -555.12390067
+        ]
+      ],
+      "matched_points": 109,
+      "common_coverage": 1.0,
+      "mean_art_delta": 7.6639
+    },
+    {
+      "path": "Queen's Wish Files/Queen's Wish Graphics Core/G13930.jpg",
+      "sha256": "5f4c49f36e07684b264d957ca3313fb6ce93f768e61384d363013c309dd26ca3",
+      "size": [
+        854,
+        720
+      ],
+      "transform": [
+        [
+          3.11818557,
+          -0.00014616,
+          -429.61082717
+        ],
+        [
+          0.00014616,
+          3.11818557,
+          -18.76906162
+        ]
+      ],
+      "matched_points": 185,
+      "common_coverage": 1.0,
+      "mean_art_delta": 13.0576
+    },
+    {
+      "path": "Queen's Wish Files/Queen's Wish Graphics Core/G13931.jpg",
+      "sha256": "103cf5f3f7d335d5a42c6dc49045833c3f0dd506b96cac611fef74469881e116",
+      "size": [
+        854,
+        720
+      ],
+      "transform": [
+        [
+          3.11881192,
+          0.0004681,
+          -1283.9954621
+        ],
+        [
+          -0.0004681,
+          3.11881192,
+          -18.47873112
+        ]
+      ],
+      "matched_points": 40,
+      "common_coverage": 1.0,
+      "mean_art_delta": 8.9716
+    },
+    {
+      "path": "Queen's Wish Files/Queen's Wish Graphics Core/G13932.jpg",
+      "sha256": "d0ac8975cae30d178e28bcba107ea99c351950e7fb1e2c16725c925006915074",
+      "size": [
+        854,
+        720
+      ],
+      "transform": [
+        [
+          3.11841398,
+          0.00036195,
+          -2137.74225503
+        ],
+        [
+          -0.00036195,
+          3.11841398,
+          -18.45571041
+        ]
+      ],
+      "matched_points": 54,
+      "common_coverage": 1.0,
+      "mean_art_delta": 10.6934
+    },
+    {
+      "path": "Queen's Wish Files/Queen's Wish Graphics Core/G13933.jpg",
+      "sha256": "9417b7de4ba47bb1dd1715c745bd1a6029c16a2dbe99b31e1ba4ebf378cc9e66",
+      "size": [
+        854,
+        720
+      ],
+      "transform": [
+        [
+          3.11881995,
+          -0.00010805,
+          -429.80616134
+        ],
+        [
+          0.00010805,
+          3.11881995,
+          -738.86955544
+        ]
+      ],
+      "matched_points": 55,
+      "common_coverage": 1.0,
+      "mean_art_delta": 10.5298
+    },
+    {
+      "path": "Queen's Wish Files/Queen's Wish Graphics Core/G13934.jpg",
+      "sha256": "d263af6a31049a3102a582039b288ce7d47fe2061699ba701222187a65895287",
+      "size": [
+        854,
+        720
+      ],
+      "transform": [
+        [
+          3.11828282,
+          0.00047171,
+          -1283.79571514
+        ],
+        [
+          -0.00047171,
+          3.11828282,
+          -738.41200497
+        ]
+      ],
+      "matched_points": 85,
+      "common_coverage": 1.0,
+      "mean_art_delta": 10.6553
+    },
+    {
+      "path": "Queen's Wish Files/Queen's Wish Graphics Core/G13935.jpg",
+      "sha256": "e491c8889338c0534f5199805d718651d07d2f23fbc5e62bd488292196d29b82",
+      "size": [
+        854,
+        720
+      ],
+      "transform": [
+        [
+          3.11878498,
+          0.00015566,
+          -2138.05654478
+        ],
+        [
+          -0.00015566,
+          3.11878498,
+          -738.69166073
+        ]
+      ],
+      "matched_points": 121,
+      "common_coverage": 1.0,
+      "mean_art_delta": 7.8742
+    }
+  ]
+}

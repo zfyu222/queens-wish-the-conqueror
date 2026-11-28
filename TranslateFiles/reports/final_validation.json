@@ -1,0 +1,31 @@
+{
+  "status": "passed",
+  "source_sha256": "f645b2718cc83368c7ccced3fb04b454e26931db003f9706b0274f721ae3681f",
+  "translation_sha256": "4f8a99075f93a8dbafdd2344964a9ec5e54239729e1b35a19cb49e294d9750cd",
+  "records": 23823,
+  "semantic_review": "full",
+  "polish": true,
+  "revision": 4,
+  "glossary": {
+    "hash": "9d4bfe782bed846ddca859d55004218f3d33f36c2c1944916782403522861e9c",
+    "path": "glossary\\r2\\freeze_df966d6b\\built\\glossary_reviewed.json",
+    "revision": 2
+  },
+  "ainiee": {
+    "actual_commit": "c50570c1dee7df7bd51316a253f0b42d10a8ca4c",
+    "expected_commit": "c50570c1dee7df7bd51316a253f0b42d10a8ca4c",
+    "license": "AGPL-3.0; Tools/AINiee/LICENSE",
+    "modules": {
+      "Domain/PromptBuilder/GlossaryHelper.py": "6b3072989b77c84787774439c79aaea7d4727fcda104667d8833b53bb490446f",
+      "Domain/TextProcessor/TextProcessor.py": "805f49f68302fab2c5832aad8c7597fb4c3382cea131618765248f30a5963eed",
+      "Infrastructure/LLMRequester/LLMClientFactory.py": "70d43af749640604813887241604edf0472a75afbbf106fb5e69cfd3753a1a4b",
+      "Infrastructure/LLMRequester/OpenaiRequester.py": "b2b1f5e6fd3a31727b2e1d2597e1bcca3e5e4db2cfec550ff6cfcd6a6cff3f79"
+    }
+  },
+  "path": "queens-wish-the-conqueror_text_translated.csv",
+  "quality_review": {
+    "report_hash": "f05d8d62dd09a0bd59c7ecb080196fbc7dc52a1223184bb42cffe93b69308ff9",
+    "reviewer": "workflow:no-disputes"
+  },
+  "in_game_check": "pending_repack"
+}

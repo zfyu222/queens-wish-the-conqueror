@@ -1,0 +1,989 @@
+{
+  "characters": [
+    {
+      "enforcement": "required",
+      "gender": "女性",
+      "recommended_translation": "苏珊",
+      "source": "Susan",
+      "term_kind": "proper_name",
+      "term_reason": "队伍名单中列出的角色姓名。",
+      "evidence_rows": [
+        125
+      ],
+      "extraction_candidates": [
+        {
+          "table": "characters",
+          "row": {
+            "enforcement": "required",
+            "gender": "女性",
+            "recommended_translation": "苏珊",
+            "source": "Susan",
+            "term_kind": "proper_name",
+            "term_reason": "队伍名单中列出的角色姓名。"
+          },
+          "extraction_count": 1,
+          "evidence_rows": [
+            125
+          ],
+          "extraction_tasks": [
+            "extract-r3-00001-24631829"
+          ]
+        }
+      ],
+      "provisional_selection": "most_extraction_proposals_then_first_seen"
+    },
+    {
+      "enforcement": "required",
+      "gender": "女性",
+      "recommended_translation": "埃尔斯佩思",
+      "source": "Elspeth",
+      "term_kind": "proper_name",
+      "term_reason": "队伍名单中列出的角色姓名。",
+      "evidence_rows": [
+        127
+      ],
+      "extraction_candidates": [
+        {
+          "table": "characters",
+          "row": {
+            "enforcement": "required",
+            "gender": "女性",
+            "recommended_translation": "埃尔斯佩思",
+            "source": "Elspeth",
+            "term_kind": "proper_name",
+            "term_reason": "队伍名单中列出的角色姓名。"
+          },
+          "extraction_count": 1,
+          "evidence_rows": [
+            127
+          ],
+          "extraction_tasks": [
+            "extract-r3-00001-24631829"
+          ]
+        }
+      ],
+      "provisional_selection": "most_extraction_proposals_then_first_seen"
+    },
+    {
+      "enforcement": "required",
+      "gender": "男性",
+      "recommended_translation": "特伦斯",
+      "source": "Terrance",
+      "term_kind": "proper_name",
+      "term_reason": "训练界面标题及队伍名单中列出的角色姓名。",
+      "evidence_rows": [
+        105,
+        128
+      ],
+      "extraction_candidates": [
+        {
+          "table": "characters",
+          "row": {
+            "enforcement": "required",
+            "gender": "男性",
+            "recommended_translation": "特伦斯",
+            "source": "Terrance",
+            "term_kind": "proper_name",
+            "term_reason": "训练界面标题及队伍名单中列出的角色姓名。"
+          },
+          "extraction_count": 1,
+          "evidence_rows": [
+            105,
+            128
+          ],
+          "extraction_tasks": [
+            "extract-r3-00001-24631829"
+          ]
+        }
+      ],
+      "provisional_selection": "most_extraction_proposals_then_first_seen"
+    },
+    {
+      "enforcement": "required",
+      "gender": "女性",
+      "recommended_translation": "帕特里夏",
+      "source": "Patricia",
+      "term_kind": "proper_name",
+      "term_reason": "队伍名单中列出的角色姓名。",
+      "evidence_rows": [
+        129
+      ],
+      "extraction_candidates": [
+        {
+          "table": "characters",
+          "row": {
+            "enforcement": "required",
+            "gender": "女性",
+            "recommended_translation": "帕特里夏",
+            "source": "Patricia",
+            "term_kind": "proper_name",
+            "term_reason": "队伍名单中列出的角色姓名。"
+          },
+          "extraction_count": 1,
+          "evidence_rows": [
+            129
+          ],
+          "extraction_tasks": [
+            "extract-r3-00001-24631829"
+          ]
+        }
+      ],
+      "provisional_selection": "most_extraction_proposals_then_first_seen"
+    }
+  ],
+  "terms": [
+    {
+      "category_path": "地名",
+      "enforcement": "required",
+      "recommended_translation": "乌卡特",
+      "source": "Ukat",
+      "term_kind": "proper_name",
+      "term_reason": "游戏地图上的地名。",
+      "evidence_rows": [
+        15
+      ],
+      "extraction_candidates": [
+        {
+          "table": "terms",
+          "row": {
+            "category_path": "地名",
+            "enforcement": "required",
+            "recommended_translation": "乌卡特",
+            "source": "Ukat",
+            "term_kind": "proper_name",
+            "term_reason": "游戏地图上的地名。"
+          },
+          "extraction_count": 1,
+          "evidence_rows": [
+            15
+          ],
+          "extraction_tasks": [
+            "extract-r3-00001-24631829"
+          ]
+        }
+      ],
+      "provisional_selection": "most_extraction_proposals_then_first_seen"
+    },
+    {
+      "category_path": "地名",
+      "enforcement": "required",
+      "recommended_translation": "沃尔",
+      "source": "The Vol",
+      "term_kind": "proper_name",
+      "term_reason": "游戏地图上的地名。",
+      "evidence_rows": [
+        16
+      ],
+      "extraction_candidates": [
+        {
+          "table": "terms",
+          "row": {
+            "category_path": "地名",
+            "enforcement": "required",
+            "recommended_translation": "沃尔",
+            "source": "The Vol",
+            "term_kind": "proper_name",
+            "term_reason": "游戏地图上的地名。"
+          },
+          "extraction_count": 1,
+          "evidence_rows": [
+            16
+          ],
+          "extraction_tasks": [
+            "extract-r3-00001-24631829"
+          ]
+        }
+      ],
+      "provisional_selection": "most_extraction_proposals_then_first_seen"
+    },
+    {
+      "category_path": "地名",
+      "enforcement": "required",
+      "recommended_translation": "阿赫里尔",
+      "source": "Ahriel",
+      "term_kind": "proper_name",
+      "term_reason": "游戏地图上的地名。",
+      "evidence_rows": [
+        17
+      ],
+      "extraction_candidates": [
+        {
+          "table": "terms",
+          "row": {
+            "category_path": "地名",
+            "enforcement": "required",
+            "recommended_translation": "阿赫里尔",
+            "source": "Ahriel",
+            "term_kind": "proper_name",
+            "term_reason": "游戏地图上的地名。"
+          },
+          "extraction_count": 1,
+          "evidence_rows": [
+            17
+          ],
+          "extraction_tasks": [
+            "extract-r3-00001-24631829"
+          ]
+        }
+      ],
+      "provisional_selection": "most_extraction_proposals_then_first_seen"
+    },
+    {
+      "category_path": "地名",
+      "enforcement": "required",
+      "recommended_translation": "钦德",
+      "source": "Chinde",
+      "term_kind": "proper_name",
+      "term_reason": "游戏地图上的地名。",
+      "evidence_rows": [
+        18
+      ],
+      "extraction_candidates": [
+        {
+          "table": "terms",
+          "row": {
+            "category_path": "地名",
+            "enforcement": "required",
+            "recommended_translation": "钦德",
+            "source": "Chinde",
+            "term_kind": "proper_name",
+            "term_reason": "游戏地图上的地名。"
+          },
+          "extraction_count": 1,
+          "evidence_rows": [
+            18
+          ],
+          "extraction_tasks": [
+            "extract-r3-00001-24631829"
+          ]
+        }
+      ],
+      "provisional_selection": "most_extraction_proposals_then_first_seen"
+    },
+    {
+      "category_path": "地名",
+      "enforcement": "required",
+      "recommended_translation": "家园沃伦",
+      "source": "Home Warren",
+      "term_kind": "proper_name",
+      "term_reason": "游戏地图上的地名。",
+      "evidence_rows": [
+        19
+      ],
+      "extraction_candidates": [
+        {
+          "table": "terms",
+          "row": {
+            "category_path": "地名",
+            "enforcement": "required",
+            "recommended_translation": "家园沃伦",
+            "source": "Home Warren",
+            "term_kind": "proper_name",
+            "term_reason": "游戏地图上的地名。"
+          },
+          "extraction_count": 1,
+          "evidence_rows": [
+            19
+          ],
+          "extraction_tasks": [
+            "extract-r3-00001-24631829"
+          ]
+        }
+      ],
+      "provisional_selection": "most_extraction_proposals_then_first_seen"
+    },
+    {
+      "category_path": "地名",
+      "enforcement": "required",
+      "recommended_translation": "萨布伦",
+      "source": "Thabblen",
+      "term_kind": "proper_name",
+      "term_reason": "对照 G160 奖章与 G200 大陆地图，二者都用了同一座靠海的圆顶城镇图案。正文 1611、1935 条明确 Thabhlen 为沃尔首都，采用常规冻结词表译名「萨布伦」。",
+      "evidence_rows": [
+        20
+      ],
+      "extraction_candidates": [
+        {
+          "table": "terms",
+          "row": {
+            "category_path": "地名",
+            "enforcement": "required",
+            "recommended_translation": "待定：Thabblen",
+            "source": "Thabblen",
+            "term_kind": "proper_name",
+            "term_reason": "地图上显示的专名；与另一处拼作 Thabhlen 的地图标签不同，现有信息不足以确认二者关系。"
+          },
+          "extraction_count": 1,
+          "evidence_rows": [
+            20
+          ],
+          "extraction_tasks": [
+            "extract-r3-00001-24631829"
+          ]
+        }
+      ],
+      "provisional_selection": "most_extraction_proposals_then_first_seen"
+    },
+    {
+      "category_path": "地名",
+      "enforcement": "required",
+      "recommended_translation": "马德拉卡",
+      "source": "Madraka",
+      "term_kind": "proper_name",
+      "term_reason": "游戏地图上的地名。",
+      "evidence_rows": [
+        21
+      ],
+      "extraction_candidates": [
+        {
+          "table": "terms",
+          "row": {
+            "category_path": "地名",
+            "enforcement": "required",
+            "recommended_translation": "马德拉卡",
+            "source": "Madraka",
+            "term_kind": "proper_name",
+            "term_reason": "游戏地图上的地名。"
+          },
+          "extraction_count": 1,
+          "evidence_rows": [
+            21
+          ],
+          "extraction_tasks": [
+            "extract-r3-00001-24631829"
+          ]
+        }
+      ],
+      "provisional_selection": "most_extraction_proposals_then_first_seen"
+    },
+    {
+      "category_path": "地名",
+      "enforcement": "required",
+      "recommended_translation": "斯利文",
+      "source": "Sliven",
+      "term_kind": "proper_name",
+      "term_reason": "游戏地图上的地名。",
+      "evidence_rows": [
+        22
+      ],
+      "extraction_candidates": [
+        {
+          "table": "terms",
+          "row": {
+            "category_path": "地名",
+            "enforcement": "required",
+            "recommended_translation": "斯利文",
+            "source": "Sliven",
+            "term_kind": "proper_name",
+            "term_reason": "游戏地图上的地名。"
+          },
+          "extraction_count": 1,
+          "evidence_rows": [
+            22
+          ],
+          "extraction_tasks": [
+            "extract-r3-00001-24631829"
+          ]
+        }
+      ],
+      "provisional_selection": "most_extraction_proposals_then_first_seen"
+    },
+    {
+      "category_path": "地名",
+      "enforcement": "required",
+      "recommended_translation": "高埃尔霍沃",
+      "source": "High Elhovo",
+      "term_kind": "proper_name",
+      "term_reason": "游戏地图上的地名。",
+      "evidence_rows": [
+        23
+      ],
+      "extraction_candidates": [
+        {
+          "table": "terms",
+          "row": {
+            "category_path": "地名",
+            "enforcement": "required",
+            "recommended_translation": "高埃尔霍沃",
+            "source": "High Elhovo",
+            "term_kind": "proper_name",
+            "term_reason": "游戏地图上的地名。"
+          },
+          "extraction_count": 1,
+          "evidence_rows": [
+            23
+          ],
+          "extraction_tasks": [
+            "extract-r3-00001-24631829"
+          ]
+        }
+      ],
+      "provisional_selection": "most_extraction_proposals_then_first_seen"
+    },
+    {
+      "category_path": "其他",
+      "enforcement": "required",
+      "recommended_translation": "女王之愿",
+      "source": "Queen’s Wish",
+      "term_kind": "proper_name",
+      "term_reason": "游戏标题的主标题部分。",
+      "evidence_rows": [
+        24
+      ],
+      "extraction_candidates": [
+        {
+          "table": "terms",
+          "row": {
+            "category_path": "其他",
+            "enforcement": "required",
+            "recommended_translation": "女王之愿",
+            "source": "Queen’s Wish",
+            "term_kind": "proper_name",
+            "term_reason": "游戏标题的主标题部分。"
+          },
+          "extraction_count": 1,
+          "evidence_rows": [
+            24
+          ],
+          "extraction_tasks": [
+            "extract-r3-00001-24631829"
+          ]
+        }
+      ],
+      "provisional_selection": "most_extraction_proposals_then_first_seen"
+    },
+    {
+      "category_path": "其他",
+      "enforcement": "required",
+      "recommended_translation": "征服者",
+      "source": "The Conqueror",
+      "term_kind": "proper_name",
+      "term_reason": "游戏标题的副标题部分。",
+      "evidence_rows": [
+        25
+      ],
+      "extraction_candidates": [
+        {
+          "table": "terms",
+          "row": {
+            "category_path": "其他",
+            "enforcement": "required",
+            "recommended_translation": "征服者",
+            "source": "The Conqueror",
+            "term_kind": "proper_name",
+            "term_reason": "游戏标题的副标题部分。"
+          },
+          "extraction_count": 1,
+          "evidence_rows": [
+            25
+          ],
+          "extraction_tasks": [
+            "extract-r3-00001-24631829"
+          ]
+        }
+      ],
+      "provisional_selection": "most_extraction_proposals_then_first_seen"
+    },
+    {
+      "category_path": "地名",
+      "enforcement": "required",
+      "recommended_translation": "贝梅列夫海",
+      "source": "Bemerev Sea",
+      "term_kind": "proper_name",
+      "term_reason": "游戏地图上的海域名称。",
+      "evidence_rows": [
+        27
+      ],
+      "extraction_candidates": [
+        {
+          "table": "terms",
+          "row": {
+            "category_path": "地名",
+            "enforcement": "required",
+            "recommended_translation": "贝梅列夫海",
+            "source": "Bemerev Sea",
+            "term_kind": "proper_name",
+            "term_reason": "游戏地图上的海域名称。"
+          },
+          "extraction_count": 1,
+          "evidence_rows": [
+            27
+          ],
+          "extraction_tasks": [
+            "extract-r3-00001-24631829"
+          ]
+        }
+      ],
+      "provisional_selection": "most_extraction_proposals_then_first_seen"
+    },
+    {
+      "category_path": "地名",
+      "enforcement": "required",
+      "recommended_translation": "大港",
+      "source": "Greatport",
+      "term_kind": "proper_name",
+      "term_reason": "游戏地图上的地名。",
+      "evidence_rows": [
+        28
+      ],
+      "extraction_candidates": [
+        {
+          "table": "terms",
+          "row": {
+            "category_path": "地名",
+            "enforcement": "required",
+            "recommended_translation": "大港",
+            "source": "Greatport",
+            "term_kind": "proper_name",
+            "term_reason": "游戏地图上的地名。"
+          },
+          "extraction_count": 1,
+          "evidence_rows": [
+            28
+          ],
+          "extraction_tasks": [
+            "extract-r3-00001-24631829"
+          ]
+        }
+      ],
+      "provisional_selection": "most_extraction_proposals_then_first_seen"
+    },
+    {
+      "category_path": "地名",
+      "enforcement": "required",
+      "recommended_translation": "梅西迪",
+      "source": "Mecidi",
+      "term_kind": "proper_name",
+      "term_reason": "游戏地图上的地名。",
+      "evidence_rows": [
+        29
+      ],
+      "extraction_candidates": [
+        {
+          "table": "terms",
+          "row": {
+            "category_path": "地名",
+            "enforcement": "required",
+            "recommended_translation": "梅西迪",
+            "source": "Mecidi",
+            "term_kind": "proper_name",
+            "term_reason": "游戏地图上的地名。"
+          },
+          "extraction_count": 1,
+          "evidence_rows": [
+            29
+          ],
+          "extraction_tasks": [
+            "extract-r3-00001-24631829"
+          ]
+        }
+      ],
+      "provisional_selection": "most_extraction_proposals_then_first_seen"
+    },
+    {
+      "category_path": "地名",
+      "enforcement": "required",
+      "recommended_translation": "哈文领地",
+      "source": "Haven Lands",
+      "term_kind": "proper_name",
+      "term_reason": "游戏地图上的区域名称。",
+      "evidence_rows": [
+        30
+      ],
+      "extraction_candidates": [
+        {
+          "table": "terms",
+          "row": {
+            "category_path": "地名",
+            "enforcement": "required",
+            "recommended_translation": "哈文领地",
+            "source": "Haven Lands",
+            "term_kind": "proper_name",
+            "term_reason": "游戏地图上的区域名称。"
+          },
+          "extraction_count": 1,
+          "evidence_rows": [
+            30
+          ],
+          "extraction_tasks": [
+            "extract-r3-00001-24631829"
+          ]
+        }
+      ],
+      "provisional_selection": "most_extraction_proposals_then_first_seen"
+    },
+    {
+      "category_path": "地名",
+      "enforcement": "required",
+      "recommended_translation": "纳卡拉",
+      "source": "Nacala",
+      "term_kind": "proper_name",
+      "term_reason": "游戏地图上的地名。",
+      "evidence_rows": [
+        31
+      ],
+      "extraction_candidates": [
+        {
+          "table": "terms",
+          "row": {
+            "category_path": "地名",
+            "enforcement": "required",
+            "recommended_translation": "纳卡拉",
+            "source": "Nacala",
+            "term_kind": "proper_name",
+            "term_reason": "游戏地图上的地名。"
+          },
+          "extraction_count": 1,
+          "evidence_rows": [
+            31
+          ],
+          "extraction_tasks": [
+            "extract-r3-00001-24631829"
+          ]
+        }
+      ],
+      "provisional_selection": "most_extraction_proposals_then_first_seen"
+    },
+    {
+      "category_path": "地名",
+      "enforcement": "required",
+      "recommended_translation": "维塔萨",
+      "source": "Vitasa",
+      "term_kind": "proper_name",
+      "term_reason": "游戏地图上的地名。",
+      "evidence_rows": [
+        32
+      ],
+      "extraction_candidates": [
+        {
+          "table": "terms",
+          "row": {
+            "category_path": "地名",
+            "enforcement": "required",
+            "recommended_translation": "维塔萨",
+            "source": "Vitasa",
+            "term_kind": "proper_name",
+            "term_reason": "游戏地图上的地名。"
+          },
+          "extraction_count": 1,
+          "evidence_rows": [
+            32
+          ],
+          "extraction_tasks": [
+            "extract-r3-00001-24631829"
+          ]
+        }
+      ],
+      "provisional_selection": "most_extraction_proposals_then_first_seen"
+    },
+    {
+      "category_path": "地名",
+      "enforcement": "required",
+      "recommended_translation": "萨布伦",
+      "source": "Thabhlen",
+      "term_kind": "proper_name",
+      "term_reason": "对照 G160 奖章与 G200 大陆地图，二者都用了同一座靠海的圆顶城镇图案。正文 1611、1935 条明确 Thabhlen 为沃尔首都，采用常规冻结词表译名「萨布伦」。",
+      "evidence_rows": [
+        33
+      ],
+      "extraction_candidates": [
+        {
+          "table": "terms",
+          "row": {
+            "category_path": "地名",
+            "enforcement": "required",
+            "recommended_translation": "待定：Thabhlen",
+            "source": "Thabhlen",
+            "term_kind": "proper_name",
+            "term_reason": "地图上显示的专名；与另一处拼作 Thabblen 的地图标签不同，现有信息不足以确认二者关系。"
+          },
+          "extraction_count": 1,
+          "evidence_rows": [
+            33
+          ],
+          "extraction_tasks": [
+            "extract-r3-00001-24631829"
+          ]
+        }
+      ],
+      "provisional_selection": "most_extraction_proposals_then_first_seen"
+    },
+    {
+      "category_path": "地名",
+      "enforcement": "required",
+      "recommended_translation": "米尔巴",
+      "source": "Mirba",
+      "term_kind": "proper_name",
+      "term_reason": "游戏地图上的地名。",
+      "evidence_rows": [
+        34
+      ],
+      "extraction_candidates": [
+        {
+          "table": "terms",
+          "row": {
+            "category_path": "地名",
+            "enforcement": "required",
+            "recommended_translation": "米尔巴",
+            "source": "Mirba",
+            "term_kind": "proper_name",
+            "term_reason": "游戏地图上的地名。"
+          },
+          "extraction_count": 1,
+          "evidence_rows": [
+            34
+          ],
+          "extraction_tasks": [
+            "extract-r3-00001-24631829"
+          ]
+        }
+      ],
+      "provisional_selection": "most_extraction_proposals_then_first_seen"
+    },
+    {
+      "applicability": {
+        "case_sensitive": true,
+        "mode": "whole_record",
+        "reason": "地图上的未完名称前缀，后续名称缺失，不能据此确定大陆专名。"
+      },
+      "category_path": "其他",
+      "enforcement": "reference",
+      "recommended_translation": "大陆：",
+      "source": "Continent of",
+      "term_kind": "game_term",
+      "term_reason": "地图图片中显示的未完成短语“Continent of”，后接名称缺失；仅能确认其为地理标签前缀，不能确定完整地名或译法。",
+      "evidence_rows": [
+        35
+      ],
+      "extraction_candidates": [
+        {
+          "table": "terms",
+          "row": {
+            "applicability": {
+              "case_sensitive": true,
+              "mode": "whole_record",
+              "reason": "地图上的未完名称前缀，后续名称缺失，不能据此确定大陆专名。"
+            },
+            "category_path": "地名",
+            "enforcement": "reference",
+            "recommended_translation": "……大陆",
+            "source": "Continent of",
+            "term_kind": "game_term",
+            "term_reason": "地图标签中的不完整地理名称前缀，不代表完整专名。"
+          },
+          "extraction_count": 1,
+          "evidence_rows": [
+            35
+          ],
+          "extraction_tasks": [
+            "extract-r3-00001-24631829"
+          ]
+        }
+      ],
+      "provisional_selection": "most_extraction_proposals_then_first_seen"
+    },
+    {
+      "category_path": "地名",
+      "enforcement": "required",
+      "recommended_translation": "萨克拉门图姆",
+      "source": "SACRAMENTUM",
+      "term_kind": "proper_name",
+      "term_reason": "地图图片中显示的地名；风格表明确给出 Sacramentum 的常规译名“萨克拉门图姆”。",
+      "evidence_rows": [
+        36
+      ],
+      "extraction_candidates": [
+        {
+          "table": "terms",
+          "row": {
+            "category_path": "地名",
+            "enforcement": "required",
+            "recommended_translation": "萨克拉门图姆",
+            "source": "SACRAMENTUM",
+            "term_kind": "proper_name",
+            "term_reason": "地图上显示的专名。"
+          },
+          "extraction_count": 1,
+          "evidence_rows": [
+            36
+          ],
+          "extraction_tasks": [
+            "extract-r3-00001-24631829"
+          ]
+        }
+      ],
+      "provisional_selection": "most_extraction_proposals_then_first_seen"
+    },
+    {
+      "category_path": "组织",
+      "enforcement": "required",
+      "recommended_translation": "Spiderweb SOFTWARE",
+      "source": "Spiderweb SOFTWARE",
+      "term_kind": "proper_name",
+      "term_reason": "游戏图片中的开发商标志名称；风格明确要求保留 Spiderweb SOFTWARE 原文。",
+      "evidence_rows": [
+        26
+      ],
+      "extraction_candidates": [
+        {
+          "table": "terms",
+          "row": {
+            "category_path": "组织",
+            "enforcement": "required",
+            "recommended_translation": "Spiderweb SOFTWARE",
+            "source": "Spiderweb SOFTWARE",
+            "term_kind": "proper_name",
+            "term_reason": "游戏画面中的开发商标志名称。"
+          },
+          "extraction_count": 1,
+          "evidence_rows": [
+            26
+          ],
+          "extraction_tasks": [
+            "extract-r3-00001-24631829"
+          ]
+        }
+      ],
+      "provisional_selection": "most_extraction_proposals_then_first_seen"
+    },
+    {
+      "applicability": {
+        "case_sensitive": true,
+        "mode": "whole_record",
+        "reason": "装备教程中箱内物品的名称，作为该界面的物品标签使用。"
+      },
+      "category_path": "物品",
+      "enforcement": "reference",
+      "recommended_translation": "铁短刃",
+      "source": "Iron Shortblade",
+      "term_kind": "game_term",
+      "term_reason": "装备教程图片中的箱内武器名称；此处指可取用的短刃武器。",
+      "evidence_rows": [
+        61
+      ],
+      "extraction_candidates": [
+        {
+          "table": "terms",
+          "row": {
+            "applicability": {
+              "case_sensitive": true,
+              "mode": "whole_record",
+              "reason": "装备教程中箱内物品的名称，作为该界面的物品标签使用。"
+            },
+            "category_path": "物品",
+            "enforcement": "reference",
+            "recommended_translation": "铁短剑",
+            "source": "Iron Shortblade",
+            "term_kind": "game_term",
+            "term_reason": "装备教程将其标为箱内可取出的武器名称。"
+          },
+          "extraction_count": 1,
+          "evidence_rows": [
+            61
+          ],
+          "extraction_tasks": [
+            "extract-r3-00001-24631829"
+          ]
+        }
+      ],
+      "provisional_selection": "most_extraction_proposals_then_first_seen"
+    },
+    {
+      "applicability": {
+        "case_sensitive": true,
+        "mode": "whole_record",
+        "reason": "队伍名单中角色所属身份的完整标签。"
+      },
+      "category_path": "身份",
+      "enforcement": "reference",
+      "recommended_translation": "哈文王室",
+      "source": "Haven Royalty",
+      "term_kind": "game_term",
+      "term_reason": "队伍名单中标示的角色身份，指哈文的王室成员。",
+      "evidence_rows": [
+        126
+      ],
+      "extraction_candidates": [
+        {
+          "table": "terms",
+          "row": {
+            "applicability": {
+              "case_sensitive": true,
+              "mode": "whole_record",
+              "reason": "队伍名单中角色所属身份的完整标签。"
+            },
+            "category_path": "身份",
+            "enforcement": "reference",
+            "recommended_translation": "哈文王室",
+            "source": "Haven Royalty",
+            "term_kind": "game_term",
+            "term_reason": "队伍名单中标示的角色身份，指哈文的王室成员。"
+          },
+          "extraction_count": 1,
+          "evidence_rows": [
+            126
+          ],
+          "extraction_tasks": [
+            "extract-r3-00001-24631829"
+          ]
+        }
+      ],
+      "provisional_selection": "most_extraction_proposals_then_first_seen"
+    },
+    {
+      "applicability": {
+        "case_sensitive": true,
+        "mode": "whole_record",
+        "reason": "队伍名单中出现的族群标签。"
+      },
+      "category_path": "种族",
+      "enforcement": "reference",
+      "recommended_translation": "乌卡特人",
+      "source": "Ukatish",
+      "term_kind": "game_term",
+      "term_reason": "队伍名单图片中的族群标签；风格说明明确 Ukatish 表族群时译为“乌卡特人”，不据此扩展至其他用法。",
+      "evidence_rows": [
+        130
+      ],
+      "extraction_candidates": [
+        {
+          "table": "terms",
+          "row": {
+            "applicability": {
+              "case_sensitive": true,
+              "mode": "whole_record",
+              "reason": "队伍名单中出现的族群标签。"
+            },
+            "category_path": "种族",
+            "enforcement": "reference",
+            "recommended_translation": "乌卡特人",
+            "source": "Ukatish",
+            "term_kind": "game_term",
+            "term_reason": "风格说明明确此处表示族群，译为乌卡特人；不据此推定其他用法。"
+          },
+          "extraction_count": 1,
+          "evidence_rows": [
+            130
+          ],
+          "extraction_tasks": [
+            "extract-r3-00001-24631829"
+          ]
+        }
+      ],
+      "provisional_selection": "most_extraction_proposals_then_first_seen"
+    }
+  ],
+  "non_translate": [],
+  "applicability_policy": 1,
+  "terminology_policy": 1,
+  "nontranslate_scope_policy": 1,
+  "corpus_evidence_policy": 1,
+  "feedback_risk_policy": 1,
+  "variant_conflict_policy": 1,
+  "stats": {
+    "character_count": 4,
+    "term_count": 25,
+    "non_translate_count": 0,
+    "total_hits": 29
+  }
+}

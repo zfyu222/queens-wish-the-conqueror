@@ -1,0 +1,179 @@
+{
+  "scope": "29 directly reviewed textures; derived map crops recorded separately",
+  "approved_textures": [
+    {
+      "asset": "G206.png",
+      "image_id": "9069deab348f25114adb7b0420f95d25031b31462fe594a404f87327f739cd59",
+      "snapshot": "d2f163f3d68c11534343f2db836be65c469c418880ee8aee945779599cf3d2e0",
+      "reason": "已装备和背包两处宋体读得清，纸纹、透明底和贴图边线保留。"
+    },
+    {
+      "asset": "G207.png",
+      "image_id": "e6d0a92697055301f3e75b201f22eff0d1a33c24e05a3133a8afc1c3ff82800f",
+      "snapshot": "d2f163f3d68c11534343f2db836be65c469c418880ee8aee945779599cf3d2e0",
+      "reason": "两处中文在背包变体上同样完整，纹理和透明边缘吻合。"
+    },
+    {
+      "asset": "G288.png",
+      "image_id": "cd1040458d0f48bf365d699cf010ed5d30cd4b969124bd09de39b6b0c7638fc4",
+      "snapshot": "d2f163f3d68c11534343f2db836be65c469c418880ee8aee945779599cf3d2e0",
+      "reason": "冒险标题可读且位置避开下方截图，原截图极小字维持现有范围。"
+    },
+    {
+      "asset": "G554.png",
+      "image_id": "f2b9cd5a810ea53085bd121d082654943cf8a0576afa9167104b6b90924a6be2",
+      "snapshot": "d2f163f3d68c11534343f2db836be65c469c418880ee8aee945779599cf3d2e0",
+      "reason": "战斗模式说明通顺，图标和留白保留。"
+    },
+    {
+      "asset": "G555.png",
+      "image_id": "fc1ab8ab55347cafc397c2f4981320be796f85e68cf2e2fa1ac68b77af047d2b",
+      "snapshot": "d2f163f3d68c11534343f2db836be65c469c418880ee8aee945779599cf3d2e0",
+      "reason": "说明一行可读，右侧箭头连到指定角色。"
+    },
+    {
+      "asset": "G564.png",
+      "image_id": "dd32d531f98155d08a5a6314cfbd4770f17f9a0bdc021fcb6760416711244add",
+      "snapshot": "d2f163f3d68c11534343f2db836be65c469c418880ee8aee945779599cf3d2e0",
+      "reason": "中文字排在原白纸标题区域，字形完整，边缘无相邻图案受损。"
+    },
+    {
+      "asset": "G128.png",
+      "image_id": "0aae436b3cc6c917f3a0837de268319ab337bec38de8ee18405be33a451c215e",
+      "snapshot": "d02248993a467f597f2d14d8bbe223a3d472bf12c3b42de673e33125c35b2dd9",
+      "reason": "菜单图集六个中文字签没有缺角或与边线重叠，透明标签和纸色标签分别保留原结构。"
+    },
+    {
+      "asset": "G133.png",
+      "image_id": "35cffa6585976742f2a2640d18db5259861925a17aabaef980265cb9b7d4db68",
+      "snapshot": "d02248993a467f597f2d14d8bbe223a3d472bf12c3b42de673e33125c35b2dd9",
+      "reason": "加载中文字位于金属边框内，背景软化处没有残留可读英文。"
+    },
+    {
+      "asset": "G158.png",
+      "image_id": "7780b1bdd08cb6908df07138b50730e8e9a8cd84cc717b68e25011060b8516ab",
+      "snapshot": "d02248993a467f597f2d14d8bbe223a3d472bf12c3b42de673e33125c35b2dd9",
+      "reason": "七行主菜单全部可读，字高、描边和中心线一致，透明底未遮挡其他资源。"
+    },
+    {
+      "asset": "G160.jpg",
+      "image_id": "1bbcb9090b51737216baa95c095813aea09753b972f0dbb159906b9e84d071af",
+      "snapshot": "d02248993a467f597f2d14d8bbe223a3d472bf12c3b42de673e33125c35b2dd9",
+      "reason": "九个奖章均已看到对应中文字，图集分隔、卷轴和城市图案保留，局部小字沿用原图尺寸。"
+    },
+    {
+      "asset": "G163.png",
+      "image_id": "e17fd6521c862d1f1250b14364a323aad726cf89e3f471a7a8e01528417ee2cd",
+      "snapshot": "d02248993a467f597f2d14d8bbe223a3d472bf12c3b42de673e33125c35b2dd9",
+      "reason": "大型主副标题字形完整，金色与外框协调，深蓝航海底纹连续。"
+    },
+    {
+      "asset": "G203.png",
+      "image_id": "3f0c38d0b4b6a017a5495527dbc20db2973ce33e67338fca5a1be8e9793d2f68",
+      "snapshot": "d02248993a467f597f2d14d8bbe223a3d472bf12c3b42de673e33125c35b2dd9",
+      "reason": "暂停菜单逐行检查完毕，选项没有挤入相邻栏。"
+    },
+    {
+      "asset": "G550.png",
+      "image_id": "5cbc71ceb17f962649d021da0daa11261d6987fb124a9b23bfe0067410483b79",
+      "snapshot": "d02248993a467f597f2d14d8bbe223a3d472bf12c3b42de673e33125c35b2dd9",
+      "reason": "文字排成两行并避开斜箭头，示意画面完整。"
+    },
+    {
+      "asset": "G551.png",
+      "image_id": "07a69473c27339d723387da94686408f5db040e96f24fb505f28e634f0fc9bf7",
+      "snapshot": "d02248993a467f597f2d14d8bbe223a3d472bf12c3b42de673e33125c35b2dd9",
+      "reason": "一行文字完整可读，指向箱子的箭头原样保留。"
+    },
+    {
+      "asset": "G553.png",
+      "image_id": "8b659019c3100863bd16ee3a9465e8306f980b2580a55a4199283bc48538547a",
+      "snapshot": "d02248993a467f597f2d14d8bbe223a3d472bf12c3b42de673e33125c35b2dd9",
+      "reason": "战斗说明两处都未挡住箭头、场景或技能图标。"
+    },
+    {
+      "asset": "G556.png",
+      "image_id": "e24e3e0e0be819f0e6d0a4ebab3949ccb618400ccdf2bf4871400f933a64d636",
+      "snapshot": "d02248993a467f597f2d14d8bbe223a3d472bf12c3b42de673e33125c35b2dd9",
+      "reason": "两行设置说明可读，齿轮箭头完整，正文不压场景。"
+    },
+    {
+      "asset": "G557.png",
+      "image_id": "f1ab53f20483c3b5f823d7dc69ac3345c90af8f429d0346466b134e26548ad13",
+      "snapshot": "d02248993a467f597f2d14d8bbe223a3d472bf12c3b42de673e33125c35b2dd9",
+      "reason": "一行文字在箭头下方完整呈现，石标示意保留。"
+    },
+    {
+      "asset": "G563.png",
+      "image_id": "3766da18aa2a9cf095c2a8f378f531c1c82a21dced700adeac24f3a581ecbdf7",
+      "snapshot": "d02248993a467f597f2d14d8bbe223a3d472bf12c3b42de673e33125c35b2dd9",
+      "reason": "两行近战远程说明避开两个箭头，技能按钮图标保持。"
+    },
+    {
+      "asset": "G500.png",
+      "image_id": "044d19c64dd3f282926aade28b166919f0567892ca4f6c9a968b70e289db5b3d",
+      "snapshot": "6efec7d2f6108adf4e1435db51257fb9137850661763b1b24abc4952678e7626",
+      "reason": "原像素按钮框、开关点和彩色图案保留，中文受原始约六像素字高限制，已用深色描画。"
+    },
+    {
+      "asset": "G501.png",
+      "image_id": "7638418f3fb3dd42e6e67efdb6a693a7bbf55917d2b0c22950f12aa0afd33d10",
+      "snapshot": "6efec7d2f6108adf4e1435db51257fb9137850661763b1b24abc4952678e7626",
+      "reason": "橙色旅行字形完整，进入图集原框内，黑色分隔线和浅底保留。"
+    },
+    {
+      "asset": "G552.png",
+      "image_id": "7c056b0ebcb84b236d8ae7efb926fab154da221624f59604464f24c72826dd43",
+      "snapshot": "6efec7d2f6108adf4e1435db51257fb9137850661763b1b24abc4952678e7626",
+      "reason": "各步骤、箱内、已装备和铁短刃已检查，图标、箭头和数字保持。"
+    },
+    {
+      "asset": "G558.png",
+      "image_id": "3c6ec853456639bb02f4d7ae2281edc3781c9f56e72a800fdcc360a244f57aed",
+      "snapshot": "6efec7d2f6108adf4e1435db51257fb9137850661763b1b24abc4952678e7626",
+      "reason": "三个说明与列表项目可辨，长说明重排在底部边框内。原箭头仍覆盖木工坊列表行的一部分。"
+    },
+    {
+      "asset": "G559.png",
+      "image_id": "38fd7057f61d27d82bd812dff135a8d9d6385ed39d6a213a7e4cb88c1557f4d5",
+      "snapshot": "6efec7d2f6108adf4e1435db51257fb9137850661763b1b24abc4952678e7626",
+      "reason": "外侧步骤和红色木工坊等小字可辨，箭头和图标不被译文遮挡。"
+    },
+    {
+      "asset": "G560.png",
+      "image_id": "ccc120387ae338de31e7f5c09f0186a11771efac8944d2b27d2b8fd6b40f42e2",
+      "snapshot": "6efec7d2f6108adf4e1435db51257fb9137850661763b1b24abc4952678e7626",
+      "reason": "三个步骤和技能使用说明完整入框，箭头尖端、技能图标和底部确认按钮保持。"
+    },
+    {
+      "asset": "G562.png",
+      "image_id": "375e60513ce987fbb14ebf1f47b5c67943ee13c693cf6e8d8aca4c7fc2d5848d",
+      "snapshot": "6efec7d2f6108adf4e1435db51257fb9137850661763b1b24abc4952678e7626",
+      "reason": "外侧三个步骤和右边名单可辨，角色和箭头保留，原有画面几何稳定。"
+    },
+    {
+      "asset": "G561.png",
+      "image_id": "eb84b3bf79c56bc07d1afa8f956082b6e929a1c1c1e216ce635a239fe817cc7e",
+      "snapshot": "e0f71b33772e3d55210855a8f819df9b51c6e15b6cc631ea526c633c9ec6e42c",
+      "reason": "第三步序号与正文同排，箭头指向原位置。旧截图左栏密集属性沿用原有行高，字小且在游戏内仍需确认实际显示效果。"
+    },
+    {
+      "asset": "G162.png",
+      "image_id": "34e61e64e06ddae1644fb744e5bb8199532bde24e91dd84cd232bb47e57c9ee4",
+      "snapshot": "fd963508dac7bdb3a2b2dcebb7fb5a0220731ac7ea70853b22597d6fcd388a8c",
+      "reason": "主副标题大小与金边留量协调，符号轮廓完整，底部原装饰和蓝底没有明显扰动。"
+    },
+    {
+      "asset": "G165.png",
+      "image_id": "3d6b69858829244a34c1cbad416cd78cf161c315fa74a731a0238ce4f24d65fa",
+      "snapshot": "fd963508dac7bdb3a2b2dcebb7fb5a0220731ac7ea70853b22597d6fcd388a8c",
+      "reason": "最小标题仍能分辨主副标题，字号、间距和金框在原像素大小下核对通过。"
+    },
+    {
+      "asset": "G200.jpg",
+      "image_id": "4ba372731b8f953f4601e31a3ea0a0f54c7a50d178abbf5e8d1890104b6402c9",
+      "snapshot": "9645644d9fe90663624bc12e46bcb0ee7c167289ac657bd5c2b33f740a0c15c4",
+      "reason": "已检查 23 处。中文地名层次和城镇位置对应，底部卷轴及罗盘未遮挡。道路与海岸在字区两侧连贯，有些小地名受原尺寸限制。"
+    }
+  ]
+}

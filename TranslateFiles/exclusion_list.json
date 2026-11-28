@@ -1,0 +1,17 @@
+[
+  {
+    "markers": "",
+    "info": "方括号标记",
+    "regex": "\\[[^\\[\\]\\s]{1,60}\\]"
+  },
+  {
+    "markers": "",
+    "info": "printf 格式化符",
+    "regex": "%(?:\\d+\\$)?[0-9.+#-]*[sdfoxXeEfgGcr%]"
+  },
+  {
+    "markers": "",
+    "info": "美元变量",
+    "regex": "\\$\\{[A-Za-z_][A-Za-z0-9_]*\\}|\\$[A-Za-z_][A-Za-z0-9_]*"
+  }
+]

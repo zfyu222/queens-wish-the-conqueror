@@ -1,0 +1,40 @@
+{
+  "status": "locally_installed_ready_for_user_test",
+  "installed_files": 497,
+  "backed_up_files": 496,
+  "game_exe_sha256": "4fc36da575f0053f775d7fb9671faaeb7924bfa09530e23fd621f724daf4779a",
+  "registry_entries": 23765,
+  "image_files": 124,
+  "sdl_exports_verified": 678,
+  "forwarded_sdl_version": "2.0.10",
+  "backup": "Repack/output/backups/20261127T181519891127Z",
+  "actual_gameplay": "pending_user_test",
+  "layout_fix": {
+    "adapter_sha256": "5ad8f9a3f126d3e51fce5fc5fe48ed124278ef5b1bd2e4c0d5aa7a1276a768b4",
+    "previous_adapter_sha256": "63ea791610bea5a61f4080b033eb49814d478c97c318ac49e026870c10f9c983",
+    "backup": "Repack/output/backups/20261128T161719905021Z",
+    "offscreen_gdi_cases_passed": 10,
+    "engine_evidence": "ev_2a89613873828061f3154349d7847d35eea8cf9786429e3ca12121820637ee13",
+    "gameplay": "pending_user_retest"
+  },
+  "ui_readability_update": {
+    "adapter_sha256": "f293ea2370299a952334ba2651f5a47b284175a73bb44869a1745780dc84cdea",
+    "previous_adapter_sha256": "5ad8f9a3f126d3e51fce5fc5fe48ed124278ef5b1bd2e4c0d5aa7a1276a768b4",
+    "backup": "Repack/output/backups/20261128T162444333290Z",
+    "shortcut_actions_checked": 29,
+    "screenshot_strings_checked": 16,
+    "negative_cases_checked": 3,
+    "offscreen_gdi_cases_passed": 10,
+    "gameplay": "pending_user_retest"
+  },
+  "tooltip_update": {
+    "adapter_sha256": "70f90b090a8ce8f2f4982e6ba941f14637197862f61850d243be372e3bfd900a",
+    "previous_adapter_sha256": "f293ea2370299a952334ba2651f5a47b284175a73bb44869a1745780dc84cdea",
+    "backup": "Repack/output/backups/20261128T163418491674Z",
+    "stat_labels_checked": 17,
+    "stat_render_inputs_checked": 51,
+    "composed_entries_checked": 5,
+    "negative_cases_checked": 2,
+    "gameplay": "pending_user_retest"
+  }
+}

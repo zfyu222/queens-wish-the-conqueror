@@ -1,0 +1,53 @@
+{
+  "sha256": "4fc36da575f0053f775d7fb9671faaeb7924bfa09530e23fd621f724daf4779a",
+  "provider": {
+    "id": "ghidra",
+    "name": "Ghidra",
+    "version": "12.1.4"
+  },
+  "functions": [
+    {
+      "address": "0x1400a69e0",
+      "role": "Text layout before byte normalization, line breaking and glyph rasterization",
+      "evidence_id": "ev_f83971f4e4849825f0e58abf482e905af5d2b655521ca146de15eb77d4a0ef52"
+    },
+    {
+      "address": "0x1400a7320",
+      "role": "Expands bracket variables before rendering",
+      "evidence_id": "ev_6398be0363069a991be03a274778ce92cb75852415e5626828d7edb8db36687e"
+    },
+    {
+      "address": "0x140009fe0",
+      "role": "Draws SDL textures with the current game viewport, clipping, color and transparency",
+      "evidence_id": "ev_7823da80cd95267c760a6d28050fe99939fe9cb415a072f4cbba911b09a650d1"
+    },
+    {
+      "address": "0x140026840",
+      "role": "Formats inspect stats as separate labels and values and builds skill text",
+      "evidence_id": "ev_d75ff74ee7c1515a374384274211559f985e6c442c19b92aa2a45d1da062a898"
+    },
+    {
+      "address": "0x1400ab2a0",
+      "role": "Measures and renders hover tooltip rows in two calls from 0x1400aafc0",
+      "evidence_id": "ev_3d32d7e99f6ff7815e761aefc674e9f3b1b61ae65076085f5e8a97aa852492f0"
+    }
+  ],
+  "renderer_global": "0x140138178",
+  "coordinate_offsets": {
+    "top": "0x140185834",
+    "left": "0x140185830"
+  },
+  "colors": {
+    "red": "0x1400f9a5c",
+    "green": "0x1400f9a54",
+    "blue": "0x1400f9a58",
+    "alpha": "0x1400f9a50"
+  },
+  "clip": "0x140138168",
+  "texture_loader": {
+    "address": "0x1400ac5b0",
+    "evidence_id": "ev_38e1535a553b07cb8e4d54c158bbf4a184be8d6f9f81fb414073700ed712fc6c",
+    "extensions_in_resolution_order": [".jpg", ".png"],
+    "graphics_id_range": [1000, 9999]
+  }
+}

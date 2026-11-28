@@ -1,0 +1,31 @@
+{
+  "version": "1.0",
+  "compatible_main": "1.0",
+  "steam_build": 20375255,
+  "exe_sha256": "4fc36da575f0053f775d7fb9671faaeb7924bfa09530e23fd621f724daf4779a",
+  "main_adapter_sha256": "70f90b090a8ce8f2f4982e6ba941f14637197862f61850d243be372e3bfd900a",
+  "enhancement_adapter_sha256": "deca8534a6ff35b104afc63d288dd383564b31fc7e3fb48180407b2f446870a6",
+  "archive_sha256": "55a37e3e9e7f790cfee4aab90755caeeb50612daea8b4db5d0e6a05aae789c92",
+  "sdl_exports_verified": 678,
+  "provider": "REA with Ghidra 12.1.4",
+  "evidence": {
+    "movement_counter": "ev_a4d2d570d0e683aa7ca5cf0a5ee71ab1e711f91c0e9fe0811b9e16e27e86fa0e",
+    "scene_projection": "ev_4ca4daf677406ce0915cec54c346d3b4c270318347e4a06ad30d5e089afb72ae",
+    "object_selector": "ev_b42cd113d3e34a68d407eae7a49eb0ba829359a3db2debc4becff27d707a1b89",
+    "world_labels": "ev_53a552c16031b167cf405824951629740a5d469af9de23a97f3c9eb7b6ec2453"
+  },
+  "controlled_checks": [
+    "native_counter_detour",
+    "movement_50_100_150_200_300",
+    "combat_speed_unchanged",
+    "camera_projection_and_idle",
+    "offscreen_font_300_and_fixed_labels",
+    "marker_position_and_selection_restoration",
+    "archive_crc_and_member_hashes",
+    "single_cmd_opens_settings_panel",
+    "apply_repeat_close_restore_reapply_and_damage_rejection",
+    "local_single_panel_update_preserved_dll_and_settings"
+  ],
+  "in_game_validation": "pending",
+  "public_release": "pending"
+}

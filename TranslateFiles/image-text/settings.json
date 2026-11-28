@@ -1,0 +1,8 @@
+{
+  "workflow": "custom",
+  "backend": "api",
+  "escalation_backend": "api",
+  "source_language": "English",
+  "target_language": "简体中文",
+  "style": "这批文字用于贴图。主菜单和暂停菜单的选项简明。游戏标题暂译《女王之愿：征服者》，主标题及副标题分别对应原图两行。保留发行商标志 Spiderweb SOFTWARE 的内容、专用图标上的数字和原文指示符。教程沿用原有步骤编号和顺序，中文须适合小图空间。地名沿用常规词表：Ukat 乌卡特，Chinde 钦德，Nacala 纳卡拉，Haven 哈文，Haven Lands 哈文领地，The Vol 沃尔，Madraka 马德拉卡，Home Warren 家园沃伦，Greatport 大港，Mirba 米尔巴，Ahriel 阿赫里尔，Mecidi 梅西迪，Sliven 斯利文，High Elhovo 高埃尔霍沃，Sacramentum 萨克拉门图姆。Ukatish 表族群时用乌卡特人。"
+}

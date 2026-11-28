@@ -1,0 +1,25 @@
+{
+  "status": "installer_replay_passed",
+  "version": "1.0",
+  "steam_build": 20375255,
+  "adapter_sha256": "70f90b090a8ce8f2f4982e6ba941f14637197862f61850d243be372e3bfd900a",
+  "manifest_sha256": "c469daad09e9fe1c80e03aae7b0ff06d9aac18b7e04ab9a403a40c0a45275ccb",
+  "target_files": 498,
+  "binary_deltas": 495,
+  "checksummed_archive_members": 506,
+  "staged_bytes": 31518301,
+  "replayed_cases": [
+    "damaged_payload_rejected",
+    "clean_install",
+    "tested_adapter_upgrade",
+    "repeat_install",
+    "uninstall",
+    "repeat_uninstall",
+    "reinstall"
+  ],
+  "generated_at_game_path": "SDL2_original.dll",
+  "gameplay_validation": "pending",
+  "release_status": "verified_for_release",
+  "archive_sha256": "461cd012fa96e41b88f943bdd26f0e4e624ad2141e583e4974c7210382ad6774",
+  "local_installed_file_hashes_verified": 498
+}

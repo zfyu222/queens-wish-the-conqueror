@@ -1,0 +1,58 @@
+{
+  "script": "latin",
+  "negative_samples": 20,
+  "weak_samples": 10,
+  "ordinary_samples": 10,
+  "qwen_batch": 100,
+  "seed": 42,
+  "images": {
+    "Queen's Wish Files/Queen's Wish Graphics Core/G128.png": {
+      "known_text": true,
+      "risks": [
+        "art"
+      ]
+    },
+    "Queen's Wish Files/Queen's Wish Graphics Core/G158.png": {
+      "known_text": true,
+      "risks": [
+        "art"
+      ]
+    },
+    "Queen's Wish Files/Queen's Wish Graphics Core/G163.png": {
+      "known_text": true,
+      "risks": [
+        "art"
+      ]
+    },
+    "Queen's Wish Files/Queen's Wish Graphics Core/G198.png": {
+      "known_text": true,
+      "risks": [
+        "art"
+      ]
+    },
+    "Queen's Wish Files/Queen's Wish Graphics Core/G200.jpg": {
+      "known_text": true,
+      "risks": [
+        "art"
+      ]
+    },
+    "Queen's Wish Files/Queen's Wish Graphics Core/G206.png": {
+      "known_text": true,
+      "risks": [
+        "art"
+      ]
+    },
+    "Queen's Wish Files/Queen's Wish Graphics Core/G207.png": {
+      "known_text": true,
+      "risks": [
+        "art"
+      ]
+    },
+    "Queen's Wish Files/Queen's Wish Graphics Core/G290.png": {
+      "known_text": true,
+      "risks": [
+        "glyph_atlas"
+      ]
+    }
+  }
+}

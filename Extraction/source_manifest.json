@@ -1,0 +1,1490 @@
+{
+  "Queen's Wish Files/QWScenData.dat": {
+    "sha256": "de784c096af11611b18d30e20bf2869627daf3dafdd896e16c5e6ad8f24a68e7",
+    "size": 17106824
+  },
+  "Queen's Wish Files/Scripts/QWauxdialogue.txt": {
+    "sha256": "56b080deda625908153d61624ade3c50bc919dac4a1bec7208d26fc29c84b4c8",
+    "size": 109571
+  },
+  "Queen's Wish Files/Scripts/aQWfloorster.txt": {
+    "sha256": "16629980c0ee9b82522f431d7b25495aa751dc1361cac331e681c8526adf698f",
+    "size": 76816
+  },
+  "Queen's Wish Files/Scripts/aQWitemschars.txt": {
+    "sha256": "0d0971215ed8a953f095943c99c9901c457b3d2b2b791c215af6ed4a58b91fb1",
+    "size": 101849
+  },
+  "Queen's Wish Files/Scripts/aQWobjsmisc.txt": {
+    "sha256": "a0d24bd03aceaa24374ef45a6847667ca53f56700e52b5e2087bd58b11c78605",
+    "size": 85842
+  },
+  "Queen's Wish Files/Scripts/basicnpc.txt": {
+    "sha256": "78a4dd506f3103ff339bba98b0871122197a979769255628ed0383d8b5df3633",
+    "size": 3255
+  },
+  "Queen's Wish Files/Scripts/buildingpost.txt": {
+    "sha256": "1831294795d01dce5dcaf767b63cd8d56755d47151efc798775c4317f8f38816",
+    "size": 1743
+  },
+  "Queen's Wish Files/Scripts/mobboss.txt": {
+    "sha256": "6df58a06ac76f7ecd027cc507a60c9a0d6262bb8a7c6d2d8e606f56f31135a4d",
+    "size": 4231
+  },
+  "Queen's Wish Files/Scripts/mobforcetk.txt": {
+    "sha256": "a2062ca468527e342b44423aa155db879d2837a1418fff741354ebab7b5da645",
+    "size": 3368
+  },
+  "Queen's Wish Files/Scripts/mobftguard.txt": {
+    "sha256": "65a557ed3ba8b52624cdf34b3f9f231ee808cbffc9fc7e940a9b4c79ed43894d",
+    "size": 2330
+  },
+  "Queen's Wish Files/Scripts/mobgroup.txt": {
+    "sha256": "e5e803ae76585827315f11e71213ef7bf80f8f17f3dc4ae6b988e0704b0a889a",
+    "size": 2489
+  },
+  "Queen's Wish Files/Scripts/mobhunter.txt": {
+    "sha256": "fd33677fa07270369b8e11b7518dbef2a7c23b22a466d1b73255f7247c41e135",
+    "size": 2912
+  },
+  "Queen's Wish Files/Scripts/mobnull.txt": {
+    "sha256": "096d63d3117d8ed4bf8fd5faa46cac58d22de187fb63c4293bb0716b47574aca",
+    "size": 664
+  },
+  "Queen's Wish Files/Scripts/mobsentry.txt": {
+    "sha256": "fbef166c5c5be2ff88f0406b9f82814622bd872487857db8797eb3eca57875c5",
+    "size": 2771
+  },
+  "Queen's Wish Files/Scripts/mobsplitter.txt": {
+    "sha256": "ddf0e9e78f9017e7e4bb46e6da8f054cb5f876aa445f7d99ec1b8fde40f48086",
+    "size": 3780
+  },
+  "Queen's Wish Files/Scripts/mobsummoned.txt": {
+    "sha256": "994f6c01abfbcf430f8d098fb0278417253f0b6dc0cf3e200e06acb7d30e8565",
+    "size": 2371
+  },
+  "Queen's Wish Files/Scripts/mobsummoner.txt": {
+    "sha256": "d614146b51b3ae11a62fa7be9e16b5d4a5975a6b11ddb1c8b69c0d2aeae2a423",
+    "size": 4169
+  },
+  "Queen's Wish Files/Scripts/mobtwopts.txt": {
+    "sha256": "acab792822c0cfa3d4670a110c0207b1a956592b6a4e5e0b36b31b32213fcc6d",
+    "size": 2567
+  },
+  "Queen's Wish Files/Scripts/o00ukatlandsdlg.txt": {
+    "sha256": "9335cd67820e6d7de8a622eca24d765cfbee721e4f542d3d128a45f8eb6818b4",
+    "size": 9736
+  },
+  "Queen's Wish Files/Scripts/o01ukatlandsdlg.txt": {
+    "sha256": "548e71ee40cf89b1f8bb9c98875b0afd5381510d4cafd16dff060bff29a59bc1",
+    "size": 14066
+  },
+  "Queen's Wish Files/Scripts/o02ukatlandsdlg.txt": {
+    "sha256": "421486ac7d3f2f2b579fc8e2f4b6a116336e0987b928dacee6caaffc1084834a",
+    "size": 10527
+  },
+  "Queen's Wish Files/Scripts/o03ukatlandsdlg.txt": {
+    "sha256": "d813631a3c47b519341b7dcbf9fb91ead71979fa45512d05e3b51806d56918c6",
+    "size": 9836
+  },
+  "Queen's Wish Files/Scripts/o04nearf1dlg.txt": {
+    "sha256": "a42492197244576ad2b7acba8fe6a310fc35fc0cf79e4b979902bfa967197328",
+    "size": 9739
+  },
+  "Queen's Wish Files/Scripts/o05shadswampdlg.txt": {
+    "sha256": "1ef57704372d2e8b6b4ff5a4857cb8584aaa5e37a0ed6b7d3fa6538a21f4ea5c",
+    "size": 9620
+  },
+  "Queen's Wish Files/Scripts/o10ukatlandsdlg.txt": {
+    "sha256": "db1929dc959cdd706cff1fc47aabd505aacb270ba0df9e47929e0eb83feb9037",
+    "size": 11321
+  },
+  "Queen's Wish Files/Scripts/o11ukatlandsdlg.txt": {
+    "sha256": "0a05c4ac81fae7d6000b6fc6cf43614697e53e2dff215c0ef7a993727264c153",
+    "size": 9623
+  },
+  "Queen's Wish Files/Scripts/o12ukatlandsdlg.txt": {
+    "sha256": "c624efdd33b4a2776a2c1109b9aa2e4bfd339ef9227c6b2003f2bba71efc1ca7",
+    "size": 13848
+  },
+  "Queen's Wish Files/Scripts/o13ukatlandsdlg.txt": {
+    "sha256": "9356df6b5cc7002b1984a9d76a99ce09d69c537a81980c8e39a1431c90572d68",
+    "size": 9960
+  },
+  "Queen's Wish Files/Scripts/o14nearnacaladlg.txt": {
+    "sha256": "17b36310d4175eeece3f0dfff900e0ed95fde943178beda346ef7cbdbbba2dbd",
+    "size": 11732
+  },
+  "Queen's Wish Files/Scripts/o16vollandsdlg.txt": {
+    "sha256": "ce8166b32d6f25b762757df33ccb103ed629427d7d73e4a46c8940fc05d2b667",
+    "size": 8752
+  },
+  "Queen's Wish Files/Scripts/o17nearthabdlg.txt": {
+    "sha256": "d9540825c99fc6e39156922a2b59a565101ed96c440e312274dc1c5620b74334",
+    "size": 11752
+  },
+  "Queen's Wish Files/Scripts/o18vollandsdlg.txt": {
+    "sha256": "ec7840b88d358b1fd8d674df24c94abd174d96d4f8035e9eda7e118093a31a84",
+    "size": 11838
+  },
+  "Queen's Wish Files/Scripts/o19nearf4dlg.txt": {
+    "sha256": "d07c78abdda3ec8a3a4293ace417b483ea5dc7ea88b224e02fb2a25b4ea2a685",
+    "size": 10258
+  },
+  "Queen's Wish Files/Scripts/o20ukatlandsdlg.txt": {
+    "sha256": "33560a3992442145cd670073a60b869322459250643dbfce49b40a847bb2acee",
+    "size": 8175
+  },
+  "Queen's Wish Files/Scripts/o21ukatlandsdlg.txt": {
+    "sha256": "8b3f1c80cf472560021afd9319047e25844e640b55cf456542e21a49d40d96f7",
+    "size": 12291
+  },
+  "Queen's Wish Files/Scripts/o23ukatborderdlg.txt": {
+    "sha256": "9caccebbe540f70312d323770a601d7cb4d790dd90461d7326adb0f2f3015edc",
+    "size": 10843
+  },
+  "Queen's Wish Files/Scripts/o24ukatborderdlg.txt": {
+    "sha256": "ea37443b02ba5ad02007b67e437ac61f63fe9a7536f7219340f12d30c5049870",
+    "size": 11475
+  },
+  "Queen's Wish Files/Scripts/o26nearF3dlg.txt": {
+    "sha256": "aa354d28e88de6207713150736bc6366cabdf81e23f8a620e5f018ebfa9ed7e4",
+    "size": 9384
+  },
+  "Queen's Wish Files/Scripts/o27thabgatesdlg.txt": {
+    "sha256": "ba31ab8ecac945c9b8d68d4e36375a907f6c895604b56b43a883ab788eb7f58a",
+    "size": 10962
+  },
+  "Queen's Wish Files/Scripts/o28vollandsdlg.txt": {
+    "sha256": "46ba2ec17fb923edb9827de7b1f7ae2b7926787fa43c5b5642b1fcf7eb8cee91",
+    "size": 8989
+  },
+  "Queen's Wish Files/Scripts/o29vollandsdlg.txt": {
+    "sha256": "008576cb505e6a6b09139d6f8d6aacdd20f25208df287001c1c2f07617786fa4",
+    "size": 9979
+  },
+  "Queen's Wish Files/Scripts/o30homewarrendlg.txt": {
+    "sha256": "c14413fa71b40a37f7b1f4710f1a3c142eb1371b597987191f755bd5e5a02d16",
+    "size": 11194
+  },
+  "Queen's Wish Files/Scripts/o31ukatlandsdlg.txt": {
+    "sha256": "06aea08f967bf81da16b91094f3bcd6c5c41a7a8374549ff5013209a91db1d44",
+    "size": 12055
+  },
+  "Queen's Wish Files/Scripts/o33havenlanddlg.txt": {
+    "sha256": "3a5be72623cb9efb2f9282e18818e8c1f24ff98beed5a166370fcb2029db0be1",
+    "size": 7610
+  },
+  "Queen's Wish Files/Scripts/o34kellerdlg.txt": {
+    "sha256": "26c2c111b8088a2b681006d8123e1abb0bcb27c531d04ddc4940f6eff56a3f5b",
+    "size": 10618
+  },
+  "Queen's Wish Files/Scripts/o35havenlanddlg.txt": {
+    "sha256": "5fc164d3716ca0afd61ff4eac359da036544bcf90323e5d592f7f67601346443",
+    "size": 8919
+  },
+  "Queen's Wish Files/Scripts/o36nearvitasadlg.txt": {
+    "sha256": "7120bafae3459688da8e57278c5b5b6044420c94b74d6b80e759aebf13eae485",
+    "size": 10801
+  },
+  "Queen's Wish Files/Scripts/o37vollandsdlg.txt": {
+    "sha256": "b58aefe159ec81f7248017ba66f41b3ff7242ea99d31ff2d564d716faed57ab6",
+    "size": 10946
+  },
+  "Queen's Wish Files/Scripts/o38vollandsdlg.txt": {
+    "sha256": "3d41421faf1867cdc25f3b6cbf5e44ff7a7cd8997fed40fe6681e2ac447efe32",
+    "size": 10087
+  },
+  "Queen's Wish Files/Scripts/o39vollandsdlg.txt": {
+    "sha256": "5a402c372706dde0017bff61aad976eadc2d2b9270a506660c28bb380054d303",
+    "size": 11057
+  },
+  "Queen's Wish Files/Scripts/o43havendckdlg.txt": {
+    "sha256": "15f4ccb84d756b1e7e7af568808f1069a7a8e0056fe6482ac7c79b98d38e928b",
+    "size": 8800
+  },
+  "Queen's Wish Files/Scripts/o44fthavendlg.txt": {
+    "sha256": "f614470ce1511d607c1f374b3449c9587b7b1bb479c217705812b989e7f9c3f8",
+    "size": 11214
+  },
+  "Queen's Wish Files/Scripts/o45havenlanddlg.txt": {
+    "sha256": "9304e0cedab962a4610666c3fdda8d78fb25e6abdce60653e9c25828b2d25ec8",
+    "size": 10059
+  },
+  "Queen's Wish Files/Scripts/o46volgatesdlg.txt": {
+    "sha256": "bf3d427f791b40fe5cf694bdadaa56e008c7aede5926d66c53d323a04ab31f1f",
+    "size": 12523
+  },
+  "Queen's Wish Files/Scripts/o47nearmirbadlg.txt": {
+    "sha256": "4d43fa3dcf6eabf321910e588a19c2d9e7de4af405fedb5fc105674fc39ee204",
+    "size": 9527
+  },
+  "Queen's Wish Files/Scripts/o48smokypeaksdlg.txt": {
+    "sha256": "c058c5b171f95e1506d527b9333660af913e77825c240c08fd76e98f456f3117",
+    "size": 11173
+  },
+  "Queen's Wish Files/Scripts/o49nearmadradlg.txt": {
+    "sha256": "c4cdde87766887ea56ddb3463c9673ea505b979aba9cd64aa03eb0b5f1117a37",
+    "size": 10758
+  },
+  "Queen's Wish Files/Scripts/o51ahrielwoodsdlg.txt": {
+    "sha256": "b9335859bd6a875ed278817c00952d30b24014dfd9e4202be27fbff03f29afde",
+    "size": 9877
+  },
+  "Queen's Wish Files/Scripts/o53havenlanddlg.txt": {
+    "sha256": "c8ac54f480fa4e279aeae7fbbcc7a5575ce42e0a868bb4d0ad551ab978070d1c",
+    "size": 9477
+  },
+  "Queen's Wish Files/Scripts/o54havenlanddlg.txt": {
+    "sha256": "5654c310760ab9fae4764f808d18bf77c5a5f973e5b6ebdac8c3c8ef6c139f68",
+    "size": 9860
+  },
+  "Queen's Wish Files/Scripts/o55havenlanddlg.txt": {
+    "sha256": "696c2377f6371251ac36204ab5b60ebb802d84798360d8bb4ba65f2a4b609357",
+    "size": 9880
+  },
+  "Queen's Wish Files/Scripts/o56havenlanddlg.txt": {
+    "sha256": "c93fa737b65d0251371d3cd5545b671595e6d49296ca6f8242b37b8800e3e13c",
+    "size": 9501
+  },
+  "Queen's Wish Files/Scripts/o57vollandsdlg.txt": {
+    "sha256": "8e5430047c4ea96987fe252bb324d506196d6110e4222f7627ea23cbd7408054",
+    "size": 10394
+  },
+  "Queen's Wish Files/Scripts/o58nearcastledlg.txt": {
+    "sha256": "43514e575d0a9de0bd2322ac6f97d4ef2f31ab760b1cf086fe8955560d5ccce8",
+    "size": 11166
+  },
+  "Queen's Wish Files/Scripts/o59volmountdlg.txt": {
+    "sha256": "7be434de4f7ffdbc2791ae22bfbe13e81ec1d0389b830aba6418c6925a97b9e5",
+    "size": 9779
+  },
+  "Queen's Wish Files/Scripts/o60ahrwoodsdlg.txt": {
+    "sha256": "417e9203ef4f7b8ba749e0cd6168f0e2e3e0218d8bafa467a20f2074d3a24daa",
+    "size": 9477
+  },
+  "Queen's Wish Files/Scripts/o61ahrielwoodsdlg.txt": {
+    "sha256": "911f861a69805314a65fd04a66568936009666b26a7f26a811aef7225468e7c0",
+    "size": 10583
+  },
+  "Queen's Wish Files/Scripts/o62ahrwoodsdlg.txt": {
+    "sha256": "02a6e01adaa63675ada8a79f7927c58dfd1e173b087c273159b2e88f1a20c9c6",
+    "size": 11920
+  },
+  "Queen's Wish Files/Scripts/o63nearF5dlg.txt": {
+    "sha256": "1633c553476a9804b9713676e3d739e83975f74477c2291d14ac127d626de9cf",
+    "size": 9944
+  },
+  "Queen's Wish Files/Scripts/o64ahrielborddlg.txt": {
+    "sha256": "da050380d9e989c2801b680339f4834552b11ab7f6e30699870a549039f53746",
+    "size": 11449
+  },
+  "Queen's Wish Files/Scripts/o65havenlanddlg.txt": {
+    "sha256": "a55e055ad876f78be134d3aa1bedb6aca8da4066376968d49475fb5c4e18c6b9",
+    "size": 9372
+  },
+  "Queen's Wish Files/Scripts/o70nearF6dlg.txt": {
+    "sha256": "706e058d5628b812eeb1b740d3ecc99c7f461aa51d9cab0082475151937cae4b",
+    "size": 16563
+  },
+  "Queen's Wish Files/Scripts/o71ahrwoodsdlg.txt": {
+    "sha256": "dbd26adfc080973f142839ac52796bad4c88d02c13065c0cdd1089f6fde85eea",
+    "size": 12134
+  },
+  "Queen's Wish Files/Scripts/o72ahrwoodsdlg.txt": {
+    "sha256": "30eaab16ef5da6a81fb84917c54aa62ab2c61bed1da9d5b0d67478673bada242",
+    "size": 9840
+  },
+  "Queen's Wish Files/Scripts/o73ahriellanddlg.txt": {
+    "sha256": "0e008f9ad5ca63502ef7f91587713c09f21d6402ad5c4012a0b2ef756d19c2c3",
+    "size": 10606
+  },
+  "Queen's Wish Files/Scripts/o74nearslivendlg.txt": {
+    "sha256": "6c81a63c53fbfeccd428914693a7b19f352363ae805198f5c478d61cbc80354c",
+    "size": 12768
+  },
+  "Queen's Wish Files/Scripts/o75ahrwoodsdlg.txt": {
+    "sha256": "8987251581c5e7c60281691a48781a9cff7e79b1a4debae95fd1c7861d74c547",
+    "size": 10535
+  },
+  "Queen's Wish Files/Scripts/o77nisselandsdlg.txt": {
+    "sha256": "ed611859aeccc95c9aa1729f602d0d64d11539124962c4a6a40b522e1fe9aa2d",
+    "size": 9745
+  },
+  "Queen's Wish Files/Scripts/o78nisselandsdlg.txt": {
+    "sha256": "a539d39267d90bf1e3e208afcbe01455c803972f19782b8ce497fa5b352ddb0a",
+    "size": 8886
+  },
+  "Queen's Wish Files/Scripts/o79nisselandsdlg.txt": {
+    "sha256": "26eb4f5052e74bac3b03764d5909fa3fc2aa3c8d2842bb350a425a8d10c2c1ec",
+    "size": 8791
+  },
+  "Queen's Wish Files/Scripts/o80ahrwoodsdlg.txt": {
+    "sha256": "d6aa81ef23ad4df39825ce54b894b89fe87fd34a82839c0789bd0a7a8b221425",
+    "size": 9444
+  },
+  "Queen's Wish Files/Scripts/o81ahrwoodsdlg.txt": {
+    "sha256": "57243fd1441f8a5f6c58284deba1ee4bdee8143f6bfe718b265e7a66c97d0026",
+    "size": 10326
+  },
+  "Queen's Wish Files/Scripts/o82ahrwoodsdlg.txt": {
+    "sha256": "569ab1851604bfda328fb77f77f614272affffe16afb0e85749d23b87f2e9e71",
+    "size": 9137
+  },
+  "Queen's Wish Files/Scripts/o85ahrielwoodsdlg.txt": {
+    "sha256": "d5687fc789051142f16075f453029b7f4f4f0acd5a49d713b1de5d183db9bf4e",
+    "size": 11385
+  },
+  "Queen's Wish Files/Scripts/o87nisselandsdlg.txt": {
+    "sha256": "253184706d3de5c91e1a2a07538f7f66441ec3060aa1523e49d7b28e9437a3a9",
+    "size": 13351
+  },
+  "Queen's Wish Files/Scripts/o88nisselandsdlg.txt": {
+    "sha256": "bdaeb8c90ba37f97f022026e693c14c5f9712d481efb6b17b862d419d6c77f45",
+    "size": 8526
+  },
+  "Queen's Wish Files/Scripts/o89nisselandsdlg.txt": {
+    "sha256": "3cbb158fa5141205e699fc4ae94d86befb827b3e0080b2802f2a6511e4199c78",
+    "size": 7739
+  },
+  "Queen's Wish Files/Scripts/o91ahrwoodsdlg.txt": {
+    "sha256": "2ea9fac1449f406f6320830cd09c3e0304cb6eeb8be3086d07bf3c5ed79aed89",
+    "size": 9303
+  },
+  "Queen's Wish Files/Scripts/o92nearelhovodlg.txt": {
+    "sha256": "4325ee663e18f95ccc5065faa085ba9f99bc7d0ed0278550d4061b698b2e8dbe",
+    "size": 10421
+  },
+  "Queen's Wish Files/Scripts/o97nisselandsdlg.txt": {
+    "sha256": "a5ef400a0fb7f0a958d83f09608fa2d28e270a7af79ece8ded27c299a2c23cfc",
+    "size": 9048
+  },
+  "Queen's Wish Files/Scripts/o98nisselandsdlg.txt": {
+    "sha256": "63797df95eaf6fbda0c7a092c7c4198c8546096b9f13ac825b7ae25231787286",
+    "size": 9022
+  },
+  "Queen's Wish Files/Scripts/o99nisselandsdlg.txt": {
+    "sha256": "88980785a976b8c6537186e9c7d4446582109a69adf00e2ecc6b979a38020476",
+    "size": 8337
+  },
+  "Queen's Wish Files/Scripts/objflaggate.txt": {
+    "sha256": "e1220d3773c18014b18b54a2db7ed9237c2152b2f29b19422a90307b708cc366",
+    "size": 1807
+  },
+  "Queen's Wish Files/Scripts/objgate.txt": {
+    "sha256": "48f2cf48284d8650590bc4bea3091e77dcb49c748d7eabcc3de125d0609194db",
+    "size": 911
+  },
+  "Queen's Wish Files/Scripts/objspokewhl.txt": {
+    "sha256": "ef5e9366dd802e2b88b62959e7b060caa932726588bdbbcac151f50672267e7b",
+    "size": 727
+  },
+  "Queen's Wish Files/Scripts/objswingdoor.txt": {
+    "sha256": "223b85389b475f03bc96bcdc0c9ff7ab43d1a229d8cc4f0fd09a98f2124eb380",
+    "size": 2282
+  },
+  "Queen's Wish Files/Scripts/objwheel.txt": {
+    "sha256": "2b982bcc8582566721d3f589b411025eaa4a48d3a3c1c262dc35b7ad6b01a4a9",
+    "size": 663
+  },
+  "Queen's Wish Files/Scripts/sparkleobj.txt": {
+    "sha256": "603374a1ec6a3fcd608d107b05971a1ad3cf34b9fb64e7af03d4e5254d0739cd",
+    "size": 978
+  },
+  "Queen's Wish Files/Scripts/stairs.txt": {
+    "sha256": "d520e089b06aec5ef95813411cea87e3e0d992c636dd53772da99409f6d0c3b5",
+    "size": 1084
+  },
+  "Queen's Wish Files/Scripts/t0miranda.txt": {
+    "sha256": "98c99f171b355e1cda4682c2122ee34e6fe7b7e042199402d080b94e5befe360",
+    "size": 3267
+  },
+  "Queen's Wish Files/Scripts/t0portal.txt": {
+    "sha256": "7944900c8b02a794f4203f1cc427b16e6d5dd55d1f9d7648da211682af8c6bce",
+    "size": 693
+  },
+  "Queen's Wish Files/Scripts/t0town0.txt": {
+    "sha256": "a474a356f65724cf0925ab1294c67e2d29c2b6bf165701ad48cf26926443b588",
+    "size": 5954
+  },
+  "Queen's Wish Files/Scripts/t0town0dlg.txt": {
+    "sha256": "371af5316c7d718a9c3bddd4a4c8e66d9a56f087495a211816d71904d5f3286a",
+    "size": 222380
+  },
+  "Queen's Wish Files/Scripts/t10deckra.txt": {
+    "sha256": "d6c7489583d5ffe751803b9c15c356120d2f7d5ad54372e1b47032766d3c2027",
+    "size": 3373
+  },
+  "Queen's Wish Files/Scripts/t10deserter.txt": {
+    "sha256": "a1af84e43b08b3ada87027bff09b768899140b97ba0f3164d40d546036e3b3d6",
+    "size": 2769
+  },
+  "Queen's Wish Files/Scripts/t10gate.txt": {
+    "sha256": "a47c2e1379c0374614e48dc26ccd23411b218cdd94ce8cc7ba76d2ab10ed1765",
+    "size": 3526
+  },
+  "Queen's Wish Files/Scripts/t10neillmansedlg.txt": {
+    "sha256": "050c20846e5b5b3ad6942dbb2cf72bf792f8a672c9514fb5218d850718a018a8",
+    "size": 14127
+  },
+  "Queen's Wish Files/Scripts/t11owen.txt": {
+    "sha256": "e01a3fb7d1e58bdc30eec32d8cc1e3c6451bb3435a85204cd248ef00453f2205",
+    "size": 2524
+  },
+  "Queen's Wish Files/Scripts/t11serpquarry.txt": {
+    "sha256": "601f86bf8bad0ee28359a7b7ac47b1a72648e7085ff9010b70f1762a867ce42c",
+    "size": 1269
+  },
+  "Queen's Wish Files/Scripts/t11serpquarrydlg.txt": {
+    "sha256": "a37384b43bd4676407e4fd8c97b6079736362a30ffd6a7f9de2a30a1969888fb",
+    "size": 13486
+  },
+  "Queen's Wish Files/Scripts/t12barbbastion.txt": {
+    "sha256": "065a3d3a629a480fb8abce757dd70c74e4e4a3e502ed0f637ae360205b277450",
+    "size": 2586
+  },
+  "Queen's Wish Files/Scripts/t12barbbastiondlg.txt": {
+    "sha256": "7bd20d1156c9f0a4cc87b318ea612c5791ed15c3ddb6bfd39cef08e423a1ce09",
+    "size": 13084
+  },
+  "Queen's Wish Files/Scripts/t13bandit.txt": {
+    "sha256": "ed7e4d608c9fb9302060bb978b5e971498c82e4b9dad8522ccea39ce28a52ded",
+    "size": 3340
+  },
+  "Queen's Wish Files/Scripts/t13brandon.txt": {
+    "sha256": "48ceed5b2afcbee0cb84d035897382e4a8fa8cd9b7648fa199618042bc286e22",
+    "size": 3285
+  },
+  "Queen's Wish Files/Scripts/t13kelleran.txt": {
+    "sha256": "00691c998aa146fd6891d9dc72cec2139af2a45a32747f5653b9c418990a0f06",
+    "size": 2436
+  },
+  "Queen's Wish Files/Scripts/t13kellerandlg.txt": {
+    "sha256": "96dfc458b461688ead4bab874c49db8fb8605f877a23eff8b91554bef5643c82",
+    "size": 27048
+  },
+  "Queen's Wish Files/Scripts/t14general.txt": {
+    "sha256": "b34547033cbf594a03edf25565282d3c0f4c338aae7c7f7586f68fa86066dacc",
+    "size": 4040
+  },
+  "Queen's Wish Files/Scripts/t14mirefangs.txt": {
+    "sha256": "423e5fc2174870e16e14e686300b0f9a9b382c8db6a5c5295fea122ff0c0d496",
+    "size": 3722
+  },
+  "Queen's Wish Files/Scripts/t14mirefangsdlg.txt": {
+    "sha256": "4763175c07ba9006dc0d3baaee031afacd5ba15b741e03a71950ac6010533f7e",
+    "size": 55485
+  },
+  "Queen's Wish Files/Scripts/t14saranga.txt": {
+    "sha256": "ae4267cf4469ca415ac9c8b0aafc27c4fc8ca842b39467f02529d16320b95037",
+    "size": 4145
+  },
+  "Queen's Wish Files/Scripts/t15nacala.txt": {
+    "sha256": "4159a88535c127bbc4b2b6236fda0dc53b7d482e3e8fa7097e6991002aa77aef",
+    "size": 4765
+  },
+  "Queen's Wish Files/Scripts/t15nacaladlg.txt": {
+    "sha256": "79a81ad269a94f05ff8b8efef3638680cbdc0f9fa6c2534fac4e47089b231ff5",
+    "size": 48154
+  },
+  "Queen's Wish Files/Scripts/t16gellumruindlg.txt": {
+    "sha256": "e908267b56eae57e813b4ad23c598bc1a2a418e9bfec6239052b1df55e10fabe",
+    "size": 11113
+  },
+  "Queen's Wish Files/Scripts/t16singer.txt": {
+    "sha256": "15936b90effc3905913d771718bcb3c1b0a10329c72170a1aa404a9bd6c0a51e",
+    "size": 4261
+  },
+  "Queen's Wish Files/Scripts/t17naga1.txt": {
+    "sha256": "de218c8ea685f3ef0c209dade33f8471c92ff046cf47f1282a646b260810f9b6",
+    "size": 4040
+  },
+  "Queen's Wish Files/Scripts/t17naga2.txt": {
+    "sha256": "571942ac01e2da4312812c9edb385d3fce2c1ec874a0737d1b958b3c1874404c",
+    "size": 4355
+  },
+  "Queen's Wish Files/Scripts/t17sevenoaks.txt": {
+    "sha256": "523e37c9bf2ffe053686dade0ebd35d0a19f3ba63290a538cd33f9986aa558f6",
+    "size": 2056
+  },
+  "Queen's Wish Files/Scripts/t17sevenoaksdlg.txt": {
+    "sha256": "d811660683b60911fcc57714665cda343f7d5a31e52a9e7bc67903528543e155",
+    "size": 13592
+  },
+  "Queen's Wish Files/Scripts/t18bigslime.txt": {
+    "sha256": "7babbe0bc549b80a7bea147aeeaa2e5d7b2b7c2085365fc217cca11df8490438",
+    "size": 5051
+  },
+  "Queen's Wish Files/Scripts/t18founclive.txt": {
+    "sha256": "ab07af3104c44a02f35c16aa4f8964b72c553d5d2ee33747eb54831a3acd9b1e",
+    "size": 1847
+  },
+  "Queen's Wish Files/Scripts/t18founclivedlg.txt": {
+    "sha256": "b448ddf1464f688cb153eba893ae7eb6944607a3e22b59238220f522fb2b2ffe",
+    "size": 12593
+  },
+  "Queen's Wish Files/Scripts/t19ghost.txt": {
+    "sha256": "af61ffb5f3e44331d4203a11728acf7c7e42658094a5a9d706f0ab62b6466cae",
+    "size": 3877
+  },
+  "Queen's Wish Files/Scripts/t19scout.txt": {
+    "sha256": "8cec3d70b8e872abdfbfdc92e853e9615ad4e33c8d10aeeafab644e267cf5760",
+    "size": 3175
+  },
+  "Queen's Wish Files/Scripts/t19shade.txt": {
+    "sha256": "793cdc2424a04135223213cff6bdfd38fcd95cfc317691de8b0805cfe7069666",
+    "size": 2587
+  },
+  "Queen's Wish Files/Scripts/t19shadowmine.txt": {
+    "sha256": "028acb99f34b6e15cf83dfa87328690b54033374ae78efc4598d24ecd0f15872",
+    "size": 1941
+  },
+  "Queen's Wish Files/Scripts/t19shadowminedlg.txt": {
+    "sha256": "b0184f6a77cb884e7c20c3d230ecfe20ef2e960aff28aafcb019ca9e26af6d74",
+    "size": 16630
+  },
+  "Queen's Wish Files/Scripts/t1town1.txt": {
+    "sha256": "0203a69f2d07bca213879dfaabc12b769676f30bb4945aa4e16d98bc6efea22f",
+    "size": 2461
+  },
+  "Queen's Wish Files/Scripts/t1town1dlg.txt": {
+    "sha256": "f4a2cd476980908d98c28f8303cacbcbd29ac040553461c589a26fc5f51e7562",
+    "size": 27729
+  },
+  "Queen's Wish Files/Scripts/t20memshade.txt": {
+    "sha256": "b5e7c5881ac07a617143694d5c77cd38f436a40be01a7c35e98a7cbe98645e6b",
+    "size": 5455
+  },
+  "Queen's Wish Files/Scripts/t20mistmaze.txt": {
+    "sha256": "f3071f79ccfabe61bf475106b9ae5a42d5e6e51b40e60b8342abbc8b2690916b",
+    "size": 3209
+  },
+  "Queen's Wish Files/Scripts/t20mistmazedlg.txt": {
+    "sha256": "916c9a3c4cb87b9e61f2fd9ecfd3459046f462c7d689b9ecb4b97a695f896ed3",
+    "size": 21997
+  },
+  "Queen's Wish Files/Scripts/t20passiveshd.txt": {
+    "sha256": "d8552f81b2fad7928657d5a044e983c4136fc1a033e1a9b335fe35ad1ef2a5f3",
+    "size": 2933
+  },
+  "Queen's Wish Files/Scripts/t20shaman.txt": {
+    "sha256": "0f0004d60364c78b45890629d2c58cce732da6bd808d2480bdc8e332e8c753fc",
+    "size": 3178
+  },
+  "Queen's Wish Files/Scripts/t21refugefen.txt": {
+    "sha256": "3b89f7a04704b735ae4e377f74c32f2b5f775cd245a4a4b9bb590623fec3cd1a",
+    "size": 5038
+  },
+  "Queen's Wish Files/Scripts/t21refugefendlg.txt": {
+    "sha256": "4dc7315a0f25114977896de56fc444a3aa894a90059b2023f139b5663e2a425b",
+    "size": 23035
+  },
+  "Queen's Wish Files/Scripts/t22gannelspan.txt": {
+    "sha256": "6fab663b96dc6ef37e5789f045449ffd5e4574f5df345bb83a50ea63354fdf36",
+    "size": 3359
+  },
+  "Queen's Wish Files/Scripts/t22gannelspandlg.txt": {
+    "sha256": "b7d70a7a8c9f0bbf277752f62592db8ae62991e1caa33ef7c2e3eea0095f3690",
+    "size": 15647
+  },
+  "Queen's Wish Files/Scripts/t22thorhal.txt": {
+    "sha256": "49409de2b14a76459e3f5cbbbbce0a01928d286503aee96ef2c713370cdf72bc",
+    "size": 3566
+  },
+  "Queen's Wish Files/Scripts/t23chinde.txt": {
+    "sha256": "0bd724899cca30f1d763de7befb87607f583700224b66c62e264d3276ada432c",
+    "size": 5780
+  },
+  "Queen's Wish Files/Scripts/t23chindedlg.txt": {
+    "sha256": "0a04017b5e6d30b3299fff34130290e765f15bf56cc5090839b455230d9011e3",
+    "size": 80292
+  },
+  "Queen's Wish Files/Scripts/t24ashfoundry.txt": {
+    "sha256": "6f5736c25a94848fa7bfcffd5410344fc84b416691bf461f3e11f21a27e7b20c",
+    "size": 1703
+  },
+  "Queen's Wish Files/Scripts/t24ashfoundrydlg.txt": {
+    "sha256": "70f400e9edd224b25ea00556396e544634ef11aefd468ee8d309a2def686ca0a",
+    "size": 15447
+  },
+  "Queen's Wish Files/Scripts/t24boar.txt": {
+    "sha256": "85862c1f01add76df88a4cf315be388c2c55d39032f35e70d57e01bf367afea1",
+    "size": 2914
+  },
+  "Queen's Wish Files/Scripts/t25fhrath.txt": {
+    "sha256": "9a1c5c119a02411ab1b4e21f06089de684fbf237f0af0ee57dc810242735725e",
+    "size": 4226
+  },
+  "Queen's Wish Files/Scripts/t25gannelest.txt": {
+    "sha256": "c9158a7bb3e687eb69a8ddcc17162974edafb7c4796efe22f9f32f64d6416683",
+    "size": 1673
+  },
+  "Queen's Wish Files/Scripts/t25gannelestdlg.txt": {
+    "sha256": "6f42676a9f7f20f05a632255a39d2c8d464c89775ab4b868da5114aeec9e61c7",
+    "size": 17899
+  },
+  "Queen's Wish Files/Scripts/t25luar.txt": {
+    "sha256": "f3e58d3f0c63522a1a0d2d450eda6164a2728b19176ad56d12408994760ab7dc",
+    "size": 4801
+  },
+  "Queen's Wish Files/Scripts/t25shaman.txt": {
+    "sha256": "fb72495a205af072ac1abfc34b2ee6e18fbeb32b8980f47496face676925dcb7",
+    "size": 4701
+  },
+  "Queen's Wish Files/Scripts/t26murkhala.txt": {
+    "sha256": "869b0fe5275eeae366478aec634727bde57184117f582b539372a1dbe3e7af3a",
+    "size": 3999
+  },
+  "Queen's Wish Files/Scripts/t26murkhaladlg.txt": {
+    "sha256": "11a4f2ea871d545d8a5fdb9e184b1cf7d6fe7407b7ffd3b9d6bed9df4e51fa27",
+    "size": 15037
+  },
+  "Queen's Wish Files/Scripts/t26naga.txt": {
+    "sha256": "ff156e0ab66a18c13e960544aa6d5dc28b2dc857e2e0b5c2bf42b4dafa0e1257",
+    "size": 3845
+  },
+  "Queen's Wish Files/Scripts/t27carrotguy.txt": {
+    "sha256": "46ae4ddfa28bdd55c99daaeacfd6e9ed4e052e15574a7d619ad69ca1a72ddecb",
+    "size": 4034
+  },
+  "Queen's Wish Files/Scripts/t27droff.txt": {
+    "sha256": "efd0e8ad5a06e1c3911f354e98859e0e30bb77b30cab550b604defcbd5643169",
+    "size": 3850
+  },
+  "Queen's Wish Files/Scripts/t27pagstake.txt": {
+    "sha256": "285938c68e29ee8dfa643f669ae69bbbdb700614774089c6b7fcda51c7893155",
+    "size": 1795
+  },
+  "Queen's Wish Files/Scripts/t27pagstakedlg.txt": {
+    "sha256": "b76fa1fec4decb7b73c3ea7fa947519056e09955dd73779a55cc8ac66f262939",
+    "size": 15161
+  },
+  "Queen's Wish Files/Scripts/t27sorcerer.txt": {
+    "sha256": "cb5576049557a5b9e056bb378645e0bf2681260a8386d5e93a26026c274fe1f7",
+    "size": 4423
+  },
+  "Queen's Wish Files/Scripts/t28fortbandlg.txt": {
+    "sha256": "fdf04503c540041477214d8c52a49ded6445c943a55dc5aaff278f2204ec390f",
+    "size": 12105
+  },
+  "Queen's Wish Files/Scripts/t28lashslime.txt": {
+    "sha256": "1a6734a794dd25d34666d54a49bf605f9f55ee7bb6e825bbb55a4f919e251e73",
+    "size": 4997
+  },
+  "Queen's Wish Files/Scripts/t29ingunn.txt": {
+    "sha256": "b5ca4fa4af7c454e6334d09e70ad25fec49f770706f5ee6ac8b85def827d2051",
+    "size": 4155
+  },
+  "Queen's Wish Files/Scripts/t29rouche.txt": {
+    "sha256": "4a0eaa26e30f753e9f1f83e50e88e92fe98db56e4c1e80dc9b6b0cd645f8d142",
+    "size": 1978
+  },
+  "Queen's Wish Files/Scripts/t29rouchedlg.txt": {
+    "sha256": "0855cf29a939fd3eace3b34fb47d730f7c96a58904e1016dcd97f4638e14c59b",
+    "size": 14573
+  },
+  "Queen's Wish Files/Scripts/t2town2.txt": {
+    "sha256": "1092d81489e055286f9e9a902ba87085dc2839fe44ccd37ff5461bcdc52f319b",
+    "size": 2452
+  },
+  "Queen's Wish Files/Scripts/t2town2dlg.txt": {
+    "sha256": "e69c143bcdcc4faa327f535a8655afc94e540301837925c2e0e2f205257d85e0",
+    "size": 27246
+  },
+  "Queen's Wish Files/Scripts/t30homewarren.txt": {
+    "sha256": "e29854a2b4802af0afbcfb5952813ce289273fc52c309380700b40ed1ae75037",
+    "size": 4735
+  },
+  "Queen's Wish Files/Scripts/t30homewarrendlg.txt": {
+    "sha256": "d75fd9947d67cddac6c75740dd38a80e082980e3a823f8dfbc9b5573015a9dd7",
+    "size": 63723
+  },
+  "Queen's Wish Files/Scripts/t31havenite.txt": {
+    "sha256": "5577905ae538b490f2077f531c12879ed510e15821bbe27c8bc3652a50658cbf",
+    "size": 2987
+  },
+  "Queen's Wish Files/Scripts/t31nagafendlg.txt": {
+    "sha256": "b2a90e60cc105efe15344687533902a2d1c3c790692d498256d2651c15c9582f",
+    "size": 11725
+  },
+  "Queen's Wish Files/Scripts/t31nagaqueen.txt": {
+    "sha256": "39d5bf4fc77d63a298554d888f6479f41d116655e6f686e2a01f25f4906a44a4",
+    "size": 5863
+  },
+  "Queen's Wish Files/Scripts/t31ukat.txt": {
+    "sha256": "e1674ca30eb1e4647f828ae63028bd0525c9d5ffcadd543a7cd2e2dd18029755",
+    "size": 3013
+  },
+  "Queen's Wish Files/Scripts/t31zombie.txt": {
+    "sha256": "4b7043519b78f7bc85cf4badae340baa17838fff18f2c15cd83a086e14461745",
+    "size": 6086
+  },
+  "Queen's Wish Files/Scripts/t32ghorsh.txt": {
+    "sha256": "c9aca9cb97864b7f16c3c471aa42fb16f8ca48720f90253ada95676ed6ad2d5e",
+    "size": 5267
+  },
+  "Queen's Wish Files/Scripts/t32ghorshlair.txt": {
+    "sha256": "aa963084ad4b90d2c1f022b8e9d31072bc13d5ac011227ccc433b6fd076e3998",
+    "size": 1786
+  },
+  "Queen's Wish Files/Scripts/t32ghorshlairdlg.txt": {
+    "sha256": "e21391540d0b17d3ffdd7bd5a3af07c2be620987997c257a82a54982c7bcbe4f",
+    "size": 23787
+  },
+  "Queen's Wish Files/Scripts/t33castus.txt": {
+    "sha256": "3e1f77ddf9ecece3a13091a05ffb856494bac42508e03a7753094ed1c82a0149",
+    "size": 4077
+  },
+  "Queen's Wish Files/Scripts/t33lawson.txt": {
+    "sha256": "52eaf848a5420de357c0445917287b2970121f521d2286abfe8f7049b1d26af4",
+    "size": 3187
+  },
+  "Queen's Wish Files/Scripts/t33volgates.txt": {
+    "sha256": "cb7959cdd9d0e1c9161d509e9b741f21da2c665fed27743892dd228b53224388",
+    "size": 5422
+  },
+  "Queen's Wish Files/Scripts/t33volgatesdlg.txt": {
+    "sha256": "557e403004376e6620d9d3df6c674a6f5366165c99b6b7d35c09a52654194788",
+    "size": 60139
+  },
+  "Queen's Wish Files/Scripts/t34guard.txt": {
+    "sha256": "b2526692b2c9494823ac8dbde30ecbb3643e2476d338ce8b7134ec1c9e8c8741",
+    "size": 4462
+  },
+  "Queen's Wish Files/Scripts/t34vitasa.txt": {
+    "sha256": "41ed74c21ffd4dc2adf86ccf048ec077f0e6b668a4dc37f1a4731687debd6ca3",
+    "size": 4324
+  },
+  "Queen's Wish Files/Scripts/t34vitasadlg.txt": {
+    "sha256": "5f5fcb00cae4feeab6284bee81726958bde647e1ef99b82823f0affe0bbd599c",
+    "size": 59650
+  },
+  "Queen's Wish Files/Scripts/t35beggar.txt": {
+    "sha256": "7c32a5e6aab3bbefa1bdcbde2e9f84e6d01a9a7ee0c2efc8b821bbe599944f43",
+    "size": 3279
+  },
+  "Queen's Wish Files/Scripts/t35mirba.txt": {
+    "sha256": "91280778879b8f27d5aaec270d0bd5ef78b287438b9a637a9be503d3685e6da8",
+    "size": 3812
+  },
+  "Queen's Wish Files/Scripts/t35mirbadlg.txt": {
+    "sha256": "e4eb8416b4025411e591b60c2f33ab24ffc1832c8fbd2c6558a8a744da50896a",
+    "size": 50336
+  },
+  "Queen's Wish Files/Scripts/t36boss.txt": {
+    "sha256": "eb4238295fbe7323532a9a049c25199b2ac3234ac7d46156cb8cc5a2046ee7db",
+    "size": 4994
+  },
+  "Queen's Wish Files/Scripts/t36warmabowl.txt": {
+    "sha256": "c396ea028a9b3deebe0f8b0d0e8be08bd4b3ec6c990e76c529ac093029743d79",
+    "size": 1964
+  },
+  "Queen's Wish Files/Scripts/t36warmabowldlg.txt": {
+    "sha256": "4bdb9eedffece292885a06b4e46a32ed0d734d7879283fd95523a55ed5d325dd",
+    "size": 14573
+  },
+  "Queen's Wish Files/Scripts/t37adadanu.txt": {
+    "sha256": "16bd9a11427fcc5caec358fd9d5c1cf093e25873fe9524fae57cb487d047793e",
+    "size": 3856
+  },
+  "Queen's Wish Files/Scripts/t37azeeza.txt": {
+    "sha256": "f75afdcbeb4c8eb3d6fe457934dffa8c1f71d6ee7f99742b53b9050173e883d7",
+    "size": 4009
+  },
+  "Queen's Wish Files/Scripts/t37scorppit.txt": {
+    "sha256": "0b7e86b0f4dcda0718bb1af4d2e1f8e9a9761bfbf5e51604feb297738bb8643f",
+    "size": 1945
+  },
+  "Queen's Wish Files/Scripts/t37scorppitdlg.txt": {
+    "sha256": "da7ed7a5894b759858f007da39d2a133f78d6dc8297973d5c4e77642a683d771",
+    "size": 17719
+  },
+  "Queen's Wish Files/Scripts/t37scout.txt": {
+    "sha256": "7f784cdcaac3da9e4cef189b054789ed921c79babcc05e037f5328df072ac361",
+    "size": 2943
+  },
+  "Queen's Wish Files/Scripts/t38blastedpit.txt": {
+    "sha256": "20e1a0dba15020bd96b684e4bac560628abe3b843b8ddd08629664f149c8b73f",
+    "size": 1969
+  },
+  "Queen's Wish Files/Scripts/t38blastedpitdlg.txt": {
+    "sha256": "21b20ed138ab42811868e31997f7d6633c8611105c5eb1a1a8773f3fa1c0803e",
+    "size": 13735
+  },
+  "Queen's Wish Files/Scripts/t38bossliz.txt": {
+    "sha256": "7917d26b9c1c7ba129d61a6424126335864bf722aee39695d55f1f9f4c716feb",
+    "size": 4154
+  },
+  "Queen's Wish Files/Scripts/t39blayn1.txt": {
+    "sha256": "78564d4a1d765e586edd7736d69fbabd3bbc8aea00a40f9b8aa5b87505ca6827",
+    "size": 4257
+  },
+  "Queen's Wish Files/Scripts/t39blayn2.txt": {
+    "sha256": "8dbf72f7d40949a84185f2db92994dec54ccbd431ac0711286deb6520496b083",
+    "size": 3845
+  },
+  "Queen's Wish Files/Scripts/t39flintpit.txt": {
+    "sha256": "6b08be0b43f3b1980dfe753acd7654efa67bca70b6036745d7abfb32364c4239",
+    "size": 1888
+  },
+  "Queen's Wish Files/Scripts/t39flintpitdlg.txt": {
+    "sha256": "391dd894289af171d08a96a1222dfa53fa54fb8a1ca09def09a839deb40a704a",
+    "size": 18993
+  },
+  "Queen's Wish Files/Scripts/t39worker.txt": {
+    "sha256": "7b8424634acd000f9411d459f1a9e75600006f8d176c704ae02086037b49c603",
+    "size": 3407
+  },
+  "Queen's Wish Files/Scripts/t3town3.txt": {
+    "sha256": "1be994f22a48bfff76a04cccf224f932deb7fd9bf161ded6ee79851af26c4221",
+    "size": 2276
+  },
+  "Queen's Wish Files/Scripts/t3town3dlg.txt": {
+    "sha256": "795b2c3eea0cd7b5147b9ae4808b94550f2c66563ac93e638a36cf9772268f07",
+    "size": 31451
+  },
+  "Queen's Wish Files/Scripts/t40andesite.txt": {
+    "sha256": "d8c429478f32b802aca62e803af5f0b4b940cff8c40524eb675da4d29ceb1699",
+    "size": 2093
+  },
+  "Queen's Wish Files/Scripts/t40andesitedlg.txt": {
+    "sha256": "204f71b1e83fb456983ec375f920d501efa3a8d65522abdb870050d087682b8e",
+    "size": 14319
+  },
+  "Queen's Wish Files/Scripts/t41refugestone.txt": {
+    "sha256": "833db6d0d8a5ae9a9065c745943b56a3d805c8b495eed627ba4b13ef5547bde5",
+    "size": 5166
+  },
+  "Queen's Wish Files/Scripts/t41refugestonedlg.txt": {
+    "sha256": "0f289b150bfaad202d02c87334e1e2d434a79eacb8ef868bbb1c24ccbd263123",
+    "size": 23857
+  },
+  "Queen's Wish Files/Scripts/t42hasis.txt": {
+    "sha256": "052ba41ae470d9f1219f16b352f1acad84259dc7775db9a17d977fe24876935e",
+    "size": 3870
+  },
+  "Queen's Wish Files/Scripts/t42mage.txt": {
+    "sha256": "e53a33ca8a38ceebc1972d73ed5eff44bae60b191de79b41e268d75d223ce88c",
+    "size": 3746
+  },
+  "Queen's Wish Files/Scripts/t42thabpass.txt": {
+    "sha256": "50522cb405ca1616d0016b218aa98af08df6a01ace070678e36cd9f040a319bd",
+    "size": 4012
+  },
+  "Queen's Wish Files/Scripts/t42thabpassdlg.txt": {
+    "sha256": "45142dc674cb6fa0908db396652cab5531ab901b851ab52a3f2a5caee2a26e48",
+    "size": 25228
+  },
+  "Queen's Wish Files/Scripts/t43castus.txt": {
+    "sha256": "68576e6e9328fd06dad6950242ee8a5130bfde18e2a65c088b90b25de0adc789",
+    "size": 3886
+  },
+  "Queen's Wish Files/Scripts/t43encarna.txt": {
+    "sha256": "2ccddf43d21dc6749016a20424a75aefd77e05dfcd936b739deaf3a6d89fe2ed",
+    "size": 4386
+  },
+  "Queen's Wish Files/Scripts/t43smokypeaks.txt": {
+    "sha256": "73a734dcff605507955c2bafe128e7f8b21526322cda4a4c3273ce0bdc0f9d94",
+    "size": 4404
+  },
+  "Queen's Wish Files/Scripts/t43smokypeaksdlg.txt": {
+    "sha256": "6a82f9d73b3c85728e7c8fe599fce4ceab5a27242b4722eca14f13d19ff7af51",
+    "size": 25735
+  },
+  "Queen's Wish Files/Scripts/t44thar1.txt": {
+    "sha256": "a474d8dfa8f7b220d87aaa00a91e5346f9a205e00bc36d22e7d282b058e79b28",
+    "size": 3300
+  },
+  "Queen's Wish Files/Scripts/t44thar2.txt": {
+    "sha256": "9d754e78e570115f43e97ced8e7e250bec64826c86aa61c3bdfd1bed8ec3973a",
+    "size": 4025
+  },
+  "Queen's Wish Files/Scripts/t44thorrealm.txt": {
+    "sha256": "0cb111789049d70ef92228e1160d5fa031c703d7b337e470c3bafb6ccb6fa55e",
+    "size": 1624
+  },
+  "Queen's Wish Files/Scripts/t44thorrealmdlg.txt": {
+    "sha256": "02971f43e5a86ddc2dbc94be68b9288c01b3e391a6f7cff77f2133fbdf8229fa",
+    "size": 12232
+  },
+  "Queen's Wish Files/Scripts/t44voi.txt": {
+    "sha256": "510758fe8067a523f51707d4b92a05caad5d33c829b2efcb7c25e3d2b9b1102b",
+    "size": 3941
+  },
+  "Queen's Wish Files/Scripts/t45thabhlen.txt": {
+    "sha256": "b0f4d727f44cb74da941fa17a0193f87db074f5aed151cbca4e42a434c4b2cf0",
+    "size": 5832
+  },
+  "Queen's Wish Files/Scripts/t45thabhlendlg.txt": {
+    "sha256": "213cd1bcf1d02102c8569e771884256d67f4773f9a90e951bee104e74ec63cc6",
+    "size": 71730
+  },
+  "Queen's Wish Files/Scripts/t46madraka.txt": {
+    "sha256": "0e52ca4d9f0fea2da65227bd9a649fc195f35e0f84ce5af840bc93dc49bb5f9e",
+    "size": 9338
+  },
+  "Queen's Wish Files/Scripts/t46madrakadlg.txt": {
+    "sha256": "a076a18184f1579e38dfaeca257bb45fded677f9fb8c2eb6be1c14a3dc3b83ea",
+    "size": 70080
+  },
+  "Queen's Wish Files/Scripts/t47drakes.txt": {
+    "sha256": "52ce8a27716d670e57eda79bbfc751de89bc555dacc3b24005345e45f26c5198",
+    "size": 4344
+  },
+  "Queen's Wish Files/Scripts/t47judghall.txt": {
+    "sha256": "3ed125a9b588636b8637ad970fd8c71c373e16db9aec99d7adaa71662b303793",
+    "size": 1886
+  },
+  "Queen's Wish Files/Scripts/t47judghalldlg.txt": {
+    "sha256": "e2ebdc123a45f24df469abd2a07ccc679bb18f86994c68a3f1bff4bb6ff880ad",
+    "size": 18792
+  },
+  "Queen's Wish Files/Scripts/t48conlinpit.txt": {
+    "sha256": "0ec6598f691201e9b9a6aac1568f398b222be1a31549a8b6134659fd97680d48",
+    "size": 1780
+  },
+  "Queen's Wish Files/Scripts/t48conlinpitdlg.txt": {
+    "sha256": "2117a4b8cfc1f2fb925fab45317c8992aba323e68eab1c89deac303fd09b02aa",
+    "size": 20592
+  },
+  "Queen's Wish Files/Scripts/t48shade.txt": {
+    "sha256": "1610fd7837476db4b18a94615751a5640c9a7ab23c41991118bc509db50f6904",
+    "size": 3207
+  },
+  "Queen's Wish Files/Scripts/t48spidshade.txt": {
+    "sha256": "0397ce5980f6ed0880db6fd756771a253232c6e91afaaaa4b58cd318b0683cd4",
+    "size": 4073
+  },
+  "Queen's Wish Files/Scripts/t48toin.txt": {
+    "sha256": "a0f1c883aa0d592acb6717bb171738839e7a2c62564ebf3c0a4f63a10298bed6",
+    "size": 3843
+  },
+  "Queen's Wish Files/Scripts/t49mekhlenq.txt": {
+    "sha256": "c16a50ce04246bac8f7d86a4bde75b3e15904c54a4b9fa472b63d7d179c2f8ac",
+    "size": 2879
+  },
+  "Queen's Wish Files/Scripts/t49mekhlenqdlg.txt": {
+    "sha256": "3482e012c0b4181bf886e0d9a3097ea31ed0866612374e28ebe9ad0f7fc47751",
+    "size": 26222
+  },
+  "Queen's Wish Files/Scripts/t49scorpion.txt": {
+    "sha256": "afae04e4c64d9755f0868e5cc70306a36d038ff1889c3b02fffd1de3506bf6e3",
+    "size": 3517
+  },
+  "Queen's Wish Files/Scripts/t4town4.txt": {
+    "sha256": "0e9a83d36d7e9efe56bbf1e28d6d96a51e81c57c3f62137e7e3b6da6e0c09cb3",
+    "size": 2578
+  },
+  "Queen's Wish Files/Scripts/t4town4dlg.txt": {
+    "sha256": "17d2e43a7b02766fccf757d64432c97630128dc9db90bea030b3bee82103056e",
+    "size": 32267
+  },
+  "Queen's Wish Files/Scripts/t50drowgaol.txt": {
+    "sha256": "1703e388c809b6f35fd95c9d2aefa848bd71f75c0eec2c88247e776262daef00",
+    "size": 2005
+  },
+  "Queen's Wish Files/Scripts/t50drowgaoldlg.txt": {
+    "sha256": "4fee5214f1dc6f8c9ca2d3370137119d0e3bd602d4cb636cf71ecae156a43fa6",
+    "size": 14824
+  },
+  "Queen's Wish Files/Scripts/t50petace1.txt": {
+    "sha256": "f8c2df49d86e6ab1e412b26b2b385fc92a9a8c973d403b960d7c10a4bab559bf",
+    "size": 3670
+  },
+  "Queen's Wish Files/Scripts/t50petace2.txt": {
+    "sha256": "0422c3595f6c946dd8328fc564788b2dccbc67b1f4c59ba17610a27c003715ed",
+    "size": 4927
+  },
+  "Queen's Wish Files/Scripts/t51infernalpit.txt": {
+    "sha256": "985680517cc9c1ad3ff19554194064fafb519e40dd44362ac935bc7fd612b76f",
+    "size": 2636
+  },
+  "Queen's Wish Files/Scripts/t51infernalpitdlg.txt": {
+    "sha256": "b0d938ff73fca8e87fb5ec89b37a622b8346ce306d0d9deecd5991d50eae26ac",
+    "size": 10599
+  },
+  "Queen's Wish Files/Scripts/t51scorp1.txt": {
+    "sha256": "3db908ba9dca7920fddc7c747abf7ff0a533481393969d3902c6a65338e81153",
+    "size": 4091
+  },
+  "Queen's Wish Files/Scripts/t51scorp2.txt": {
+    "sha256": "63571c5da172533e3f39f98cc628ba8be0bfccf105ce2c79209a5e98497edfb3",
+    "size": 4973
+  },
+  "Queen's Wish Files/Scripts/t52ahrthicket.txt": {
+    "sha256": "4d221af3adb1095c76c6cf9079bb368ddd7728e6e90b76613a0986a3962b7c52",
+    "size": 8997
+  },
+  "Queen's Wish Files/Scripts/t52ahrthicketdlg.txt": {
+    "sha256": "d0a60ef2243bf393845cf223bebd43d59d97434ac564c733a07a7107fb125b29",
+    "size": 50099
+  },
+  "Queen's Wish Files/Scripts/t53sliven.txt": {
+    "sha256": "5bc51e7ef4e30afee57e97754ae2cc6dadd4d66de611a39a6f0444bb6e3d693c",
+    "size": 4172
+  },
+  "Queen's Wish Files/Scripts/t53slivendlg.txt": {
+    "sha256": "d7dd421ce6b94474b75a93cc8aa8b401b2e849ae0a2f6b6f9d8825cb45480268",
+    "size": 69283
+  },
+  "Queen's Wish Files/Scripts/t53speechenc.txt": {
+    "sha256": "4d23e30c2129301231cad1ecb82f73d27d24dbf45e5576f0aa1b33288d72c787",
+    "size": 3151
+  },
+  "Queen's Wish Files/Scripts/t54cinwoods.txt": {
+    "sha256": "a9731e8d6001b1da8a94aee22837af96533d67a495144b6156173894173d27ea",
+    "size": 2002
+  },
+  "Queen's Wish Files/Scripts/t54cinwoodsdlg.txt": {
+    "sha256": "bdf7efcc55ad615aebcae11f96771e2f56d668204b626f4cb66d1e2741afa0bd",
+    "size": 23907
+  },
+  "Queen's Wish Files/Scripts/t54grigo.txt": {
+    "sha256": "9af4dc3f35772447f3870da31f4a6a2c1279c459b55854b1cbf3f92b1938290f",
+    "size": 6335
+  },
+  "Queen's Wish Files/Scripts/t54vat.txt": {
+    "sha256": "837248d62b839f659055e558e8c8bb70d483a76bd36a4e513bdb5fe5dfbce1e1",
+    "size": 525
+  },
+  "Queen's Wish Files/Scripts/t55bigplant.txt": {
+    "sha256": "8d2c8c1e1fd6a185954f0b078038873150ce0813afbeddafa3c4e7a067b34ff2",
+    "size": 4240
+  },
+  "Queen's Wish Files/Scripts/t55sandalwood.txt": {
+    "sha256": "5d8517b3227973ed857c5158874156edd77597353eb91d335133597d660d3153",
+    "size": 2852
+  },
+  "Queen's Wish Files/Scripts/t55sandalwooddlg.txt": {
+    "sha256": "66baeab9555bcacaf376d0e5e3a71ca55a8e9e08fe8e3546164c7a93bc051676",
+    "size": 14789
+  },
+  "Queen's Wish Files/Scripts/t56bramblesp.txt": {
+    "sha256": "7deda36c1091831a58ced5be0f80a9a4e569e509e7f9670b840d0b4cf45ebda7",
+    "size": 1822
+  },
+  "Queen's Wish Files/Scripts/t56bramblespdlg.txt": {
+    "sha256": "a8fc117a8ebbf9bbc49d85442524004662a2216801c5014bf9cfaa37246b073e",
+    "size": 16687
+  },
+  "Queen's Wish Files/Scripts/t56spiderboss.txt": {
+    "sha256": "827b74c2e382e2e1cc5162f186a03c06c4cbc6cb5768012c590e404741aaf880",
+    "size": 4417
+  },
+  "Queen's Wish Files/Scripts/t57boarboss.txt": {
+    "sha256": "3689f83c385033962a93bc3f792eb928b125bd9feb7da580c40963a219f71c93",
+    "size": 4440
+  },
+  "Queen's Wish Files/Scripts/t57mavlovlab.txt": {
+    "sha256": "7dc74695de67f89c19fc682dc30f93046576d1d0882f22e71f4642faf6c637b1",
+    "size": 1837
+  },
+  "Queen's Wish Files/Scripts/t57mavlovlabdlg.txt": {
+    "sha256": "33747eed2f3aa4f4964c84200af2176ed5e5a9c1bd7d97f1c57ca633c5d899ef",
+    "size": 21454
+  },
+  "Queen's Wish Files/Scripts/t58gardenpul.txt": {
+    "sha256": "e0a151d2df37cdb9a971409480f9c735a1272855f59da4bed80e437dfd39c470",
+    "size": 2590
+  },
+  "Queen's Wish Files/Scripts/t58gardenpuldlg.txt": {
+    "sha256": "730d386e3ffabf2e0d3fc8532f3f373686b8b604a6fa9e8095bbc65beafa159e",
+    "size": 20019
+  },
+  "Queen's Wish Files/Scripts/t58globeplant.txt": {
+    "sha256": "f210fa9d6ebf67596092b1c9f942b0e6d3bd28f50cc0df57a67f6c8eb651f7a3",
+    "size": 4759
+  },
+  "Queen's Wish Files/Scripts/t58meantree.txt": {
+    "sha256": "b611f79968ac33c45b5563f7f22980f250a99ae4501389d2320f0dd797d04d53",
+    "size": 3894
+  },
+  "Queen's Wish Files/Scripts/t58quentin.txt": {
+    "sha256": "407d3f52a4696a92e3a16956f813c892d26cb54c86cd86dc55671119399bd658",
+    "size": 4247
+  },
+  "Queen's Wish Files/Scripts/t58saultus.txt": {
+    "sha256": "87bf728204471dfb1209f95b637537924231c84aedd9e2d1243586a2dde31a05",
+    "size": 3362
+  },
+  "Queen's Wish Files/Scripts/t59arvil.txt": {
+    "sha256": "1b0029c92b7fb027ca61138335acbc744067ad7446172ce38fa9434578548bd5",
+    "size": 3678
+  },
+  "Queen's Wish Files/Scripts/t59refugewoods.txt": {
+    "sha256": "0de4f67e0de7b19bd6f7a1ca6ce484b25f310b006a4855a128be995c1280092d",
+    "size": 4788
+  },
+  "Queen's Wish Files/Scripts/t59refugewoodsdlg.txt": {
+    "sha256": "c5be21311e4f341528e8291a8c2c36071daf1c5d2a1ad194062880b90cfb1212",
+    "size": 29106
+  },
+  "Queen's Wish Files/Scripts/t5town5.txt": {
+    "sha256": "e3ebcfc4ed196421d106efd50104eaba7f2acf85568d2d0098c8eb4feeb10092",
+    "size": 2326
+  },
+  "Queen's Wish Files/Scripts/t5town5dlg.txt": {
+    "sha256": "0a27afcb644a63878f78421a1e7b008efe3d5dc851058542cb8026e663329d42",
+    "size": 28291
+  },
+  "Queen's Wish Files/Scripts/t60bronwyn.txt": {
+    "sha256": "d5c3d71bf6a9cb637daa03861b7e0f097373a476becd74d23f535d5a96ecd1fe",
+    "size": 3846
+  },
+  "Queen's Wish Files/Scripts/t60dwysil.txt": {
+    "sha256": "5d57fe56d598ca9b9805172050a7dc5754b2fbadee1a3835b4e7f14a80f7d7f1",
+    "size": 3849
+  },
+  "Queen's Wish Files/Scripts/t60elgan1.txt": {
+    "sha256": "9bdb57bf21cb7e26ff7fa2c71bbea0a64ea0cb48b7e7096df8ccefafcdc55949",
+    "size": 4120
+  },
+  "Queen's Wish Files/Scripts/t60elgan2.txt": {
+    "sha256": "600dc3f5e0838280c1e4f44e50d18ef1bc54c97e53458c70b37feedcb5aa4ccf",
+    "size": 4117
+  },
+  "Queen's Wish Files/Scripts/t60pikkbrake.txt": {
+    "sha256": "867e6725280e3401ee38ee76175c1e1a4263eff0c783f53e0a13b1f83ab4c26d",
+    "size": 3777
+  },
+  "Queen's Wish Files/Scripts/t60pikkbrakedlg.txt": {
+    "sha256": "a4a544322b3632e35624d761be386c5580792de80700eda3e40e096763cb7ad4",
+    "size": 16611
+  },
+  "Queen's Wish Files/Scripts/t61mecidi.txt": {
+    "sha256": "345e1d3048717c4ce4663e63ff70559500d8d8884be888bb4de51620edbe6c08",
+    "size": 4526
+  },
+  "Queen's Wish Files/Scripts/t61mecididlg.txt": {
+    "sha256": "ebfac6ebf9e81aaa2dc7f58e3b874ab2b95a1b8fc88ed43b0e5c3822412f937f",
+    "size": 58763
+  },
+  "Queen's Wish Files/Scripts/t62ankaromine.txt": {
+    "sha256": "d32f54ffecefc39137805c277615ff10e15491c74d574526510aafa9c4722e73",
+    "size": 2983
+  },
+  "Queen's Wish Files/Scripts/t62ankarominedlg.txt": {
+    "sha256": "b1395956234b06866a26239a12127164e3234bad48023b56a6d3b5403f2197e1",
+    "size": 15455
+  },
+  "Queen's Wish Files/Scripts/t62spidabom.txt": {
+    "sha256": "a58fb3c6843f0491b590f23742d85a9457dd9bef8c0e2864c820d17fc366bc41",
+    "size": 4246
+  },
+  "Queen's Wish Files/Scripts/t63chaosslime.txt": {
+    "sha256": "b521f4dc8c74f5304789d2070b1507dcb547db494efd7cae62d7d15a30ffee5f",
+    "size": 3485
+  },
+  "Queen's Wish Files/Scripts/t63havenfarm.txt": {
+    "sha256": "43dd2f0272f4e00f86135617fceaa1c2a7a0c58974e6fd9bf6da23b070d31f87",
+    "size": 2097
+  },
+  "Queen's Wish Files/Scripts/t63havenfarmdlg.txt": {
+    "sha256": "7c85a679250b46bfafc93677be025695e0c1a4f3c50d162e90c9fc294fd7f741",
+    "size": 10688
+  },
+  "Queen's Wish Files/Scripts/t63lich.txt": {
+    "sha256": "5cc430c1437f1d7d286ad6f6efa124d41ae6f3064d477c52de51f1c017068f6d",
+    "size": 5100
+  },
+  "Queen's Wish Files/Scripts/t64cinworks.txt": {
+    "sha256": "1b048bc2f26af4cb8d364eab7b477e2529e2dc330c8c32655e093aea8d3a7841",
+    "size": 5665
+  },
+  "Queen's Wish Files/Scripts/t64cinworksdlg.txt": {
+    "sha256": "26a83e3c1631cda001478b6f9cffbd7bd0c5fee1d93d05af9028063a2bd91d59",
+    "size": 13570
+  },
+  "Queen's Wish Files/Scripts/t65boss.txt": {
+    "sha256": "7d4bc7b9d08933ecc37c66817ab5d2edffa6204983fa03ce0117668e4c46d5ad",
+    "size": 3742
+  },
+  "Queen's Wish Files/Scripts/t65caller.txt": {
+    "sha256": "2103de75114aadf8d42e4d7a2b9d976660e0c03aeaab1087ab5d1d307464107a",
+    "size": 4536
+  },
+  "Queen's Wish Files/Scripts/t65heartwood.txt": {
+    "sha256": "77c7179cd53801ccd6eaa7b2c72173b54cf6cf5e55534f528693a99872af027f",
+    "size": 3435
+  },
+  "Queen's Wish Files/Scripts/t65heartwooddlg.txt": {
+    "sha256": "9aa6d8ee6aa199bffc066a447f0d52a9aa24c06fe72f7e4433d4345076f22d8f",
+    "size": 20872
+  },
+  "Queen's Wish Files/Scripts/t65monstros.txt": {
+    "sha256": "8cf9f707c3b7f4d0e29c86153427300a0334c64de4efc953e5c460214824ddf3",
+    "size": 4895
+  },
+  "Queen's Wish Files/Scripts/t66brandbrake.txt": {
+    "sha256": "676a57f9b178951ae4d45131359859d8f2037c88005c4075fefa873e432ef4bc",
+    "size": 2330
+  },
+  "Queen's Wish Files/Scripts/t66brandbrakedlg.txt": {
+    "sha256": "f2700f31b4b620bf1df835c69156f96492aaff24f4a036a5d678f342658cc45b",
+    "size": 18246
+  },
+  "Queen's Wish Files/Scripts/t67highelhovo.txt": {
+    "sha256": "6c7b6c9f27dce1963ea19daac3e0b30cfc6e80b6b28456e9af99ff31ce5558dd",
+    "size": 7064
+  },
+  "Queen's Wish Files/Scripts/t67highelhovodlg.txt": {
+    "sha256": "5cdb56a21a15ea20226f405e1db1ff46fa1e5adb07cb59a0dc9ec5da1afa3bc8",
+    "size": 64016
+  },
+  "Queen's Wish Files/Scripts/t67peadar.txt": {
+    "sha256": "cb9bdb9efa0c44e379e8c179bbb73f825b07c80e061c25be4a37d14fce00303c",
+    "size": 6438
+  },
+  "Queen's Wish Files/Scripts/t68atonpalace.txt": {
+    "sha256": "b837e760e457f226242c91545f019a1f1d745b066e7d419732b6ac10ccd5ed91",
+    "size": 3623
+  },
+  "Queen's Wish Files/Scripts/t68atonpalacedlg.txt": {
+    "sha256": "06fcabf0c137fec9f6f9f1ed71d6dc87c1ee959d81d87080c368d7b92b300db8",
+    "size": 17187
+  },
+  "Queen's Wish Files/Scripts/t68calcora.txt": {
+    "sha256": "edd75fd8590974e5a51eb5bd630e52ed07808be716e289109f2f7eac54e9bfc8",
+    "size": 3882
+  },
+  "Queen's Wish Files/Scripts/t68guard.txt": {
+    "sha256": "7e28e27746656e5a52c82017072bad88bc0d7275d25f71a37ff16b9e4c5d0962",
+    "size": 4166
+  },
+  "Queen's Wish Files/Scripts/t69charme.txt": {
+    "sha256": "4929c9a237145b53222582f1d6d1e34e892a2bc9ad9a6b937c42efcc5615423b",
+    "size": 2580
+  },
+  "Queen's Wish Files/Scripts/t69charmedlg.txt": {
+    "sha256": "d77b299cbf8e9496187e465248a257b490fba075888216410a878636822d8ac9",
+    "size": 24300
+  },
+  "Queen's Wish Files/Scripts/t6town6.txt": {
+    "sha256": "5dfc0e35af9807eafce8fa2a6ffbd50b1dd065845ce7292b7bf6101ef1aad859",
+    "size": 2317
+  },
+  "Queen's Wish Files/Scripts/t6town6dlg.txt": {
+    "sha256": "e7f1f7b852021aea23ff2db92729c155bc1552037f0cd34d00fce86589dc4cd6",
+    "size": 24547
+  },
+  "Queen's Wish Files/Scripts/t70criydae.txt": {
+    "sha256": "1ce8b59ed8f72cfd38047d7a7bc38cbfe651813ed5a79e6e9dac9c61b526e3be",
+    "size": 1793
+  },
+  "Queen's Wish Files/Scripts/t70criydaedlg.txt": {
+    "sha256": "d648a27147e8ee0538deb64f5c1412fca8f1e2ae004b44a091cfb38a81e43e8f",
+    "size": 12297
+  },
+  "Queen's Wish Files/Scripts/t70diblin.txt": {
+    "sha256": "abb88b8a9211d65f81c74935d2f3fb3cb1522cba20bc4f0ab35edc91df5b7ff9",
+    "size": 4031
+  },
+  "Queen's Wish Files/Scripts/t71gazersum.txt": {
+    "sha256": "6ae1a6ec99d6a9d1787b7c82dfbbf72c2d79fedab3e64636205a1561374f4d9e",
+    "size": 3895
+  },
+  "Queen's Wish Files/Scripts/t71pris.txt": {
+    "sha256": "78d4c9cfe2b5011e54ff5acd649734ed1a49490792a4b6f29f1ccfb157cf8db9",
+    "size": 1629
+  },
+  "Queen's Wish Files/Scripts/t71sabyr.txt": {
+    "sha256": "be545574519866efcd4a31245519ff27578a71235e50e285d7f29d7b79d89f3a",
+    "size": 4347
+  },
+  "Queen's Wish Files/Scripts/t71upgazer.txt": {
+    "sha256": "516c8e88632a09df9c12033c8b6ef2dadd0c23aa0e8a1204687018e8a9b19e9e",
+    "size": 2176
+  },
+  "Queen's Wish Files/Scripts/t71valleyorb.txt": {
+    "sha256": "6d9ed512a5fb23c2b3a13ccb010e95129ae7e9c030d7c445a1fe94b4305386cd",
+    "size": 1630
+  },
+  "Queen's Wish Files/Scripts/t71valleyorbdlg.txt": {
+    "sha256": "f898aee1a95de6c3c6b4ee85dc628380557dedf7ccb75bc8ddeb1ce968988181",
+    "size": 11105
+  },
+  "Queen's Wish Files/Scripts/t72deepfarms.txt": {
+    "sha256": "e546aa4248d5b02c9a662547c665fe6d8867580c3316b9c0e06c0e5ef58bf82f",
+    "size": 1995
+  },
+  "Queen's Wish Files/Scripts/t72deepfarmsdlg.txt": {
+    "sha256": "e0545b7fbe601267a462ac2caacc155aa6b648975dcbc11f4b701ed1bd93ecfd",
+    "size": 11331
+  },
+  "Queen's Wish Files/Scripts/t73dragonlairdlg.txt": {
+    "sha256": "18b289e9887b0b78af12b97befdff9e4f21966ce0476179fbbd017ddd4b53ddc",
+    "size": 12546
+  },
+  "Queen's Wish Files/Scripts/t73drake.txt": {
+    "sha256": "52d82b102fc953c8b400b68416488b43d6fba01798cf0e15ef1983c3d4125636",
+    "size": 2775
+  },
+  "Queen's Wish Files/Scripts/t73shubael.txt": {
+    "sha256": "4983bc965e7c0468b7a16b6c69fc99fe5744f25001aa56a4eb96ecf34a1c0523",
+    "size": 6411
+  },
+  "Queen's Wish Files/Scripts/t74nissetower.txt": {
+    "sha256": "86b1fa9a3280418630026ea9d78d0618ba73e6882d77837f1c8550d0734b66dd",
+    "size": 3705
+  },
+  "Queen's Wish Files/Scripts/t74nissetowerdlg.txt": {
+    "sha256": "969b2aad5dd27dbe2da1ad3c23b5d125938ced6d6f246f61e1e5e2caed394555",
+    "size": 55480
+  },
+  "Queen's Wish Files/Scripts/t74sharyn.txt": {
+    "sha256": "41890911303a7ddbf7c1e3479a3a9eaf6d7650a225eb1b2d25ef6f36af188a00",
+    "size": 2454
+  },
+  "Queen's Wish Files/Scripts/t74watcher.txt": {
+    "sha256": "f14a53ebc3791991623924310ffb543c452d0d20185f4b01cbdb33d6ae88bfce",
+    "size": 3135
+  },
+  "Queen's Wish Files/Scripts/t76delia1.txt": {
+    "sha256": "628c65fb1023d42ae20a29a084a6ea585c51a0b384d11ac0b0a15df18c3056b8",
+    "size": 2632
+  },
+  "Queen's Wish Files/Scripts/t76delia2.txt": {
+    "sha256": "bcc3bc7d41a2950ddabcdcca494558f795d74b31772fea25a1927cfa33fc2460",
+    "size": 2373
+  },
+  "Queen's Wish Files/Scripts/t76palace.txt": {
+    "sha256": "023ae888bb88958fec22283b2bdb27b4fdfc2f3a6f6050ed85dcba83beb68bd2",
+    "size": 3760
+  },
+  "Queen's Wish Files/Scripts/t76palacedlg.txt": {
+    "sha256": "5893f67deda10182721862d032e3c3841f265d3eeb6ac5755a14c7c9e45f4062",
+    "size": 71588
+  },
+  "Queen's Wish Files/Scripts/t76sharyn.txt": {
+    "sha256": "4933cf22aca5a38deea87bfdd870564c843feeb5f6c8d1d3cbd91a0210c2478f",
+    "size": 2549
+  },
+  "Queen's Wish Files/Scripts/t76sutter1.txt": {
+    "sha256": "0980abb7bf91e410f76ab19fe9f019e2e6558ee850b8640570dfcb18e989f567",
+    "size": 2730
+  },
+  "Queen's Wish Files/Scripts/t76sutter2.txt": {
+    "sha256": "797b4cd410d1435c30c8252aff2d07111031361893127eba1fd22c50f39e8143",
+    "size": 2373
+  },
+  "Queen's Wish Files/Scripts/t7havendock.txt": {
+    "sha256": "2aad639db37c65e0d2db26f98bb47126dd5e81ff132cc91de05e46b349133d2f",
+    "size": 2218
+  },
+  "Queen's Wish Files/Scripts/t7havendockdlg.txt": {
+    "sha256": "d1d5d066e82f19e5b581ea579a746cada15b1b730b4e20811e3e98958cfeb0ba",
+    "size": 32752
+  },
+  "Queen's Wish Files/Scripts/t7klokar.txt": {
+    "sha256": "30b04d0be23609e1d20aa00f7676d267d29e934a60065e4f8dd5b225b7537159",
+    "size": 3237
+  },
+  "Queen's Wish Files/Scripts/t8magret1.txt": {
+    "sha256": "c393c0baf84833cacf26eb09257998f49b0bd67f770cec9ee875332660710655",
+    "size": 3088
+  },
+  "Queen's Wish Files/Scripts/t8magret2.txt": {
+    "sha256": "add322486eed41a019a288155d31ed1309904f0df70d3fa609fd722c402b2590",
+    "size": 3422
+  },
+  "Queen's Wish Files/Scripts/t8mireling.txt": {
+    "sha256": "fbef58ec5f2ea1b0b2af80dd69e477c2e6a76073e79d1882ff992fc634e4d237",
+    "size": 2982
+  },
+  "Queen's Wish Files/Scripts/t8mugretmine.txt": {
+    "sha256": "87a00f5aadc5339fc29d30e090d3f26378ddb2e8ce79443ba1498bba94a50837",
+    "size": 1519
+  },
+  "Queen's Wish Files/Scripts/t8mugretminedlg.txt": {
+    "sha256": "1131c568abc08c525f80f9b2bb25fc212db94c01f045b68fc65ef891a416f4ce",
+    "size": 12017
+  },
+  "Queen's Wish Files/Scripts/t9boss.txt": {
+    "sha256": "3ea56a9487f0a61eb12ecbcd6193b1acdd5aa919b8ea73be4c42c7eb3a9795e7",
+    "size": 3583
+  },
+  "Queen's Wish Files/Scripts/t9dazeguard.txt": {
+    "sha256": "510ed1642cd658b25af625f387d3dcc07c8853d1cd0866d9e8a5f00134b8fb9e",
+    "size": 2565
+  },
+  "Queen's Wish Files/Scripts/t9tainmines.txt": {
+    "sha256": "4e13241a79e4d085647a2d367cd9a92d97e6902a6d3e9d266cc6c37ce3603c00",
+    "size": 1429
+  },
+  "Queen's Wish Files/Scripts/t9tainminesdlg.txt": {
+    "sha256": "e7a281313ee673276c5ba29a9c13381e555053979bcb330c3fd233edcdae0880",
+    "size": 10668
+  },
+  "Queen's Wish Files/Scripts/talkobj.txt": {
+    "sha256": "0c43e8a02352b6a09dbd5aeece25dc4ab986886b13d41cbf2b978449555a9a40",
+    "size": 426
+  },
+  "Queen's Wish Files/Scripts/textbooks.txt": {
+    "sha256": "f1e4c610c82b33d6a1c4e22d416784b10a03abe2673f58ea7760291a2223a7f5",
+    "size": 24057
+  },
+  "Queen's Wish Files/Scripts/textcheevos.txt": {
+    "sha256": "4e27622548a9048495d2b3d8cec999452e62797d091b9749a0778ef0c7f130a7",
+    "size": 7559
+  },
+  "Queen's Wish Files/Scripts/textcredits.txt": {
+    "sha256": "9fa156c8c15c68a95e6450c976eaaa720c24f80f3dabd6b588987520f23b7a9a",
+    "size": 14804
+  },
+  "Queen's Wish Files/Scripts/textdialogs.txt": {
+    "sha256": "d3fc08ef56a2d5a19a033fbf6269b5e2e8b2567d97d72635d9b21645789fcf50",
+    "size": 13335
+  },
+  "Queen's Wish Files/Scripts/textdocs.txt": {
+    "sha256": "6d37ba671552094054b134208f816d495909a75ef90a2df9b357bf3ebcbb4b46",
+    "size": 25489
+  },
+  "Queen's Wish Files/Scripts/textdocs2.txt": {
+    "sha256": "f6f94626e107effe7f9936618973b5da485361ef6229b07faef512a9d327eaa3",
+    "size": 13242
+  },
+  "Queen's Wish Files/Scripts/textfortstuff.txt": {
+    "sha256": "7471047b87492880e63b43495850bbdac3db13e05088f1c214f05dc0e4c412dc",
+    "size": 9176
+  },
+  "Queen's Wish Files/Scripts/texthints.txt": {
+    "sha256": "7e2c4515d843f59cc28c7aed846f990c08b32feaf8ce66c7580fbf23abc80ef0",
+    "size": 11399
+  },
+  "Queen's Wish Files/Scripts/textplot.txt": {
+    "sha256": "5728f6909db50ba94d1558574f7bc3ca88029cb6f5226b1bd3638dcca277b0af",
+    "size": 27573
+  },
+  "Queen's Wish Files/Scripts/textquests.txt": {
+    "sha256": "9580ee4630c8a7c861f513b8c6f7e20408fc249942cb59b0d53cd3584b2782f3",
+    "size": 39126
+  },
+  "Queen's Wish Files/Scripts/textskills.txt": {
+    "sha256": "43b76151bbe70e3a4d0add29002dfea3d492d5682aa701b06305096f2d15bc64",
+    "size": 6720
+  },
+  "Queen's Wish Files/Scripts/textspecitems.txt": {
+    "sha256": "4619ebb14e5e298a07ec164258f3c14edeb2f1072f0253754cef8128b45ac430",
+    "size": 11979
+  },
+  "Queen's Wish Files/Scripts/textspelldescs.txt": {
+    "sha256": "8f635f4c1fe77e70d90e00770424574f0054f5525b3366b4e217d87567f446cd",
+    "size": 10664
+  },
+  "Queen's Wish Files/Scripts/textstatus.txt": {
+    "sha256": "5855e51c6d4bdbefeca9a37bf0c13e2b4d0ec033b6a7b66cf9108b0cc2d43e2e",
+    "size": 8767
+  },
+  "Queen's Wish Files/Scripts/zoneoutdlg.txt": {
+    "sha256": "71faadc5d83423b4640c66f5f58f52d5828bd8e3eebe2d95628c2dff5826ca1c",
+    "size": 7563
+  },
+  "Queen's Wish Files/Scripts/zonetempdlg.txt": {
+    "sha256": "1093da1ac78df964caa08b669e47aa2b67ea5ceaef023d3db7dd28eaf2d55717",
+    "size": 7391
+  },
+  "Queen's Wish.exe": {
+    "sha256": "4fc36da575f0053f775d7fb9671faaeb7924bfa09530e23fd621f724daf4779a",
+    "size": 1878016
+  }
+}
